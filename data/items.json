@@ -1,6 +1,40 @@
 {
- "updated": "2026-11-30T16:27:54+00:00",
+ "updated": "2026-12-01T23:22:26+00:00",
  "items": [
+  {
+   "title": "Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025",
+   "url": "https://www.acm.nl/nl/publicaties/kwaliteitsmonitor-regionale-netbeheerders-en-tennet-2025",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "",
+   "source": "acm",
+   "first_seen": "2026-12-01T23:22:26+00:00"
+  },
+  {
+   "title": "Vergunningen elektriciteit en gas EP Commodities komen op naam van TTEP Energy",
+   "url": "https://www.acm.nl/nl/publicaties/vergunningen-elektriciteit-en-gas-ep-commodities-komen-op-naam-van-ttep-energy",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "",
+   "source": "acm",
+   "first_seen": "2026-12-01T23:22:26+00:00"
+  },
+  {
+   "title": "CBb: Afgewezen verzoek om openbaarmaking van documenten in het kader van het toezicht van de ACM op de tarieven van leveranciers van… (ECLI:NL:CBB:2026:563)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:CBB:2026:563",
+   "date": "2026-12-01T00:00:00+00:00",
+   "summary": "Afgewezen verzoek om openbaarmaking van documenten in het kader van het toezicht van de ACM op de tarieven van leveranciers van elektriciteit. De ACM heeft redelijkerwijs de beoordeling kunnen maken dat openbaarmaking van de documenten in strijd komt met het doel van het aan de ACM opgedragen toezicht op de naleving. Gedeeltelijke openbaarmaking van de documenten is hier niet aan de orde.",
+   "date_checked": true,
+   "source": "cbb",
+   "first_seen": "2026-12-01T23:22:26+00:00"
+  },
+  {
+   "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
+   "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+   "date": "2026-11-30T09:00:00+00:00",
+   "summary": "EnBW is receiving a long-term loan of up to €1 billion from the European Investment Bank (EIB) to expand Germany’s electricity transmission grid.",
+   "source": "ec",
+   "first_seen": "2026-12-01T23:22:26+00:00",
+   "date_checked": true
+  },
   {
    "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
@@ -134,6 +168,17 @@
    "source": "ec",
    "first_seen": "2026-11-25T15:12:51+00:00",
    "date_checked": true
+  },
+  {
+   "title": "Gerechtshof Den Haag: Kort geding. Uitleg overeenkomst zakelijk recht tussen netbeheerder en eigenaar percelen. Netbeheerder vordert wegens brandgevaar bevel tot… (ECLI:NL:GHDHA:2026:3275)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:3275",
+   "date": "2026-11-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Uitleg overeenkomst zakelijk recht tussen netbeheerder en eigenaar percelen. Netbeheerder vordert wegens brandgevaar bevel tot verwijdering houtvoorraad en staken en gestaakt houden houtverwerking in loodsen onder een hoogspanningsverbinding. Eigenaar behoeft toestemming van netbeheerder voor wijziging bestemming opstallen. Eigenaar moet zich ook onthouden van al datgene waardoor hoog",
+   "source": "civiel",
+   "first_seen": "2026-12-01T23:23:26+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
   },
   {
    "title": "Geschilbesluit Goodman – TenneT",
@@ -886,6 +931,17 @@
    "first_seen": "2026-11-12T14:02:44+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: De vordering tot betaling van de eindafrekening (energie) wordt toegewezen. Voor zover de consument twijfelde aan de juistheid van de… (ECLI:NL:RBNHO:2026:14592)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:14592",
+   "date": "2026-10-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De vordering tot betaling van de eindafrekening (energie) wordt toegewezen. Voor zover de consument twijfelde aan de juistheid van de meterstanden, had het op zijn weg gelegen om de netbeheerder te verzoeken de meter te onderzoeken. Nu hij dit heeft nagelaten, kan achteraf niet meer worden vastgesteld of de meter ten tijde van het gestelde afwijkende verbruik naar behoren functioneerde.",
+   "source": "civiel",
+   "first_seen": "2026-12-01T23:23:26+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
   },
   {
    "title": "Commission data shows continued growth in sustainable investments across the EU",
