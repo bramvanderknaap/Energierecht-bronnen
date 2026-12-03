@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-01T23:22:26+00:00",
+ "updated": "2026-12-03T04:30:37+00:00",
  "items": [
+  {
+   "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
+   "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
+   "date": "2026-12-02T13:06:12+00:00",
+   "summary": "Tomorrow, Commissioner for Energy and Housing Dan Jørgensen will carry out his country visit to Belgium to exchange on how to make energy and housing more affordable with federal, regional and local authorities and stakeholders.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
+  {
+   "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+   "date": "2026-12-02T10:01:44+00:00",
+   "summary": "Today, the European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the EU Carbon Removals and Carbon Farming (CRCF) Buyers’ Club.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
+  {
+   "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
+   "date": "2026-12-01T23:00:00+00:00",
+   "summary": "The European Commission welcomes the provisional political agreement reached by the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the EU regulation on Trans-European Network for Energy (TEN-E).",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
+  {
+   "title": "Commission sets out EU path to develop fusion energy",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
+   "date": "2026-12-01T23:00:00+00:00",
+   "summary": "The European Commission presented today the first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the European Union.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
+  {
+   "title": "Commission proposes revision to future-proof Europe's energy system",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596",
+   "date": "2026-12-01T23:00:00+00:00",
+   "summary": "The European Commission presented today proposals to strengthen the European Union's energy security across gas, electricity and liquid fuels.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
   {
    "title": "Kwaliteitsmonitor Regionale Netbeheerders & TenneT 2025",
    "url": "https://www.acm.nl/nl/publicaties/kwaliteitsmonitor-regionale-netbeheerders-en-tennet-2025",
@@ -27,6 +72,15 @@
    "first_seen": "2026-12-01T23:22:26+00:00"
   },
   {
+   "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2605",
+   "date": "2026-11-30T23:00:00+00:00",
+   "summary": "The European Commission today launched the Pan-European Investment Platform for Affordable and Sustainable Housing. It is a key initiative to unlock investment and accelerate the delivery of more affordable and sustainable homes, especially for low- and middle-income households.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
+  },
+  {
    "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
    "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
    "date": "2026-11-30T09:00:00+00:00",
@@ -51,6 +105,15 @@
    "summary": "",
    "source": "acer",
    "first_seen": "2026-11-28T13:48:17+00:00"
+  },
+  {
+   "title": "EIB and UniCredit pledge up to €1.6bn in investments to support wind energy in Europe, starting with Fincantieri for projects in the offshore wind sector",
+   "url": "https://www.eib.org/en/press/all/2026-446-eib-and-unicredit-pledge-up-to-eur1-6bn-in-investments-to-support-wind-energy-in-europe-starting-with-fincantieri-for-projects-in-the-offshore-wind-sector",
+   "date": "2026-11-27T11:00:00+00:00",
+   "summary": "The EIB is providing a €100m counter-guarantee on UniCredit trade finance products, aimed at mobilising up to €1.6bn of investment across Europe’s wind energy supply chain.",
+   "source": "ec",
+   "first_seen": "2026-12-03T04:30:37+00:00",
+   "date_checked": true
   },
   {
    "title": "Tarievenbesluit Enexis elektriciteit 2027",
