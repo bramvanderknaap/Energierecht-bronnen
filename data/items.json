@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-03T04:30:37+00:00",
+ "updated": "2026-12-04T05:40:31+00:00",
  "items": [
+  {
+   "title": "EU4Energy Phase III Strengthens Regulatory Expertise of the Eastern Partnership Countries in Energy Infrastructure Development",
+   "url": "https://www.ceer.eu/news/eu4energy-phase-iii-strengthens-regulatory-expertise-of-the-eastern-partnership-countries-in-energy-infrastructure-development/",
+   "date": "2026-12-03T09:16:55+00:00",
+   "summary": "",
+   "source": "ceer",
+   "first_seen": "2026-12-04T05:40:31+00:00"
+  },
   {
    "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
    "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en",
@@ -88,6 +96,17 @@
    "source": "ec",
    "first_seen": "2026-12-01T23:22:26+00:00",
    "date_checked": true
+  },
+  {
+   "title": "Rechtbank Den Haag: Schade aan leiding van netbeheerder; schadebegroting abstract of concreet; wijze waarop abstracte schadebegroting moet worden onderbouwd;… (ECLI:NL:RBDHA:2026:34971)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:34971",
+   "date": "2026-11-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schade aan leiding van netbeheerder; schadebegroting abstract of concreet; wijze waarop abstracte schadebegroting moet worden onderbouwd; geen plicht tot overlegging facturen e.d.;",
+   "source": "civiel",
+   "first_seen": "2026-12-04T05:41:34+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
   },
   {
    "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
@@ -222,6 +241,17 @@
    "first_seen": "2026-11-27T14:36:40+00:00",
    "grond": "samenvatting",
    "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: In de woning van bevinden zich een elektriciteits- en gasaansluiting. De bewoner neemt via die aansluitingen elektriciteit en gas af,… (ECLI:NL:RBZWB:2026:11714)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2026:11714",
+   "date": "2026-11-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In de woning van bevinden zich een elektriciteits- en gasaansluiting. De bewoner neemt via die aansluitingen elektriciteit en gas af, terwijl hij daarvoor geen overeenkomst (meer) heeft met een energieleverancier. Volgens Stedin is zij daarom verplicht om de aansluitingen af te sluiten. In deze zaak eist Stedin dan ook – samengevat weergegeven – dat wordt bepaald dat zij de aansluitingen af mag sl",
+   "source": "civiel",
+   "first_seen": "2026-12-04T05:41:34+00:00",
+   "grond": "wet",
+   "toelichting": "energiewet"
   },
   {
    "title": "Commissioner Jørgensen in Ireland to advance work on energy and housing affordability",
