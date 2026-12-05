@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-04T05:40:31+00:00",
+ "updated": "2026-12-05T13:57:07+00:00",
  "items": [
+  {
+   "title": "Tarievenbesluit warmte 2027",
+   "url": "https://www.acm.nl/nl/publicaties/tarievenbesluit-warmte-2027",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "",
+   "source": "acm",
+   "first_seen": "2026-12-05T13:57:07+00:00"
+  },
+  {
+   "title": "Reactie ACM op uitspraak Hoge Raad over het aanpassen van tarieven variabele energiecontracten van Vattenfall",
+   "url": "https://www.acm.nl/nl/publicaties/reactie-acm-op-uitspraak-hoge-raad-over-het-aanpassen-van-tarieven-variabele-energiecontracten-van-vattenfall",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "",
+   "source": "acm",
+   "first_seen": "2026-12-05T13:57:07+00:00"
+  },
+  {
+   "title": "Hoge Raad: Beding over aanpassing tarieven in energieleveringsovereenkomst met variabel tarief. Richtlijn 93/13/EEG betreffende oneerlijke bedingen in… (ECLI:NL:HR:2026:2059)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2026:2059",
+   "date": "2026-12-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beding over aanpassing tarieven in energieleveringsovereenkomst met variabel tarief. Richtlijn 93/13/EEG betreffende oneerlijke bedingen in consumentenovereenkomsten; art. 6:233, aanhef en onder a, BW. Transparantievereiste. Oneerlijkheidstoets. Relevantie toezicht door ACM. Reële opzegmogelijkheid? Oneerlijke handelspraktijk? Art. 6:193a e.v. BW.",
+   "source": "civiel",
+   "first_seen": "2026-12-05T13:58:04+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "EU4Energy Phase III Strengthens Regulatory Expertise of the Eastern Partnership Countries in Energy Infrastructure Development",
    "url": "https://www.ceer.eu/news/eu4energy-phase-iii-strengthens-regulatory-expertise-of-the-eastern-partnership-countries-in-energy-infrastructure-development/",
