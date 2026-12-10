@@ -4,10 +4,88 @@
   "2014-01",
   "2014-02",
   "2014-03",
-  "2014-04"
+  "2014-04",
+  "2014-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Brand in silo waarin houtpellets waren opgeslagen. Wie is de wederpartij van de bewaarnemer? Bewaarneming. Artt. 7:602, 602 en 608 BW. Geen… (ECLI:NL:RBROT:2014:5311)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:5311",
+   "date": "2014-05-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Brand in silo waarin houtpellets waren opgeslagen. Wie is de wederpartij van de bewaarnemer? Bewaarneming. Artt. 7:602, 602 en 608 BW. Geen beroep op vernietiging algemene voorwaarden door concerndochter als bedoeld in art. 6:235 lid 1 onder a slot BW.",
+   "source": "civiel",
+   "first_seen": "2014-07-02T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Overeenkomst transport elektriciteit. Tekortkoming in de nakoming? Uitleg overeenkomst (ECLI:NL:GHDHA:2014:4608)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2014:4608",
+   "date": "2014-05-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst transport elektriciteit. Tekortkoming in de nakoming? Uitleg overeenkomst.",
+   "source": "civiel",
+   "first_seen": "2015-05-12T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Overeenkomst tot levering van energie; verhuizing; niet is komen vast te staan dat de overeenkomst is opgezegd; niet redelijk uit te gaan… (ECLI:NL:GHSHE:2014:1412)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:1412",
+   "date": "2014-05-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van energie; verhuizing; niet is komen vast te staan dat de overeenkomst is opgezegd; niet redelijk uit te gaan van schattingen van het verbruik nu blijkt van het werkelijk verbruik.",
+   "source": "civiel",
+   "first_seen": "2014-05-20T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van energie"
+  },
+  {
+   "title": "Rechtbank Limburg: De onvoldragen presentatie van een vordering via een nietszeggend exploot van dagvaarding met enige verder niet toegelichte producties… (ECLI:NL:RBLIM:2014:4493)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2014:4493",
+   "date": "2014-05-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De onvoldragen presentatie van een vordering via een nietszeggend exploot van dagvaarding met enige verder niet toegelichte producties leidt al na één procesronde tot de gevolgtrekking dat er geen of onvoldoende grondslag is voor toewijzing van ook maar enig onderdeel van de vordering. Principieel verweer van gedaagde wordt gehonoreerd. Direct Pay schendt elementaire regels van behoorlijke procesv",
+   "source": "civiel",
+   "first_seen": "2014-05-15T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Incasso door energie-leverancier. Na verweer door afnemer wijst kantonrechter de vordering wegens onvoldoende onderbouwing af, zonder een… (ECLI:NL:GHSHE:2014:1356)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:1356",
+   "date": "2014-05-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incasso door energie-leverancier. Na verweer door afnemer wijst kantonrechter de vordering wegens onvoldoende onderbouwing af, zonder een reactie op het verweer toe te laten. In het door de energie-leverancier ingestelde hoger beroep verschijnt de afnemer niet. Het hof vraag nadere inlichtingen aan de energie-leverancier.",
+   "source": "civiel",
+   "first_seen": "2014-05-13T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Electrabel"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Executiegeschil. Executoriaal beslag op recht van erfpacht waarop camping De Berekuil in Utrecht is gevestigd. Afwijzing vordering tot… (ECLI:NL:RBMNE:2014:1766)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:1766",
+   "date": "2014-05-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Executiegeschil. Executoriaal beslag op recht van erfpacht waarop camping De Berekuil in Utrecht is gevestigd. Afwijzing vordering tot opheffing beslagen en schorsing executie. Geen sprake van nieuwe feiten of omstandigheden die misbruik van recht meebrengen.",
+   "source": "civiel",
+   "first_seen": "2014-05-06T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "levering van gas (9x)"
+  },
+  {
+   "title": "Rechtbank Limburg: Hoist presenteert zich bij exploot als ‘repeatplayer’ die weinig heil ziet in een comparitie van partijen, maar desondanks in het… (ECLI:NL:RBLIM:2014:4746)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2014:4746",
+   "date": "2014-05-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Hoist presenteert zich bij exploot als ‘repeatplayer’ die weinig heil ziet in een comparitie van partijen, maar desondanks in het inleidende processtuk niet doet wat van haar verwacht mag worden: naleving van eisen van elementair procesrecht zoals die onder meer neergelegd zijn in de artikelen 21, 85 en 111 Rv. Sterker nog: uit het uitvoerige, principieel getoonzette en goed gedocumenteerde antwoo",
+   "source": "civiel",
+   "first_seen": "2014-05-26T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energielevering, essent"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Geintimeerden exploiteren zeven windmolens aan een vaart. Zij hebben, daartoe door de gemeente ‘gedwongen’ met appellanten een overeenkomst… (ECLI:NL:GHARL:2014:3569)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:3569",
