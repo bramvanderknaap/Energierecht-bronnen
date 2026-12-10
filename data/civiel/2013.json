@@ -5,10 +5,33 @@
   "2013-02",
   "2013-03",
   "2013-04",
-  "2013-05"
+  "2013-05",
+  "2013-06"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Noord-Holland: Foutieve meterstand komt niet voor rekening en risico van gedaagde. Nu niet vastgesteld kan worden hoeveel gas is geleverd, dient de… (ECLI:NL:RBNHO:2013:4863)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2013:4863",
+   "date": "2013-06-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Foutieve meterstand komt niet voor rekening en risico van gedaagde. Nu niet vastgesteld kan worden hoeveel gas is geleverd, dient de geleverde hoeveelheid gas te worden geschat.",
+   "source": "civiel",
+   "first_seen": "2013-06-23T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Toepasselijkheid van art. 7:46d. lid 1 BW op de koop op afstand van energie. Leverancier heeft niet aan haar informatieverplichting voldaan… (ECLI:NL:GHSHE:2013:2637)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2013:2637",
+   "date": "2013-06-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Toepasselijkheid van art. 7:46d. lid 1 BW op de koop op afstand van energie. Leverancier heeft niet aan haar informatieverplichting voldaan omtrent de bedenktijd van 7 werkdagen. Ontbinding door koper heeft als tijdig te gelden en de vordering van de leverancier op grond van overeenkomst wordt afgewezen. Gedeeltelijke toewijzing vordering leverancier op grond van ongerechtvaardigde verrijking.",
+   "source": "civiel",
+   "first_seen": "2013-07-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet, regeling afnemers en monitoring"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Levering energie. Bestaan van een overeenkomst is niet vast komen te staan. Veroordeling tot betaling op basis van ongerechtvaardigde… (ECLI:NL:GHARL:2013:CA1493)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:CA1493",
