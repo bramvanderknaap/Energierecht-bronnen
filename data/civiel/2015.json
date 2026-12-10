@@ -2,10 +2,99 @@
  "jaar": 2015,
  "maanden": [
   "2015-01",
-  "2015-02"
+  "2015-02",
+  "2015-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Uitleg overeenkomst ten aanzien van bemoeienis met de aanleg van een windmolenpark. Stellingen van eiser zijn niet op voorhand aannemelijk.… (ECLI:NL:GHARL:2015:2356)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:2356",
+   "date": "2015-03-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg overeenkomst ten aanzien van bemoeienis met de aanleg van een windmolenpark. Stellingen van eiser zijn niet op voorhand aannemelijk. Verweer is gemotiveerd en consistent. Geen bewijsaanbod eiser.",
+   "source": "civiel",
+   "first_seen": "2015-03-31T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: warmtelevering, aansluitbijdrage, NMDA-beginsel (ECLI:NL:RBOBR:2015:1734)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2015:1734",
+   "date": "2015-03-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "warmtelevering, aansluitbijdrage, NMDA-beginsel",
+   "source": "civiel",
+   "first_seen": "2015-03-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmtebesluit"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting (ECLI:NL:RBNNE:2015:1482)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2015:1482",
+   "date": "2015-03-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting",
+   "source": "civiel",
+   "first_seen": "2015-03-26T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasaansluiting"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting (ECLI:NL:RBNNE:2015:2106)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2015:2106",
+   "date": "2015-03-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting",
+   "source": "civiel",
+   "first_seen": "2015-04-30T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasaansluiting"
+  },
+  {
+   "title": "Rechtbank Limburg: Warmteregeling artt. 5 lid 3 onderdeel b en 7 lid 6. Op 1 januari 2014 dient de onderbrekingsbevoegdheid van de energieleverancier te… (ECLI:NL:RBLIM:2015:2278)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2015:2278",
+   "date": "2015-03-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Warmteregeling artt. 5 lid 3 onderdeel b en 7 lid 6. Op 1 januari 2014 dient de onderbrekingsbevoegdheid van de energieleverancier te worden uitgeoefend met inachtneming van de bepalingen in die Regeling omdat de Regeling onmiddellijke werking heeft. Gedaagde heeft de ontvangst van de aanmaningen niet betwist en gesteld noch gebleken is dat gedaagde heeft gereageerd op het gedane aanbod als bedoel",
+   "source": "civiel",
+   "first_seen": "2015-03-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmteregeling"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Binnen dit kort geding is voldoende aannemelijk geworden dat Eneco op grond van artikel 3.39 AW een onderhandelingsprocedure zonder… (ECLI:NL:RBROT:2015:1679)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2015:1679",
+   "date": "2015-03-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Binnen dit kort geding is voldoende aannemelijk geworden dat Eneco op grond van artikel 3.39 AW een onderhandelingsprocedure zonder aankondiging mocht doorlopen.",
+   "source": "civiel",
+   "first_seen": "2015-03-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "eneco"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete; verhoging van het onderzoeksbudget; art. 2:350 lid 3 BW (ECLI:NL:GHAMS:2015:807)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:807",
+   "date": "2015-03-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete; verhoging van het onderzoeksbudget; art. 2:350 lid 3 BW",
+   "source": "civiel",
+   "first_seen": "2015-03-11T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Den Haag: - (ECLI:NL:GHDHA:2015:1125)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1125",
+   "date": "2015-03-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "-",
+   "source": "civiel",
+   "first_seen": "2015-05-12T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Greenchoice"
+  },
   {
    "title": "Rechtbank Zeeland-West-Brabant: Verplichting voor Dow, als houder van een ontheffing van een particulier net, om het systeemdienstentarief (STD) aan TenneT, beheerder van… (ECLI:NL:RBZWB:2015:3497)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2015:3497",
