@@ -1,10 +1,55 @@
 {
  "jaar": 2014,
  "maanden": [
-  "2014-01"
+  "2014-01",
+  "2014-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: OK; voorzitter OK; enquete; machtiging mededeling uit het onderzoeksverslag aan derden; artikel 2:353 lid 3 BW (ECLI:NL:GHAMS:2014:424)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:424",
+   "date": "2014-02-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; voorzitter OK; enquete; machtiging mededeling uit het onderzoeksverslag aan derden; artikel 2:353 lid 3 BW",
+   "source": "civiel",
+   "first_seen": "2014-02-19T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Incident tot schorsing uitvoerbaarverklaring bij voorraad. Vordering in kort geding tot overlegging van gegevens; exhibitieplicht (artikel… (ECLI:NL:GHDHA:2014:247)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2014:247",
+   "date": "2014-02-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incident tot schorsing uitvoerbaarverklaring bij voorraad. Vordering in kort geding tot overlegging van gegevens; exhibitieplicht (artikel 843a Rv). Belangenafweging.",
+   "source": "civiel",
+   "first_seen": "2014-02-11T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Greenchoice"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst tot levering van energie. Betwisting wilsovereenstemming ten aanzien van de levering van gas. Schending van wettelijke regels… (ECLI:NL:GHARL:2014:999)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:999",
+   "date": "2014-02-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van energie. Betwisting wilsovereenstemming ten aanzien van de levering van gas. Schending van wettelijke regels inzake de koop op afstand? Contractuele bedenktijd. Annulering is in de gegeven omstandigheden tijdig geschied. Vergoeding van de waarde van het geleverde gas ex artikel 6:203 lid 1 BW in de gegeven omstandigheden niet redelijk (artikel 6:210 lid 2 BW). Uitblij",
+   "source": "civiel",
+   "first_seen": "2014-02-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van elektriciteit, levering van gas, levering van energie"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Korte samenvatting: Contradictoir. Eigendom van leidingen van een netwerk in andermans grond. Onderhoud daarvan (ECLI:NL:RBOBR:2014:526)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2014:526",
+   "date": "2014-02-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Korte samenvatting: Contradictoir. Eigendom van leidingen van een netwerk in andermans grond. Onderhoud daarvan.",
+   "source": "civiel",
+   "first_seen": "2014-02-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
   {
    "title": "Rechtbank Gelderland: Stopzetting van levering van lagedrukstoom en drinkwater aan gedaagden (ontwikkelings- en productiebedrijven) op zichzelf gerechtvaardigd… (ECLI:NL:RBGEL:2014:1796)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2014:1796",
