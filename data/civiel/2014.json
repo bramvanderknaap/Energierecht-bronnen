@@ -5,10 +5,66 @@
   "2014-02",
   "2014-03",
   "2014-04",
-  "2014-05"
+  "2014-05",
+  "2014-06"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Midden-Nederland: Leidingschade. Beroep op verjaring. Rechtsgeldige stuitingshandeling door schuldeiser? (ECLI:NL:RBMNE:2014:2478)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:2478",
+   "date": "2014-06-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leidingschade. Beroep op verjaring. Rechtsgeldige stuitingshandeling door schuldeiser?",
+   "source": "civiel",
+   "first_seen": "2014-06-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Schadevergoeding na onterechte opzegging overeenkomst met <persoon 1>. Berekening schadevergoeding; gaat het om vervangende of aanvullende… (ECLI:NL:RBROT:2014:6057)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:6057",
+   "date": "2014-06-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadevergoeding na onterechte opzegging overeenkomst met <persoon 1>. Berekening schadevergoeding; gaat het om vervangende of aanvullende omzet?",
+   "source": "civiel",
+   "first_seen": "2014-07-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Beperkt recht Belemmeringenwet privaatrecht. Beperkt recht tot aanleg gastransportleiding, afsluiter en afsluiterkooi omvat recht op… (ECLI:NL:GHARL:2014:5015)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:5015",
+   "date": "2014-06-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beperkt recht Belemmeringenwet privaatrecht. Beperkt recht tot aanleg gastransportleiding, afsluiter en afsluiterkooi omvat recht op toegang tot dienend perceel. Op basis van objectieve uitleg vestigingsakte en feitelijke kenmerken is Gasunie gerechtigd een verharde weg aan te leggen.",
+   "source": "civiel",
+   "first_seen": "2014-06-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasunie"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Kort geding. Instandhouding van toevoer van energielevering en water aan de gehuurde bedrijfsruimte (7:230a BW). Spoedeisend belang. Uitleg… (ECLI:NL:GHARL:2014:4846)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:4846",
+   "date": "2014-06-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Instandhouding van toevoer van energielevering en water aan de gehuurde bedrijfsruimte (7:230a BW). Spoedeisend belang. Uitleg overeenkomst. Afweging belangen.",
+   "source": "civiel",
+   "first_seen": "2014-06-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Hoge Raad: Enquêterecht. Is door ondernemingskamer gehoorde onderzoeker partij of belanghebbende in de zin van art. 426 Rv? Taak onderzoeker; art.… (ECLI:NL:HR:2014:1403)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2014:1403",
+   "date": "2014-06-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Enquêterecht. Is door ondernemingskamer gehoorde onderzoeker partij of belanghebbende in de zin van art. 426 Rv? Taak onderzoeker; art. 2:345, 351, 352 en 352a BW. Dient onderzoeker (i) een kopie van gespreksopnames ter beschikking van geïnterviewde personen te stellen, en (ii) hun opmerkingen en wijzigingsvoorstellen in het gespreksverslag te verwerken?",
+   "source": "civiel",
+   "first_seen": "2014-06-13T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
   {
    "title": "Rechtbank Rotterdam: Brand in silo waarin houtpellets waren opgeslagen. Wie is de wederpartij van de bewaarnemer? Bewaarneming. Artt. 7:602, 602 en 608 BW. Geen… (ECLI:NL:RBROT:2014:5311)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:5311",
