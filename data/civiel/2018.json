@@ -4,10 +4,99 @@
   "2018-01",
   "2018-02",
   "2018-03",
-  "2018-04"
+  "2018-04",
+  "2018-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Limburg: Vordering tot vaststelling van de betalingsverplichting van de huurder op een bedrag van € 3.091,26 nadat de huurcommissie de… (ECLI:NL:RBLIM:2018:4914)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:4914",
+   "date": "2018-05-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot vaststelling van de betalingsverplichting van de huurder op een bedrag van € 3.091,26 nadat de huurcommissie de betalingsverplichting op € 1.410,56 per jaar had vastgesteld. De huurcommissie heeft de financiële stukken van de verhuurder niet meegenomen bij de beoordeling omdat deze te laat waren ingeleverd en de betalingsverplichting vastgesteld op 50% van de verbruiksnorm. Omdat doo",
+   "source": "civiel",
+   "first_seen": "2018-05-25T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "warmtelevering"
+  },
+  {
+   "title": "Rechtbank Den Haag: artikel 3:94 BW cessie, generieke omschrijving over te dragen vordering in de koopovereenkomst voldoende, artikel 6:177 BW, artikel 6:177a… (ECLI:NL:RBDHA:2018:6517)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:6517",
+   "date": "2018-05-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "artikel 3:94 BW cessie, generieke omschrijving over te dragen vordering in de koopovereenkomst voldoende, artikel 6:177 BW, artikel 6:177a BW, aardbeving schade.",
+   "source": "civiel",
+   "first_seen": "2018-06-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Hoewel het vreemd is dat de man die overstapte naar energieleverancier Oxxio niet minder, maar zo’n anderhalf keer meer ging betalen, moet… (ECLI:NL:RBAMS:2018:3766)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:3766",
+   "date": "2018-05-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Hoewel het vreemd is dat de man die overstapte naar energieleverancier Oxxio niet minder, maar zo’n anderhalf keer meer ging betalen, moet hij zijn rekening wel gewoon betalen.",
+   "source": "civiel",
+   "first_seen": "2018-05-31T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, oxxio"
+  },
+  {
+   "title": "Hoge Raad: Onrechtmatige daad. Schade aan elektriciteitskabel bij graafwerkzaamheden (slaan damwand). Graafmelding (KLIC-melding), informatie over… (ECLI:NL:HR:2018:772)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2018:772",
+   "date": "2018-05-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige daad. Schade aan elektriciteitskabel bij graafwerkzaamheden (slaan damwand). Graafmelding (KLIC-melding), informatie over ligging kabels. Verplichting netbeheerder om kabels met nauwkeurigheid van één meter in te tekenen, art. 5 lid 2 Besluit informatie-uitwisseling ondergrondse netten (BION). Zorgplicht grondroerder, onderzoek naar nabijgelegen kabels, graven van proefsleuven, art. ",
+   "source": "civiel",
+   "first_seen": "2018-05-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Uitleg dienstenovereenkomst tussen EET en Greenchoice; entire agreement clausule; grote betekenis taalkundige uitleg; overige… (ECLI:NL:GHDHA:2018:1089)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2018:1089",
+   "date": "2018-05-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg dienstenovereenkomst tussen EET en Greenchoice; entire agreement clausule; grote betekenis taalkundige uitleg; overige omstandigheden van het geval.",
+   "source": "civiel",
+   "first_seen": "2018-05-04T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, systeemcode"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Beslissing na bewijslevering. Tegenbewijs niet geleverd: bewijs is niet ontzenuwd. Geleverde windmolen was niet-conform omdat deze de… (ECLI:NL:GHARL:2018:4302)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:4302",
+   "date": "2018-05-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beslissing na bewijslevering. Tegenbewijs niet geleverd: bewijs is niet ontzenuwd. Geleverde windmolen was niet-conform omdat deze de redelijkerwijs te verwachten opbrengst niet kon leveren. Ontbinding koopovereenkomst op grond van deze non-conformiteit. Verwijzing naar de rol voor nader debat over de hoogte van de schadepost “niet genoten opbrengst”.",
+   "source": "civiel",
+   "first_seen": "2018-05-08T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Overijssel: De netbeheerder is niet verplicht een aansluiting te verzorgen naar een gekraakt pand indien de eigenaar van dat pand zich tegen een… (ECLI:NL:RBOVE:2018:1572)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2018:1572",
+   "date": "2018-05-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De netbeheerder is niet verplicht een aansluiting te verzorgen naar een gekraakt pand indien de eigenaar van dat pand zich tegen een aansluiting verzet. Indien er een civielrechtelijk geschil bestaat tussen de krakers en de eigenaar van het pand, dienen die krakers zich tot de civiele rechter te wenden om toestemming te verkrijgen van de eigenaar. Anders gezegd, de krakers moeten niet bij de netbe",
+   "source": "civiel",
+   "first_seen": "2018-05-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Goederenrecht. Eigendom net. Overgangsrecht art. 155a ONBW. Bevoegde aanlegger in de zin van art. 5:20 lid 2 BW. Onrechtmatige daad.… (ECLI:NL:RBGEL:2018:2623)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2018:2623",
+   "date": "2018-05-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Goederenrecht. Eigendom net. Overgangsrecht art. 155a ONBW. Bevoegde aanlegger in de zin van art. 5:20 lid 2 BW. Onrechtmatige daad. Waardeloosheid inschrijving. Schadevergoeding anders dan in geld. Bewijsopdracht.",
+   "source": "civiel",
+   "first_seen": "2018-06-14T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
   {
    "title": "Rechtbank Limburg: Vordering ter incasso van twee energierekeningen tegen de juiste persoon ingesteld ? Lichtvaardig en onzorgvuldig (buiten)processueel… (ECLI:NL:RBLIM:2018:3092)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:3092",
