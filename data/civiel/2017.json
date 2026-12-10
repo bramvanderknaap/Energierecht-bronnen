@@ -5,10 +5,99 @@
   "2017-02",
   "2017-03",
   "2017-04",
-  "2017-05"
+  "2017-05",
+  "2017-06"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Amsterdam: geschil over afrekening energie (ECLI:NL:RBAMS:2017:10690)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:10690",
+   "date": "2017-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "geschil over afrekening energie",
+   "source": "civiel",
+   "first_seen": "2021-03-17T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, meetcode"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Aardbevingskamer. Aansprakelijkheid staat. Benoeming deskundigen (ECLI:NL:RBNNE:2017:2257)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:2257",
+   "date": "2017-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aardbevingskamer. Aansprakelijkheid staat. Benoeming deskundigen.",
+   "source": "civiel",
+   "first_seen": "2017-06-27T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: De rechtbank is voornemens prejudiciële vragen te stellen aan de Hoge Raad in een zogenoemde NAM-zaak. Partijen worden in de gelegenheid… (ECLI:NL:RBNNE:2017:5257)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:5257",
+   "date": "2017-06-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De rechtbank is voornemens prejudiciële vragen te stellen aan de Hoge Raad in een zogenoemde NAM-zaak. Partijen worden in de gelegenheid gesteld op de door de rechtbank voorgestelde vragen te reageren.",
+   "source": "civiel",
+   "first_seen": "2018-07-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Aardbevingskamer. Waardedaling woning bij verkoop (ECLI:NL:RBNNE:2017:2176)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:2176",
+   "date": "2017-06-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aardbevingskamer. Waardedaling woning bij verkoop.",
+   "source": "civiel",
+   "first_seen": "2017-06-19T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Gelderland: eisende partij vordert een verbod op het in gebruik nemen door Tennet van de hoogspanningsverbinding Doetinchem-Wesel. De… (ECLI:NL:RBGEL:2017:3450)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:3450",
+   "date": "2017-06-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "eisende partij vordert een verbod op het in gebruik nemen door Tennet van de hoogspanningsverbinding Doetinchem-Wesel. De voorzieningenrechter wijst de vorderingen van eisende partij af. Niet is gebleken dat de hoogspanningsverbinding niet aan de NEN-norm voldoet. Verder is niet aannemelijk dat de brandveiligheid slechter wordt door de aanwezigheid van de hoogspanningsverbinding. Ook hoeft het def",
+   "source": "civiel",
+   "first_seen": "2017-07-03T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "tennet"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Vergunning verleend voor de bouw van 9 windturbines bij Delta Park ‘Neeltje Jans’. Verbod gevraagd voor de bouw van windturbines 8 en 9,… (ECLI:NL:RBMNE:2017:2871)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2017:2871",
+   "date": "2017-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vergunning verleend voor de bouw van 9 windturbines bij Delta Park ‘Neeltje Jans’. Verbod gevraagd voor de bouw van windturbines 8 en 9, omdat de realisatie en exploitatie van het windpark onrechtmatig is vanwege de onrechtmatige hinder, gevaarzetting en een onaanvaardbare belemmering van de bedrijfsvoering, waardoor schade wordt geleden. Grensvlak bestuursrecht en civiel recht.",
+   "source": "civiel",
+   "first_seen": "2017-06-15T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine, windpark"
+  },
+  {
+   "title": "Rechtbank Limburg: Eindafrekening energieleverancier. Eindmeterstanden door afnemer doorgegeven. De beginmeterstanden niet. Deze worden door de… (ECLI:NL:RBLIM:2017:5374)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2017:5374",
+   "date": "2017-06-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eindafrekening energieleverancier. Eindmeterstanden door afnemer doorgegeven. De beginmeterstanden niet. Deze worden door de energieleverancier geschat, die aansluiting zoekt bij het ESDN register. (Hoge) afrekening dient betaald te worden.",
+   "source": "civiel",
+   "first_seen": "2017-06-08T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Den Haag: Geschil over afwikkeling kabelschade, welke eerst voorlopig en enige tijd later definitief wordt hersteld en separaat wordt gefactureerd.… (ECLI:NL:RBDHA:2017:6240)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:6240",
+   "date": "2017-06-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over afwikkeling kabelschade, welke eerst voorlopig en enige tijd later definitief wordt hersteld en separaat wordt gefactureerd. Beroep op rechtsverwerking met betrekking tot de factuur voor het definitieve herstel. Dit beroep gaat onder de gegeven omstandigheden op.",
+   "source": "civiel",
+   "first_seen": "2017-06-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Rechtbank Gelderland: Verbintenissenrecht. Aan rechthebbenden te betalen vergoeding voor het dulden van een hoogspanningsleiding in hun grond. Uitleg van een… (ECLI:NL:RBGEL:2017:3035)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:3035",
