@@ -7,10 +7,66 @@
   "2014-04",
   "2014-05",
   "2014-06",
-  "2014-07"
+  "2014-07",
+  "2014-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Oost-Brabant: warmtelevering, aansluitkosten, periodieke aansluitbijdrage (ECLI:NL:RBOBR:2014:5228)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2014:5228",
+   "date": "2014-08-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "warmtelevering, aansluitkosten, periodieke aansluitbijdrage",
+   "source": "civiel",
+   "first_seen": "2014-09-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmtebesluit"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: De Overheden (de provincies Groningen en Drenthe en meerdere in deze provincies gelegen gemeenten) claimen het eigendom van het openbare… (ECLI:NL:RBNNE:2014:4581)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:4581",
+   "date": "2014-08-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De Overheden (de provincies Groningen en Drenthe en meerdere in deze provincies gelegen gemeenten) claimen het eigendom van het openbare verlichtingsnet (het OV-net). Aktiva claimt het eigendom van het gehele laagspanningsnet, waar het OV-net onderdeel vanuit maakt. De Overheden hebben een (openbare) dagvaarding uitgebracht en deze dagvaarding ingeschreven in de openbare registers. Op grond van ar",
+   "source": "civiel",
+   "first_seen": "2014-09-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Gelet op de omstandigheden van het geval mag men een duurovereenkomst ontbinden en schadevergoeding vorderen bij faillissement van de… (ECLI:NL:RBAMS:2014:5716)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2014:5716",
+   "date": "2014-08-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gelet op de omstandigheden van het geval mag men een duurovereenkomst ontbinden en schadevergoeding vorderen bij faillissement van de wederpartij zoals overeengekomen tussen partijen. Het beroep op deze bepalingen is, mede gelet op de wettelijke bevoegdheden van partijen, niet onaanvaardbaar. Een zelf aangevraagd faillissement kan worden opgevat als een mededeling van de contractspartij dat zij in",
+   "source": "civiel",
+   "first_seen": "2014-09-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NUON"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting (ECLI:NL:RBNNE:2014:6846)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:6846",
+   "date": "2014-08-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "huur bedrijfsruimte en onrechtmatige daad verhuurder fout in gasaansluiting",
+   "source": "civiel",
+   "first_seen": "2015-04-30T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasaansluiting"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: energieleverancier vraagt extra zekerheid door verpandingen voor betaling gas aan tuinder; tuinder ontbindt met recht de overeenkomst;… (ECLI:NL:GHSHE:2014:2969)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:2969",
+   "date": "2014-08-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "energieleverancier vraagt extra zekerheid door verpandingen voor betaling gas aan tuinder; tuinder ontbindt met recht de overeenkomst; verzuim zonder ingebrekestelling (art. 6:80 lid 1 sub b BW).",
+   "source": "civiel",
+   "first_seen": "2014-08-26T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
   {
    "title": "Gerechtshof Amsterdam: OK; Enquete; benoeming/aanwijzing bestuurder en onderzoeker; artikel 2:349a lid 2, 350 lid 1 BW (ECLI:NL:GHAMS:2014:3079)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:3079",
