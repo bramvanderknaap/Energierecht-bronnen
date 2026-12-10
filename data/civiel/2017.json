@@ -11,10 +11,121 @@
   "2017-08",
   "2017-09",
   "2017-10",
-  "2017-11"
+  "2017-11",
+  "2017-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Amsterdam: Voorlopige voorziening ex artikel 287 lid 4 Fw, strekkende tot hervatting van energielevering (ECLI:NL:RBAMS:2017:9802)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:9802",
+   "date": "2017-12-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voorlopige voorziening ex artikel 287 lid 4 Fw, strekkende tot hervatting van energielevering.",
+   "source": "civiel",
+   "first_seen": "2017-12-28T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: De invulling van de participatie in het windmolenpark Noordoostpolder van 32 boeren verenigd in de Westermeerwindgroep is nog niet… (ECLI:NL:RBMNE:2017:6285)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2017:6285",
+   "date": "2017-12-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De invulling van de participatie in het windmolenpark Noordoostpolder van 32 boeren verenigd in de Westermeerwindgroep is nog niet duidelijk. Er is een overeenkomst tussen de boeren en Westermeerwind BV, maar tegen welke de prijs de boeren kunnen deelnemen kan nog niet worden vastgesteld. Daarvoor is nader onderzoek nodig. Dat heeft de rechtbank Midden-Nederland vandaag in een tussenvonnis beslist",
+   "source": "civiel",
+   "first_seen": "2017-12-19T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine, windmolen"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: De rechtbank is van oordeel dat het zonnepark is te beschouwen als een onroerende zaak. Er is getoetst aan de hand van de… (ECLI:NL:RBNHO:2017:11385)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:11385",
+   "date": "2017-12-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De rechtbank is van oordeel dat het zonnepark is te beschouwen als een onroerende zaak. Er is getoetst aan de hand van de portacabin-criteria. Het zonnepark is door natrekking eigendom van de verhuurder van grond, de gemeente. Het zonnepark is verkocht door curator. Er is geen sprake van onrechtmatig handelen. Het wegbreekrecht opgenomen in artikel 7:216 BW komt in dit geval niet alleen aan de (ho",
+   "source": "civiel",
+   "first_seen": "2018-01-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "zonnepark"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Verstekzaak. Energieleveranties (ECLI:NL:GHARL:2017:11168)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:11168",
+   "date": "2017-12-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verstekzaak. Energieleveranties.",
+   "source": "civiel",
+   "first_seen": "2017-12-19T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "E.ON"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Openbare drinkwatervoorziening. Individuele relatie tussen iedere gemeente en de waterleidingmaatschappij (Brabant Water). Publieke… (ECLI:NL:GHSHE:2017:5907)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2017:5907",
+   "date": "2017-12-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Openbare drinkwatervoorziening. Individuele relatie tussen iedere gemeente en de waterleidingmaatschappij (Brabant Water). Publieke verantwoordelijkheden. Opzegging van duurovereenkomsten. Redelijkheid en billijkheid in verband met de aard van de overeenkomst. Opzegging mogelijk. Geen zwaarwegende grond vereist. Gemeenten niet onzorgvuldig gehandeld. Geen langere opzegtermijn vereist. Geen (schade",
+   "source": "civiel",
+   "first_seen": "2017-12-28T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (7x)"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Berekeningswijze huurprijs – woningwaardering – puntenaantal – maximaal redelijke huur – prijs/kwaliteit vs. streefhuurpercentage –… (ECLI:NL:RBOBR:2017:6499)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2017:6499",
+   "date": "2017-12-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Berekeningswijze huurprijs – woningwaardering – puntenaantal – maximaal redelijke huur – prijs/kwaliteit vs. streefhuurpercentage – aanvangshuurprijs – huurverhogingen – uitspraken Huurcommissie – verklaring van recht",
+   "source": "civiel",
+   "first_seen": "2017-12-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Failissement V.O.F. Aardwarmte Den Haag (ADH). Inspanningsverbintenis ADH tot levering aardwarmte. Geen tekortkoming ADH. Ten onrechte… (ECLI:NL:RBDHA:2017:14711)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:14711",
+   "date": "2017-12-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Failissement V.O.F. Aardwarmte Den Haag (ADH). Inspanningsverbintenis ADH tot levering aardwarmte. Geen tekortkoming ADH. Ten onrechte ontbinding overeenkomst door Haag Wonen. Haag Wonen is contractuele boete verschuldigd, geen schadevergoeding.",
+   "source": "civiel",
+   "first_seen": "2017-12-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Klachtplicht. Non-conformiteit bij aankoop windturbine. Tegenbewijs. Tijdig geklaagd over te lage productie windturbine en defect onderdeel… (ECLI:NL:GHARL:2017:10926)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:10926",
+   "date": "2017-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Klachtplicht. Non-conformiteit bij aankoop windturbine. Tegenbewijs. Tijdig geklaagd over te lage productie windturbine en defect onderdeel daarvan. Voorshands is bewezen dat opbrengst van 6.000 kW is overeengekomen/verwacht mocht worden. Tegenbewijs aangeboden. Bewijsopdracht.",
+   "source": "civiel",
+   "first_seen": "2017-12-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Eiser heeft in 2010 de levering van stadsverwarming door Nuon opgezegd. Nuon levert geen warmte meer, maar brengt ieder jaar het zogenaamde… (ECLI:NL:RBMNE:2017:6021)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2017:6021",
+   "date": "2017-12-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiser heeft in 2010 de levering van stadsverwarming door Nuon opgezegd. Nuon levert geen warmte meer, maar brengt ieder jaar het zogenaamde vastrecht in rekening voor de in de huurwoning bevindende installatie. Nuon beroept zich op haar algemene voorwaarden waarin is opgenomen dat gebruiker toestemming moet vragen aan de eigenaar van de woning om de installatie weg te laten halen. Dan zal geen vas",
+   "source": "civiel",
+   "first_seen": "2017-12-07T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stadsverwarming, nuon"
+  },
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: Kort geding. De koopovereenkomst m.b.t. een WKO-systeem tussen de gemeente en DNWG kan niet als een aanbestedingsplichtige concessie voor… (ECLI:NL:RBZWB:2017:7935)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2017:7935",
+   "date": "2017-12-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. De koopovereenkomst m.b.t. een WKO-systeem tussen de gemeente en DNWG kan niet als een aanbestedingsplichtige concessie voor diensten of werken worden aangemerkt",
+   "source": "civiel",
+   "first_seen": "2017-12-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
   {
    "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een… (ECLI:NL:RBDHA:2017:13877)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:13877",
