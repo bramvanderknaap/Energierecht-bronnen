@@ -4,10 +4,77 @@
   "2013-01",
   "2013-02",
   "2013-03",
-  "2013-04"
+  "2013-04",
+  "2013-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Levering energie. Bestaan van een overeenkomst is niet vast komen te staan. Veroordeling tot betaling op basis van ongerechtvaardigde… (ECLI:NL:GHARL:2013:CA1493)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:CA1493",
+   "date": "2013-05-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Levering energie. Bestaan van een overeenkomst is niet vast komen te staan. Veroordeling tot betaling op basis van ongerechtvaardigde verrijking.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering energie"
+  },
+  {
+   "title": "Gerechtshof Den Haag: afspraken energieleveranciers betreffende meterstanden; in rekening brengen van door voorgangers geleverde energie (ECLI:NL:GHDHA:2013:1531)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:1531",
+   "date": "2013-05-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "afspraken energieleveranciers betreffende meterstanden; in rekening brengen van door voorgangers geleverde energie",
+   "source": "civiel",
+   "first_seen": "2013-06-23T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Aanbesteding; eiseres is te laat met haar bezwaren tegen het gunningsbesluit. zij heeft in de gegeven omstandigheden onvoldoende… (ECLI:NL:RBROT:2013:CA1242)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2013:CA1242",
+   "date": "2013-05-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding; eiseres is te laat met haar bezwaren tegen het gunningsbesluit. zij heeft in de gegeven omstandigheden onvoldoende voortvarend gehandeld.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Overeenkomst op afstand (ECLI:NL:GHSHE:2013:BZ9979)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2013:BZ9979",
+   "date": "2013-05-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst op afstand.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Elektriciteitswet. Transport van elektriciteit via hoogspanningsnet. Geen gronden om van gereguleerd tarief af te wijken (ECLI:NL:GHAMS:2013:BZ9566)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:BZ9566",
+   "date": "2013-05-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Elektriciteitswet. Transport van elektriciteit via hoogspanningsnet. Geen gronden om van gereguleerd tarief af te wijken.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Mankementen aan (klimaat- en parkeer-)installaties van geavanceerd kantoorgebouw. Gebreken ex art. 7:204? Functioneren van installaties in… (ECLI:NL:RBAMS:2013:CA0559)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2013:CA0559",
+   "date": "2013-05-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mankementen aan (klimaat- en parkeer-)installaties van geavanceerd kantoorgebouw. Gebreken ex art. 7:204? Functioneren van installaties in casu kernverplichting van verhuurder. Geen ontbinding ex art. 7:210 BW, in beginsel wel aanleiding voor huurprijsvermindering ex art. 7:207 BW.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmteregeling"
+  },
   {
    "title": "Rechtbank Amsterdam: De kantonrechter heeft de huurovereenkomst tussen huurder en verhuurder ontbonden en huurder bij verstek veroordeeld tot ontruiming van de… (ECLI:NL:RBAMS:2013:CA1564)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2013:CA1564",
