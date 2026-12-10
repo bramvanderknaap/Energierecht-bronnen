@@ -6,10 +6,77 @@
   "2014-03",
   "2014-04",
   "2014-05",
-  "2014-06"
+  "2014-06",
+  "2014-07"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete; benoeming/aanwijzing bestuurder en onderzoeker; artikel 2:349a lid 2, 350 lid 1 BW (ECLI:NL:GHAMS:2014:3079)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:3079",
+   "date": "2014-07-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete; benoeming/aanwijzing bestuurder en onderzoeker; artikel 2:349a lid 2, 350 lid 1 BW.",
+   "source": "civiel",
+   "first_seen": "2014-08-04T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Vraag of gastransportovereenkomsten rechtsgeldig zijn opgezegd (ECLI:NL:RBNNE:2014:3588)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:3588",
+   "date": "2014-07-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag of gastransportovereenkomsten rechtsgeldig zijn opgezegd",
+   "source": "civiel",
+   "first_seen": "2014-07-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete; onderzoek bevolen; onmiddellijke voorzieningen getroffen; schorsing van een bestuurder en benoeming van een onafhankelijke… (ECLI:NL:GHAMS:2014:2754)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:2754",
+   "date": "2014-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete; onderzoek bevolen; onmiddellijke voorzieningen getroffen; schorsing van een bestuurder en benoeming van een onafhankelijke bestuurder; art. 2:345, 349a lid 2, 350 lid 1 BW.",
+   "source": "civiel",
+   "first_seen": "2014-07-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete: Wanbeleid; 2e fase; voorzieningen getroffen; bestuurder ontslagen, bestuurder benoemd, overdracht aandelen ten titel van… (ECLI:NL:GHAMS:2014:2691)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:2691",
+   "date": "2014-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete: Wanbeleid; 2e fase; voorzieningen getroffen; bestuurder ontslagen, bestuurder benoemd, overdracht aandelen ten titel van beheer; benoeming raad van commissarissen; verhaal van onderzoekskosten; veroordeling tot betaling van onderzoekskosten; artikel 2:354, 355, 356 BW",
+   "source": "civiel",
+   "first_seen": "2014-07-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Verwijdering gedeelte van een beukenhaag naar aanleiding van een geschil over eigendom van de betreffende strook gron tussen bewoner en… (ECLI:NL:RBNNE:2014:3287)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:3287",
+   "date": "2014-07-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verwijdering gedeelte van een beukenhaag naar aanleiding van een geschil over eigendom van de betreffende strook gron tussen bewoner en energiemaatschappij/netbeheerder.",
+   "source": "civiel",
+   "first_seen": "2014-07-07T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Samenwerking in VOF mbt windmolens. Rectificatie brief van 2 vennoten (ECLI:NL:RBNNE:2014:3288)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:3288",
+   "date": "2014-07-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Samenwerking in VOF mbt windmolens. Rectificatie brief van 2 vennoten.",
+   "source": "civiel",
+   "first_seen": "2014-07-07T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
   {
    "title": "Rechtbank Midden-Nederland: Leidingschade. Beroep op verjaring. Rechtsgeldige stuitingshandeling door schuldeiser? (ECLI:NL:RBMNE:2014:2478)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:2478",
