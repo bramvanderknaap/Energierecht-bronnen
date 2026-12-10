@@ -9,10 +9,66 @@
   "2015-06",
   "2015-07",
   "2015-08",
-  "2015-09"
+  "2015-09",
+  "2015-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Gelderland: Schadestaatprocedure (zie ECLI:NL:RBGEL:2014:6924: verwijzing naar schadestaatprocedure). Causaal verband tussen onrechtmatig beslag en… (ECLI:NL:RBGEL:2015:7247)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:7247",
+   "date": "2015-10-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadestaatprocedure (zie ECLI:NL:RBGEL:2014:6924: verwijzing naar schadestaatprocedure). Causaal verband tussen onrechtmatig beslag en gestelde schade door vertraging in de bouw van twee windmolenparken in Duitsland ontbreekt, zodat de vordering tot vergoeding van die schade wordt afgewezen.",
+   "source": "civiel",
+   "first_seen": "2015-11-20T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Gelderland: Gedaagde wil ten behoeve van een op een perceel van eiser aan te leggen openbaar werk van algemeen nut als bedoeld in de Belemmeringenwet… (ECLI:NL:RBGEL:2015:7589)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:7589",
+   "date": "2015-10-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde wil ten behoeve van een op een perceel van eiser aan te leggen openbaar werk van algemeen nut als bedoeld in de Belemmeringenwet privaatrecht (Bp) een modelovereenkomst sluiten met eiser ter vestiging van een opstalrecht. De rechtbank wijst de vordering van eiser, kort gezegd inhoudende dat gedaagde wordt verplicht te (blijven) trachten met hem een minnelijke overeenstemming te bereiken t",
+   "source": "civiel",
+   "first_seen": "2015-12-07T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "TENNET"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Vordering op grond van energielevering; juistheid meterstanden onvoldoende gemotiveerd betwist (ECLI:NL:GHDHA:2015:2747)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:2747",
+   "date": "2015-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering op grond van energielevering; juistheid meterstanden onvoldoende gemotiveerd betwist.",
+   "source": "civiel",
+   "first_seen": "2015-10-06T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: Artikel 21 Rv waarheidsvinding. De gemachtigde van eiseres (Webcasso) geeft bij dagvaarding een compleet verkeerde voorstelling van zaken.… (ECLI:NL:RBZWB:2015:6488)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2015:6488",
+   "date": "2015-10-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 21 Rv waarheidsvinding. De gemachtigde van eiseres (Webcasso) geeft bij dagvaarding een compleet verkeerde voorstelling van zaken. Er is niets vermeld over een reeds eerder gewezen verstekvonnis met betrekking tot dezelfde vordering. De kantonrechter acht deze gang van zaken in strijd met de eisen van een goede procesorde. Dit is niet een wijze van procederen die mag worden verwacht van ee",
+   "source": "civiel",
+   "first_seen": "2015-10-09T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
+  {
+   "title": "Gerecht in eerste aanleg van Curaçao: Afsluiting stroom door energieleverancier wegens achterstand betaling van ongeregistreerd verbruik. Klant te goeder trouw, afsluiting in de… (ECLI:NL:OGEAC:2015:39)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:OGEAC:2015:39",
+   "date": "2015-10-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting stroom door energieleverancier wegens achterstand betaling van ongeregistreerd verbruik. Klant te goeder trouw, afsluiting in de omstandigheden van het geval naar maatstaven van redelijkheid en billijkheid onaanvaardbaar.",
+   "source": "civiel",
+   "first_seen": "2016-08-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
   {
    "title": "Rechtbank Zeeland-West-Brabant: wraking (ECLI:NL:RBZWB:2015:6354)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2015:6354",
