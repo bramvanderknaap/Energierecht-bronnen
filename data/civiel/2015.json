@@ -8,10 +8,88 @@
   "2015-05",
   "2015-06",
   "2015-07",
-  "2015-08"
+  "2015-08",
+  "2015-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: wraking (ECLI:NL:RBZWB:2015:6354)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2015:6354",
+   "date": "2015-09-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "wraking",
+   "source": "civiel",
+   "first_seen": "2015-10-02T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "energieleverancier (6x)"
+  },
+  {
+   "title": "Rechtbank Limburg: Gecedeerde vordering energieleverancier jegens consument op alle onderdelen voor kritiek en correctie vatbaar. Gebrekkig procederen mondt… (ECLI:NL:RBLIM:2015:8177)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2015:8177",
+   "date": "2015-09-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gecedeerde vordering energieleverancier jegens consument op alle onderdelen voor kritiek en correctie vatbaar. Gebrekkig procederen mondt uit in beperkte toewijzing hoofdsom, afwijzing van twee nevenvorderingen en compensatie van proceskosten.",
+   "source": "civiel",
+   "first_seen": "2015-09-30T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Energieleverancier vordert betaling van geleverde energie. De afnemer is een grootverbruiker, die voor het opnemen van de meterstanden een… (ECLI:NL:RBNHO:2015:10002)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2015:10002",
+   "date": "2015-09-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleverancier vordert betaling van geleverde energie. De afnemer is een grootverbruiker, die voor het opnemen van de meterstanden een meetbureau inschakelt. Verstrekking van onjuiste meterstanden door het meetbureau aan de leverancier komt voor risico van de afnemer/grootverbruiker.",
+   "source": "civiel",
+   "first_seen": "2015-11-16T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Verwijzingszaak. Alleen economische eigendom verkregen of ook (recht op) opstalrecht t.a.v. kabels, leidingen of buizen in gemeente¬grond?… (ECLI:NL:GHAMS:2015:3844)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:3844",
+   "date": "2015-09-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verwijzingszaak. Alleen economische eigendom verkregen of ook (recht op) opstalrecht t.a.v. kabels, leidingen of buizen in gemeente¬grond? Partijen overeengekomen dat kosten verlegging kabels, leidin¬gen of buizen worden gedragen door partij die verlegging veroorzaakt? Zie ECLI:NL:GHAMS:2017:3938.",
+   "source": "civiel",
+   "first_seen": "2015-09-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Den Haag: ten onrechte de aansluitingen in de verzorgingshuizen van Archipel aanmerken als blokverwarming en dientengevolge teveel energiebelasting… (ECLI:NL:GHDHA:2015:2514)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:2514",
+   "date": "2015-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ten onrechte de aansluitingen in de verzorgingshuizen van Archipel aanmerken als blokverwarming en dientengevolge teveel energiebelasting in rekening brengen",
+   "source": "civiel",
+   "first_seen": "2015-09-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "E.on"
+  },
+  {
+   "title": "Gerechtshof Den Haag: teveel betaalde energiebelasting (ECLI:NL:GHDHA:2015:2516)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:2516",
+   "date": "2015-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "teveel betaalde energiebelasting",
+   "source": "civiel",
+   "first_seen": "2015-09-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "E.on"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: NAM moet waardevermindering huizen Groningen vergoeden, ook als er nog geen sprake is van fysieke schade of als de woning nog niet is… (ECLI:NL:RBNNE:2015:4185)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2015:4185",
+   "date": "2015-09-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "NAM moet waardevermindering huizen Groningen vergoeden, ook als er nog geen sprake is van fysieke schade of als de woning nog niet is verkocht.",
+   "source": "civiel",
+   "first_seen": "2015-09-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
   {
    "title": "Rechtbank Noord-Holland: Geschil tussen maten in een maatschap die tot doel heeft de exploitatie van een klein windmolenpark. Overeengekomen is dat de windmolens… (ECLI:NL:RBNHO:2015:7377)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2015:7377",
