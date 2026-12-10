@@ -9,10 +9,77 @@
   "2016-06",
   "2016-07",
   "2016-08",
-  "2016-09"
+  "2016-09",
+  "2016-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Bungalowpark. Geschil tussen eigenaar algemene delen (receptie, wegen etc) en eigenaren van huisjes op het park. Kettingbeding.… (ECLI:NL:GHAMS:2016:4267)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:4267",
+   "date": "2016-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bungalowpark. Geschil tussen eigenaar algemene delen (receptie, wegen etc) en eigenaren van huisjes op het park. Kettingbeding. Parkbijdrage voor gebruik algemene delen. Welke kosten moeten uit parkbijdrage worden voldaan? Omvang parkbijdrage. Indexering parkbijdrage. Verbod op ander gebruik dan recreatief gebruik huisjes. Is weg op park openbare weg?",
+   "source": "civiel",
+   "first_seen": "2016-10-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Kort geding. Aanbesteding. Beoordeling van de inschrijving is voldoende transparant. De rechter grijpt alleen in in het geval van… (ECLI:NL:RBOBR:2016:5831)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2016:5831",
+   "date": "2016-10-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Aanbesteding. Beoordeling van de inschrijving is voldoende transparant. De rechter grijpt alleen in in het geval van duidelijke fouten en vergissingen en daarvan is hier geen sprake.",
+   "source": "civiel",
+   "first_seen": "2016-10-21T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Rechtbank Rotterdam: vennootschapsrecht (ECLI:NL:RBROT:2016:8085)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:8085",
+   "date": "2016-10-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "vennootschapsrecht",
+   "source": "civiel",
+   "first_seen": "2016-10-24T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Rotterdam: Hoofdzaak en incident ex art. 118 Rv (oproeping van derde in het geding). Maatstaf uitleg commercieel contract (ECLI:NL:RBROT:2016:9092)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:9092",
+   "date": "2016-10-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Hoofdzaak en incident ex art. 118 Rv (oproeping van derde in het geding). Maatstaf uitleg commercieel contract.",
+   "source": "civiel",
+   "first_seen": "2016-11-25T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "systeemcode"
+  },
+  {
+   "title": "Rechtbank Den Haag: Onrechtmatige overheidsdaad? ACM (ECLI:NL:RBDHA:2016:17266)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2016:17266",
+   "date": "2016-10-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige overheidsdaad? ACM.",
+   "source": "civiel",
+   "first_seen": "2021-10-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Aardbevingsschade. Exploitant in de zin van art. 6:177 BW. Causaal verband. Bewijsvermoeden (ECLI:NL:RBNNE:2016:4402)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:4402",
+   "date": "2016-10-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aardbevingsschade. Exploitant in de zin van art. 6:177 BW. Causaal verband. Bewijsvermoeden",
+   "source": "civiel",
+   "first_seen": "2016-10-04T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
   {
    "title": "Rechtbank Gelderland: Handelt Allego door de wijze waarop zij aan overheden geïntegreerd infrastructuur - laadpalen voor elektrische auto’s - én levering van… (ECLI:NL:RBGEL:2016:5169)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:5169",
