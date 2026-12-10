@@ -1,10 +1,88 @@
 {
  "jaar": 2016,
  "maanden": [
-  "2016-01"
+  "2016-01",
+  "2016-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Het gaat in deze zaak om de verkoop en installatie van een WarmteKrachtKoppelingsinstallatie (WWK) door Alfen aan [naam VOF] later… (ECLI:NL:GHARL:2016:2625)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:2625",
+   "date": "2016-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het gaat in deze zaak om de verkoop en installatie van een WarmteKrachtKoppelingsinstallatie (WWK) door Alfen aan [naam VOF] later opgevolgd door Haluco. Volgens Haluco functioneert de WWK na levering gebrekkig, hetgeen een toerekenbaar tekortkomen door Alfen oplevert. In dat verband heeft Alfen zich beroepen op een aansprakelijkheidsbeperking in haar algemene voorwaarden. Haluco heeft (subsidiair",
+   "source": "civiel",
+   "first_seen": "2016-04-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "warmtekrachtkoppeling"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opzegging van een voor onbepaalde tijd aangegane duurovereenkomst zonder in achtneming van een opzegtermijn. Hof oordeel dat de… (ECLI:NL:GHARL:2016:970)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:970",
+   "date": "2016-02-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging van een voor onbepaalde tijd aangegane duurovereenkomst zonder in achtneming van een opzegtermijn. Hof oordeel dat de overeenkomst in beginsel opzegbaar is, onder verwijzing naar HR 28 oktober 2011, ECLI:NL:HR:2011:BQ9854, De Ronde Venen/Stedin. Naar het oordeel van het hof zijn onvoldoende feiten en omstandigheden gesteld om te oordelen dat in het onderhavige geval voor opzegging een zw",
+   "source": "civiel",
+   "first_seen": "2016-02-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stedin"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Veroordeling grondroerder voor graafschade (ECLI:NL:RBROT:2016:671)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:671",
+   "date": "2016-02-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Veroordeling grondroerder voor graafschade.",
+   "source": "civiel",
+   "first_seen": "2016-01-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Vordering afgewezen om de Staat te verbieden verdere planologische medewerking te verlenen aan de vestiging van windturbines in de… (ECLI:NL:RBDHA:2016:997)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2016:997",
+   "date": "2016-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering afgewezen om de Staat te verbieden verdere planologische medewerking te verlenen aan de vestiging van windturbines in de gemeenten Aa en Hunze en Borger-Odoorn. De windturbines moeten als één productie-installatie worden beschouwd, zodat de Staat zich terecht beroept op de hem op grond van de rijkscoördinatieregeling toekomende bevoegdheden.",
+   "source": "civiel",
+   "first_seen": "2016-02-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Gemeente heeft overeenkomst gesloten met netbeheerder op grond waarvan de netbeheerder leidingen in de grond van de gemeente mocht plaatsen… (ECLI:NL:RBGEL:2016:614)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:614",
+   "date": "2016-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gemeente heeft overeenkomst gesloten met netbeheerder op grond waarvan de netbeheerder leidingen in de grond van de gemeente mocht plaatsen en laten liggen, zonder dat de netbeheerder daarvoor behoefde te betalen. Gemeente heeft de overeenkomst opgezegd, waardoor de gemeente aan de netbeheerder precariobelasting in rekening kan brengen (waarvan de kosten door de netbeheerder worden doorberekend aa",
+   "source": "civiel",
+   "first_seen": "2016-02-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Gelderland: Had gedaagde als netbeheerder eisers moeten wijzen op de mogelijkheid hun elektriciteitsaansluiting te verlichten waardoor zij kosten… (ECLI:NL:RBGEL:2016:1976)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:1976",
+   "date": "2016-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Had gedaagde als netbeheerder eisers moeten wijzen op de mogelijkheid hun elektriciteitsaansluiting te verlichten waardoor zij kosten konden besparen? Artikel 95m lid 2 Elektriciteitswet geeft een informatieverplichting voor uitsluitend leveranciers. Op grond van het artikel dienen leveranciers ervoor te zorgen dat afnemers als bedoeld in artikel 95a lid 1 Elektriciteitswet te allen tijd transpara",
+   "source": "civiel",
+   "first_seen": "2016-04-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Voornemen tot het stellen van prejudiciële vragen: staan artikel 12 van de Grondwet en/of de Algemene wet op het binnentreden in de weg aan… (ECLI:NL:GHSHE:2016:297)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:297",
+   "date": "2016-02-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voornemen tot het stellen van prejudiciële vragen: staan artikel 12 van de Grondwet en/of de Algemene wet op het binnentreden in de weg aan het verlenen van een machtiging in de zin van artikel 3:299 BW om een woning tegen de wil van de bewoner te betreden, (in aanmerking nemende dat - immers onbetwist - voldaan is aan de nadere voorwaarden), en is bij het gebruikmaken van de (rechterlijke) machti",
+   "source": "civiel",
+   "first_seen": "2016-02-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Belemmeringenwet Privaatrecht. De minister heeft aan de eigenaar van een landbouwperceel de verplichting opgelegd een afsluiterschema van… (ECLI:NL:GHARL:2016:803)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:803",
