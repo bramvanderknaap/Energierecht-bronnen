@@ -4,10 +4,132 @@
   "2017-01",
   "2017-02",
   "2017-03",
-  "2017-04"
+  "2017-04",
+  "2017-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Gelderland: Verbintenissenrecht. Aan rechthebbenden te betalen vergoeding voor het dulden van een hoogspanningsleiding in hun grond. Uitleg van een… (ECLI:NL:RBGEL:2017:3035)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:3035",
+   "date": "2017-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Aan rechthebbenden te betalen vergoeding voor het dulden van een hoogspanningsleiding in hun grond. Uitleg van een overeenkomst. De rechtbank volgt eisers in hun uitleg. De gevorderde verklaring voor recht wordt toegewezen, maar niet uitvoerbaar bij voorraad verklaard.",
+   "source": "civiel",
+   "first_seen": "2017-06-07T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "TENNET"
+  },
+  {
+   "title": "Rechtbank Gelderland: Uitleg addenda bij overeenkomsten, die resultaat zijn van onderhandelingen door belangenvereniging. Objectieve maatstaven. Vergoeding van… (ECLI:NL:RBGEL:2017:4004)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:4004",
+   "date": "2017-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg addenda bij overeenkomsten, die resultaat zijn van onderhandelingen door belangenvereniging. Objectieve maatstaven. Vergoeding van netbeheerder ivm aanleg hoogspanningsleiding.",
+   "source": "civiel",
+   "first_seen": "2017-07-28T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Vordering tot nakoming en schadevergoedingsvordering ingediend door de gemeente tegen de netbeheerder na opzeggen schakeldienst (het in- en… (ECLI:NL:RBROT:2017:4419)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:4419",
+   "date": "2017-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot nakoming en schadevergoedingsvordering ingediend door de gemeente tegen de netbeheerder na opzeggen schakeldienst (het in- en uitschakelen van de openbare verlichting) door netbeheerder. Geen wettelijke kerntaak netbeheerder. Schakeldienst opzegbaar. Opzegging niet onrechtmatig. Redelijke opzegtermijn. Vorderingen gemeente worden afgewezen.",
+   "source": "civiel",
+   "first_seen": "2017-06-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, energiewet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Verjaring letselschadevordering. Door een gasexplosie in augustus 2001 is de (gehuurde) woning van appellante verwoest. Zij heeft als… (ECLI:NL:GHARL:2017:4609)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:4609",
+   "date": "2017-05-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verjaring letselschadevordering. Door een gasexplosie in augustus 2001 is de (gehuurde) woning van appellante verwoest. Zij heeft als gevolg van deze gebeurtenis schade geleden. Appellante was in 2002-2003 redelijkerwijs op de hoogte van de aansprakelijke partij en van de schade. De kennisgeving van het letsel van appellante aan de rechtsvoorganger van Linder in 2012 valt ver buiten de 5-jarige ve",
+   "source": "civiel",
+   "first_seen": "2017-06-01T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Overheidsaanbesteding speciale sector. Gasunie schrijft aanbesteding uit voor levering en onderhoud turbine gasmeters. Tijdens een… (ECLI:NL:GHARL:2017:4396)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:4396",
+   "date": "2017-05-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overheidsaanbesteding speciale sector. Gasunie schrijft aanbesteding uit voor levering en onderhoud turbine gasmeters. Tijdens een tussentijdse audit bij een van de gegadigden constateert Gasunie dat niet conform de voorschriften gewerkt wordt: een buis wordt ter plekke in drieën gezaagd zonder dat op elk van de delen een duidelijk herkomststempel is geplaatst. Deze gegadigde wordt uitgesloten van",
+   "source": "civiel",
+   "first_seen": "2017-05-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasunie"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Medewerker energieleverancier staat telefonisch klant onvriendelijk te woord en verzuimt protocol te volgen. Ontslag op staande voet niet… (ECLI:NL:GHDHA:2017:1400)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:1400",
+   "date": "2017-05-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Medewerker energieleverancier staat telefonisch klant onvriendelijk te woord en verzuimt protocol te volgen. Ontslag op staande voet niet gerechtvaardigd. Wel opzegging op e-grond. Transitievergoeding. Geen billijke vergoeding. Wetteliijke verhoging.",
+   "source": "civiel",
+   "first_seen": "2017-05-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Verschuldigdheid periodieke vergoeding voor warmteset bij stadsverwarming? Warmteset door natrekking eigendom woning-eigenaar? (ECLI:NL:GHDHA:2017:1541)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:1541",
+   "date": "2017-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verschuldigdheid periodieke vergoeding voor warmteset bij stadsverwarming? Warmteset door natrekking eigendom woning-eigenaar?",
+   "source": "civiel",
+   "first_seen": "2017-06-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Energiedirect, oneerlijke praktijken (ECLI:NL:RBROT:2017:3742)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:3742",
+   "date": "2017-05-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energiedirect, oneerlijke praktijken",
+   "source": "civiel",
+   "first_seen": "2017-05-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiedirect"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: bij graafwerkzaamheden door Hak West wordt recent aangelegde middenspanningskabel van Liander beschadigd. Deze kabel was niet weergegeven… (ECLI:NL:GHAMS:2017:1764)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2017:1764",
+   "date": "2017-05-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "bij graafwerkzaamheden door Hak West wordt recent aangelegde middenspanningskabel van Liander beschadigd. Deze kabel was niet weergegeven op de aan Hak West (ingevolge de door haar gedane klic-melding) verstrekte tekeningen met liggingsgegevens van de kabels en leidingen. In de concrete omstandigheden van het geval is Hak West uit hoofde van onrechtmatige daad aansprakelijk voor de door Liander ge",
+   "source": "civiel",
+   "first_seen": "2017-05-12T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: In verband met het gelijktijdig afsluiten van de gasaansluiting en de elektriciteitsaansluiting worden de afsluitkosten beperkt (ECLI:NL:RBNHO:2017:11598)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:11598",
+   "date": "2017-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In verband met het gelijktijdig afsluiten van de gasaansluiting en de elektriciteitsaansluiting worden de afsluitkosten beperkt.",
+   "source": "civiel",
+   "first_seen": "2018-03-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasaansluiting, elektriciteitsaansluiting"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Artikel 14 belemmeringenwet privaatrecht. Schadeloosstelling. Planschade. Tussenvonnis (ECLI:NL:RBNHO:2017:3235)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:3235",
+   "date": "2017-05-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 14 belemmeringenwet privaatrecht. Schadeloosstelling. Planschade. Tussenvonnis.",
+   "source": "civiel",
+   "first_seen": "2017-04-20T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Rotterdam: Leidingschade bij baggerwerkzaamheden zonder KLIC(Kabels en Leidingen Informatie Centrum)-melding. Causaal verband en art. 5 lid 2 Besluit… (ECLI:NL:RBROT:2017:3566)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:3566",
