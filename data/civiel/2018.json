@@ -11,10 +11,66 @@
   "2018-08",
   "2018-09",
   "2018-10",
-  "2018-11"
+  "2018-11",
+  "2018-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Kort geding. Anti-kraak wonen in boerderij met aardbevingsschade. Hof acht niet aannemelijk dat de maandelijkse vergoeding van € 120,- euro… (ECLI:NL:GHARL:2018:11021)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:11021",
+   "date": "2018-12-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Anti-kraak wonen in boerderij met aardbevingsschade. Hof acht niet aannemelijk dat de maandelijkse vergoeding van € 120,- euro slechts een vergoeding vormt voor daadwerkelijke onkosten die samenhangen met het feit dat de boerderij wordt bewoond in plaats van leegstaat. Hof gaat uit van huurovereenkomst. Bewoner komt toch geen huurbescherming toe omdat het hof de huurovereenkomst aanme",
+   "source": "civiel",
+   "first_seen": "2018-12-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "aardbevingsschade"
+  },
+  {
+   "title": "Rechtbank Overijssel: Tekortkoming in de nakoming van een afspraak in een overeenkomst tot overdracht van aandelen. Afspraak was dat 9 kleine windmolens in… (ECLI:NL:RBOVE:2018:4812)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2018:4812",
+   "date": "2018-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tekortkoming in de nakoming van een afspraak in een overeenkomst tot overdracht van aandelen. Afspraak was dat 9 kleine windmolens in februari 2017 zouden worden geleverd aan eiser die ze zou doorleveren aan een bouwbedrijf waarvan eiser enig aandeelhouder is voor een nieuwbouwproject met woningen. Sprake van verzuim, omdat het een fatale termijn betreft. Geen overmacht, omdat gedaagde op de hoogt",
+   "source": "civiel",
+   "first_seen": "2018-12-14T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Artikel 13 Elektriciteitswet 1998. Gaswet. Stedin is aangewezen als netbeheerder van een (voorheen) particulier elektriciteitsnet en… (ECLI:NL:RBROT:2018:9865)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:9865",
+   "date": "2018-12-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 13 Elektriciteitswet 1998. Gaswet. Stedin is aangewezen als netbeheerder van een (voorheen) particulier elektriciteitsnet en gasnet. Onteigening? Artikel 1 Eerste Protocol EVRM. Vaststelling economische waarde van deze netten. Besluit Waardevaststelling. Benoeming deskundige.",
+   "source": "civiel",
+   "first_seen": "2018-11-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Zeerecht. Beperking aansprakelijkheid. In art. 4 LLMC \"personal act or omission\" en in art. 8:754 BW \"eigen handelen of nalaten\" betekent… (ECLI:NL:RBROT:2018:9959)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:9959",
+   "date": "2018-12-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Zeerecht. Beperking aansprakelijkheid. In art. 4 LLMC \"personal act or omission\" en in art. 8:754 BW \"eigen handelen of nalaten\" betekent bij rechtspersoon: gedag van bestuur of persoon wiens gedragingen als gedragingen van rechtspersoon gelden. Summary in English This case involved damage to a sheet pile wall at the Nuon power plant in the Eemshaven, possibly caused by dredging activities underta",
+   "source": "civiel",
+   "first_seen": "2018-12-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon, liander"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Wet inrichting landelijk gebied, Lijst geldelijke regelingen. - Gronden verzoek niet vermeld in verzoekschrift, verzoek om gronden later te… (ECLI:NL:RBOBR:2018:6574)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2018:6574",
+   "date": "2018-12-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wet inrichting landelijk gebied, Lijst geldelijke regelingen. - Gronden verzoek niet vermeld in verzoekschrift, verzoek om gronden later te mogen indienen toegestaan. Gedeputeerde Staten bepleit niet-ontvankelijkheid, maar verzoeker wordt toch ontvankelijk verklaard. Het feit dat de bepalingen van de Algemene wet bestuursrecht deels wel, deels niet van toepassing zijn heeft misvatting omtrent de g",
+   "source": "civiel",
+   "first_seen": "2019-01-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasunie"
+  },
   {
    "title": "Rechtbank Limburg: Opzegvergoeding tussentijdse beëindiging energiecontract. Die opzegging is niet verschuldigd ingeval de leverancier het contract… (ECLI:NL:RBLIM:2018:11036)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:11036",
