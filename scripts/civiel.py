@@ -21,7 +21,7 @@ from urllib.parse import urlencode
 ARCHIVE = Path(__file__).resolve().parent.parent / "data" / "civiel"
 STATE = ARCHIVE / "stand.json"
 LEDGER = ARCHIVE / "gecontroleerd.json"  # recent gecontroleerde uitspraken: {ecli: [gewijzigd, gecontroleerd op]}
-START_YEAR = 2019
+START_YEAR = 2019  # eerste jaar van het archief; verder terug gaat met de workflow (zie README)
 MAX_PER_RUN = 4000  # dagelijkse run: maximaal zoveel uitspraken controleren
 OVERLAP = timedelta(days=2)  # gewijzigde uitspraken: zoveel terugkijken, voor uitspraken die later in de zoekfunctie verschijnen
 SWEEP_DAYS = 60  # en elke dag alle uitspraken van de laatste zoveel dagen (op uitspraakdatum) nalopen
@@ -359,6 +359,7 @@ def update(now=None):
     entries = sorted(todo.values(), key=lambda e: e["updated"])[:MAX_PER_RUN]
     years, added, removed, failed = {}, 0, 0, []
     last = since
+    first_year = min([START_YEAR] + [int(p.stem) for p in ARCHIVE.glob("[0-9][0-9][0-9][0-9].json")])
     for e in entries:
         try:
             item, year = check(e["ecli"], now)
@@ -370,7 +371,7 @@ def update(now=None):
             item, year = None, None
         ledger[e["ecli"]] = [e["updated"] or today, today]
         last = max(last, e["updated"][:19])
-        if year is None or year < START_YEAR:
+        if year is None or year < first_year:
             continue
         data = years.setdefault(year, load_year(year))
         url = DETAILS.format(e["ecli"])

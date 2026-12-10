@@ -1,7 +1,7 @@
 # Energierecht Bronnen
 
 Een website die publicaties en rechtsbronnen over energierecht op één plek verzamelt:
-ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitspraken van het CBb en de civiele rechter (sinds 2019), en arresten van het Hof van Justitie van de EU.
+ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitspraken van het CBb en de civiele rechter (sinds 2010), en arresten van het Hof van Justitie van de EU.
 
 ## Hoe werkt het?
 
@@ -21,7 +21,7 @@ Die lijsten staan bij de bron `hvjeu` in `sources.json`. Deze bron bewaart tot 4
 
 ## Civiele uitspraken
 
-De bron `civiel` zoekt in alle civiele uitspraken op rechtspraak.nl sinds 2019 (open data, rechtsgebied civiel recht).
+De bron `civiel` zoekt in alle civiele uitspraken op rechtspraak.nl sinds 2010 (open data, rechtsgebied civiel recht).
 Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een uitspraak telt als relevant als:
 
 - de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet, Wet collectieve warmte,
