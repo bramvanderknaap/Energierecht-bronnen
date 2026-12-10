@@ -3,10 +3,110 @@
  "maanden": [
   "2016-01",
   "2016-02",
-  "2016-03"
+  "2016-03",
+  "2016-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Belemmeringenwet Privaatrecht. Beschikking Minster in stand gelaten (ECLI:NL:GHAMS:2016:1624)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:1624",
+   "date": "2016-04-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Belemmeringenwet Privaatrecht. Beschikking Minster in stand gelaten.",
+   "source": "civiel",
+   "first_seen": "2016-05-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Mantelcontract - proeftijdbeding (ECLI:NL:RBOVE:2016:1621)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:1621",
+   "date": "2016-04-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mantelcontract - proeftijdbeding.",
+   "source": "civiel",
+   "first_seen": "2016-05-10T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENGIE"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Energieleveringsovereenkomst. Tijdstip opzegging? Afrekening op basis van geschatte standen (ECLI:NL:GHARL:2016:3053)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:3053",
+   "date": "2016-04-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleveringsovereenkomst. Tijdstip opzegging? Afrekening op basis van geschatte standen.",
+   "source": "civiel",
+   "first_seen": "2016-04-19T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Artikel 5:112 lid 3 BW. Vereniging naast Vereniging van Eigenaars. Geen verplicht lidmaatschap aangenomen; ook niet op andere gronden… (ECLI:NL:GHSHE:2016:1515)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:1515",
+   "date": "2016-04-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 5:112 lid 3 BW. Vereniging naast Vereniging van Eigenaars. Geen verplicht lidmaatschap aangenomen; ook niet op andere gronden verplichting tot betaling van bijdrage naast die aan de VvE.",
+   "source": "civiel",
+   "first_seen": "2016-04-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Vordering jegens Liander tot verwijdering van een transformatorstation uit het pand dat in eigendom is van eiser. Toezegging van Liander… (ECLI:NL:RBGEL:2016:2975)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:2975",
+   "date": "2016-04-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering jegens Liander tot verwijdering van een transformatorstation uit het pand dat in eigendom is van eiser. Toezegging van Liander tot verwijdering komt niet vast te staan. Beroep op verjaring ex artikel 3:314 lid 1 BW en 3:105 BW faalt. Beroep van Liander op artikel 5:20 lid 2 BW slaagt evenmin. Is eiser gebonden aan enige obligatoire verplichting tot een dulden van de aanwezigheid van het ",
+   "source": "civiel",
+   "first_seen": "2016-06-03T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "liander"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Tussenvonnis in aannemingsgeschil- na aanbesteding - warmtetransportnet (ECLI:NL:RBROT:2016:2961)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:2961",
+   "date": "2016-04-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussenvonnis in aannemingsgeschil- na aanbesteding - warmtetransportnet",
+   "source": "civiel",
+   "first_seen": "2016-04-21T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Windturbine gaat na reparaties wederom defect. Toerekenbaar tekort geschoten in het nakomen van de overeenkomst? (ECLI:NL:RBNHO:2016:2629)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2016:2629",
+   "date": "2016-04-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Windturbine gaat na reparaties wederom defect. Toerekenbaar tekort geschoten in het nakomen van de overeenkomst?",
+   "source": "civiel",
+   "first_seen": "2016-04-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Art. 5:20, tweede lid, BW en Electriciteitswet. Eigendom van gehuurde transformatoren die in een electriciteitsnet zijn gemonteerd.… (ECLI:NL:GHDHA:2016:827)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:827",
+   "date": "2016-04-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art. 5:20, tweede lid, BW en Electriciteitswet. Eigendom van gehuurde transformatoren die in een electriciteitsnet zijn gemonteerd. Natrekking? Opstalrecht op deze transformatoren t.b.v. de verhuurder?",
+   "source": "civiel",
+   "first_seen": "2016-03-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Art. 5:20, tweede lid, BW en Elektriciteitswet. Eigendom van gehuurde transformatoren die in een elektriciteitsnet zijn gemonteerd.… (ECLI:NL:GHDHA:2016:828)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:828",
+   "date": "2016-04-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art. 5:20, tweede lid, BW en Elektriciteitswet. Eigendom van gehuurde transformatoren die in een elektriciteitsnet zijn gemonteerd. Natrekking? Betalingsplicht netkosten voor afnemer die elektriciteit betrekt via ander net toelaatbaar?",
+   "source": "civiel",
+   "first_seen": "2016-03-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Rotterdam: Geschil over transformatorinstallatie die hele woonwijk blijkt te bedienen in te slopen pand. Recht van opstal? Bewijsopdracht (ECLI:NL:RBROT:2016:2463)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:2463",
