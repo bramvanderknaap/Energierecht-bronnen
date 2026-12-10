@@ -1,0 +1,15 @@
+name: Controle civiele selectie (tijdelijk)
+on:
+  push:
+    branches: [claude/project-thread-62i53a]
+    paths: [scripts/probe_civiel.py, .github/workflows/probe-civiel.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/probe_civiel.py
