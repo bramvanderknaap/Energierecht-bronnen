@@ -2,10 +2,77 @@
  "jaar": 2013,
  "maanden": [
   "2013-01",
-  "2013-02"
+  "2013-02",
+  "2013-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Den Haag: Levering van gas. Wederzijdse dwaling. Leverancier en huurder hebben gedwaald met betrekking tot de juistheid van de meting van het… (ECLI:NL:GHDHA:2013:796)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:796",
+   "date": "2013-03-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Levering van gas. Wederzijdse dwaling. Leverancier en huurder hebben gedwaald met betrekking tot de juistheid van de meting van het gasverbruik. Gasmeter voor de gehele, uit vier woonlagen bestaande, woning bevond zich in woongedeelte van de huurder.",
+   "source": "civiel",
+   "first_seen": "2013-05-01T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Rechtbank Oost-Nederland: Leveringsovereenkomst met Nuon niet rechtsgeldig opgezegd. Geen onjuiste voorstelling van zaken (art. 6:288 BW) of onjuiste mededeling… (ECLI:NL:RBONE:2013:BZ7983)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBONE:2013:BZ7983",
+   "date": "2013-03-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leveringsovereenkomst met Nuon niet rechtsgeldig opgezegd. Geen onjuiste voorstelling van zaken (art. 6:288 BW) of onjuiste mededeling (art. 3:44 lid 3 BW) door Nuon. Geen sprake van dwaling of bedrog en ook geen misbruik van omstandigheden.",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Aansprakelijkheid graafschade; verjaring. Mededeling aan het einde van een sommatiebrief in kleinere letter waarin derde meedeelt namens… (ECLI:NL:GHAMS:2013:BZ6690)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:BZ6690",
+   "date": "2013-03-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid graafschade; verjaring. Mededeling aan het einde van een sommatiebrief in kleinere letter waarin derde meedeelt namens netbeheerder op te treden. Dat daarbij wordt toegevoegd \"ter zake van aansluitingen en aanpassingen op het electriciteitsnetwerk\" doet er niet aan af dat baggeraar Krul heeft moeten begrijpen dat de derde ook met betrekking tot het onderwerp van de brief, de door",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: bestuurdersaansprakelijkheid, actio Pauliana, uitleg overeenkomst (ECLI:NL:RBNNE:2013:BZ6236)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2013:BZ6236",
+   "date": "2013-03-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "bestuurdersaansprakelijkheid, actio Pauliana, uitleg overeenkomst",
+   "source": "civiel",
+   "first_seen": "2013-06-22T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "WINDPARK HELLEGATSPLEIN B.V."
+  },
+  {
+   "title": "Rechtbank Limburg: Toerekenbare tekortkoming in de verplichting van leverancier om voldoende biomassa c.q. houtstof ter verbranding te leveren, nodig voor de… (ECLI:NL:RBLIM:2013:BZ5189)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2013:BZ5189",
+   "date": "2013-03-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Toerekenbare tekortkoming in de verplichting van leverancier om voldoende biomassa c.q. houtstof ter verbranding te leveren, nodig voor de opwekking van elektriciteit. Verweer dat sprake was van overmacht (winterse omstandigheden) en toerekenbare tekortkoming van de wederpartij (de leverancier werd niet in staat gesteld om voldoende houtstof te leveren) wordt gepasseerd. Beroep op boetebeding door",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "VATTENFALL"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Op basis van een overeenkomst betreffende transport van elektriciteit heeft eiseres (exploitant van windturbines) aan gedaagde… (ECLI:NL:RBROT:2013:BZ4111)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2013:BZ4111",
+   "date": "2013-03-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Op basis van een overeenkomst betreffende transport van elektriciteit heeft eiseres (exploitant van windturbines) aan gedaagde (netbeheerder) een vergoeding betaald voor de afname van blindenergie. Bij besluit van 11 april 2011 heeft de NMA vastgesteld dat het door middel van een tarief in rekening brengen van deze vergoeding in strijd is met de Elektriciteitswet 1998. Eiseres vordert terugbetalin",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
   {
    "title": "Rechtbank Rotterdam: Vordering ex artikel 843a Rv tot verschaffen gegevens die van invloed waren bij de tussentijdse beeindiging van een mediacontract.… (ECLI:NL:RBROT:2013:BZ2635)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2013:BZ2635",
