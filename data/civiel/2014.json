@@ -9,10 +9,55 @@
   "2014-06",
   "2014-07",
   "2014-08",
-  "2014-09"
+  "2014-09",
+  "2014-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete; Wanbeleid; voorziening getroffen op de voet van artikel 2:356 sub d; overdracht van statutaire bevoegdheden van de AvA aan de… (ECLI:NL:GHAMS:2014:4419)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:4419",
+   "date": "2014-10-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete; Wanbeleid; voorziening getroffen op de voet van artikel 2:356 sub d; overdracht van statutaire bevoegdheden van de AvA aan de RvC; opneming in de statuten van een bepaling naar analogie van artikel 2:107a lid 1 BW.",
+   "source": "civiel",
+   "first_seen": "2014-10-28T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Energieleverancier vordert van een particuliere afnemer betaling van ruim € 14.000 ter zake van levering van gas en elektriciteit gedurende… (ECLI:NL:GHARL:2014:8072)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:8072",
+   "date": "2014-10-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleverancier vordert van een particuliere afnemer betaling van ruim € 14.000 ter zake van levering van gas en elektriciteit gedurende een periode van ruim 3 jaar. Kantonrechter wijst de betwiste vordering af en overweegt daartoe dat de energieleverancier het bedrag in redelijkheid niet in rekening kan brengen nu er sprake is van een grote discrepantie tussen het normale gas- en elektriciteit",
+   "source": "civiel",
+   "first_seen": "2014-10-21T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, levering van gas, netbeheerder"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: geen arbeidsovereenkomst met inlener in het kader van Payroll-constructie (ECLI:NL:RBNNE:2014:4859)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2014:4859",
+   "date": "2014-10-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "geen arbeidsovereenkomst met inlener in het kader van Payroll-constructie",
+   "source": "civiel",
+   "first_seen": "2014-10-07T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Enexis"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Vordering tot nakoming door Enexis en Dong Energy Services van samenwerkingsovereenkomst in zake project JEM Zwolle. Voldoende aannemelijk… (ECLI:NL:RBOBR:2014:5606)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2014:5606",
+   "date": "2014-10-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot nakoming door Enexis en Dong Energy Services van samenwerkingsovereenkomst in zake project JEM Zwolle. Voldoende aannemelijk dat positie Dong Energy Services B.V. in samenwerkingsovereenkomst a.g.v. splitsing is overgegaan op Dong Energy Sales B.V.. Eiser stelt dat Eneco ten onrechte door Enexis e als nieuwe aandeelhouder van Dong nakomen samenwerkingsovereenkomst project JEM Zwolle ",
+   "source": "civiel",
+   "first_seen": "2014-10-06T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, enexis, eneco"
+  },
   {
    "title": "Rechtbank Rotterdam: Art. 2:404 BW, intrekking 403-verklaring, beëindiging overblijvende aansprakelijkheid, tijdigheid gedane verzet, fatale termijn van twee… (ECLI:NL:RBROT:2014:8032)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:8032",
