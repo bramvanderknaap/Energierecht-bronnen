@@ -2,10 +2,110 @@
  "jaar": 2018,
  "maanden": [
   "2018-01",
-  "2018-02"
+  "2018-02",
+  "2018-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Hoofdzaak en vrijwaring. Is gedaagde partij aansprakelijk voor schade aan een aan Stedin in eigendom toebehorende kabel? Dat gedaagde… (ECLI:NL:RBROT:2018:2797)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:2797",
+   "date": "2018-03-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Hoofdzaak en vrijwaring. Is gedaagde partij aansprakelijk voor schade aan een aan Stedin in eigendom toebehorende kabel? Dat gedaagde partij op de bewuste dag grondwerkzaamheden ter plaatse heeft verricht vormt onvoldoende bewijs voor de stelling dat daarbij de hier bedoelde schade is veroorzaakt. Volgens gedaagde waren dat werkzaamheden waarbij betrekkelijk ondiep de grond is geroerd en waarbij o",
+   "source": "civiel",
+   "first_seen": "2018-04-06T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Afnemer in de zin van de Elektriciteitswet 1998? Richtlijnconforme uitleg (ECLI:NL:RBGEL:2018:1578)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2018:1578",
+   "date": "2018-03-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afnemer in de zin van de Elektriciteitswet 1998? Richtlijnconforme uitleg.",
+   "source": "civiel",
+   "first_seen": "2018-04-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geschil over verwijdering transformatorhuisje van Stedin. Is er afstand van recht gedaan tot vergoeding van de schade wegens niet… (ECLI:NL:RBROT:2018:3155)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:3155",
+   "date": "2018-03-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over verwijdering transformatorhuisje van Stedin. Is er afstand van recht gedaan tot vergoeding van de schade wegens niet voortvarend verwijderen van het transformatorhuisje? Is er bezit dat is aan te merken als een recht van opstal of erfdienstbaarheid dat twintig jaren heeft bestaan? Waardering van het terzake voorgebrachte bewijs. Beide bewijsopdrachten niet geslaagd. Veroordeling van S",
+   "source": "civiel",
+   "first_seen": "2018-04-19T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stedin"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Vraag of energieleverancier de door partijen gemaakte afspraak ten aanzien van de wijze van betaling van de facturen eenzijdig mocht… (ECLI:NL:GHSHE:2018:1300)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:1300",
+   "date": "2018-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag of energieleverancier de door partijen gemaakte afspraak ten aanzien van de wijze van betaling van de facturen eenzijdig mocht wijzigen. Er is sprake van een onvoorziene omstandigheid (invoering van Europese regelgeving ten aanzien van het eurobetalingsverkeer) van dien aard dat afnemer ongewijzigde instandhouding van de betaalwijze naar maatstaven van redelijkheid en billijkheid niet mag ve",
+   "source": "civiel",
+   "first_seen": "2018-03-27T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Bewaarneming; opslag houtpellets in silo; brand als gevolg van broei; juiste procespartij? zorgplicht; oorzaak broei? bewijsopdracht (ECLI:NL:GHDHA:2018:4029)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2018:4029",
+   "date": "2018-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bewaarneming; opslag houtpellets in silo; brand als gevolg van broei; juiste procespartij? zorgplicht; oorzaak broei? bewijsopdracht.",
+   "source": "civiel",
+   "first_seen": "2020-05-20T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Huurcommissie bevoegd geacht om te oordelen over geschil tav de afrekening warmtekosten op basis van de Warmtewet. Kantonrechter… (ECLI:NL:RBROT:2018:2185)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:2185",
+   "date": "2018-03-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurcommissie bevoegd geacht om te oordelen over geschil tav de afrekening warmtekosten op basis van de Warmtewet. Kantonrechter anticipeert op het inmiddels door de Tweede Kamer aangenomen wetsontwerp tot wijziging van de Warmtewet",
+   "source": "civiel",
+   "first_seen": "2018-03-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmtebesluit"
+  },
+  {
+   "title": "Rechtbank Den Haag: Warmtewet, warmteleverancier, compensatie, ernstige storing in de levering van warmte, herziening Warmtewet (ECLI:NL:RBDHA:2018:4980)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:4980",
+   "date": "2018-03-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Warmtewet, warmteleverancier, compensatie, ernstige storing in de levering van warmte, herziening Warmtewet.",
+   "source": "civiel",
+   "first_seen": "2018-04-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmteregeling"
+  },
+  {
+   "title": "Rechtbank Limburg: Vanuit een callcenter van eiseres worden afspraken geregeld met potentiële klanten. Gedaagde betaalt voor die afspraken zodat door haar… (ECLI:NL:RBLIM:2018:2286)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:2286",
+   "date": "2018-03-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vanuit een callcenter van eiseres worden afspraken geregeld met potentiële klanten. Gedaagde betaalt voor die afspraken zodat door haar ingeschakelde vertegenwoordigers energiecontracten aan de man kunnen brengen bij de klanten. Geschil over het uitblijven van betaling voor de afspraken. Verweer van gedaagde is dat de kwaliteit van de afspraken tekort schiet. Interpretatie van de tussen partijen g",
+   "source": "civiel",
+   "first_seen": "2018-03-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiecontract"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Vordering tot betaling energieverbruik. Betwisting meterstanden. Beroep op onderbreking energielevering naar maatstaven van redelijkheid en… (ECLI:NL:GHDHA:2018:439)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2018:439",
+   "date": "2018-03-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling energieverbruik. Betwisting meterstanden. Beroep op onderbreking energielevering naar maatstaven van redelijkheid en billijkheid onaanvaardbaar",
+   "source": "civiel",
+   "first_seen": "2018-03-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
   {
    "title": "Gerechtshof 's-Hertogenbosch: wie is contractspartij? (ECLI:NL:GHSHE:2018:826)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:826",
