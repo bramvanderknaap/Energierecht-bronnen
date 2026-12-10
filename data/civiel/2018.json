@@ -1,10 +1,77 @@
 {
  "jaar": 2018,
  "maanden": [
-  "2018-01"
+  "2018-01",
+  "2018-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: wie is contractspartij? (ECLI:NL:GHSHE:2018:826)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:826",
+   "date": "2018-02-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "wie is contractspartij?",
+   "source": "civiel",
+   "first_seen": "2018-02-27T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nuon"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Quasi-collectieve overeenkomst voor energielevering. Opzegvergoeding; toepasselijkheid van algemene voorwaarden (ECLI:NL:RBMNE:2018:592)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:592",
+   "date": "2018-02-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Quasi-collectieve overeenkomst voor energielevering. Opzegvergoeding; toepasselijkheid van algemene voorwaarden.",
+   "source": "civiel",
+   "first_seen": "2018-02-19T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Energienota. Ondeugdelijke elektriciteitsmeter. Overstapperikelen. Betaling voor elektriciteit waarvan achteraf, na overstap naar een… (ECLI:NL:GHSHE:2018:729)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:729",
+   "date": "2018-02-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energienota. Ondeugdelijke elektriciteitsmeter. Overstapperikelen. Betaling voor elektriciteit waarvan achteraf, na overstap naar een nieuwe leverancier, is vastgesteld dat deze door de oude leverancier niet is geleverd. Betalen aan de oude leverancier en verrekenen met de nieuwe leverancier of in mindering brengen op de (eind)afrekening van de oude leverancier? De consument is niet gebonden aan a",
+   "source": "civiel",
+   "first_seen": "2018-02-20T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Energie der Nederlanden B.V."
+  },
+  {
+   "title": "Rechtbank Den Haag: Afrekening warmtelevering na de invoering van de Warmtewet (ECLI:NL:RBDHA:2018:1513)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:1513",
+   "date": "2018-02-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afrekening warmtelevering na de invoering van de Warmtewet",
+   "source": "civiel",
+   "first_seen": "2018-02-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmtebesluit"
+  },
+  {
+   "title": "Rechtbank Limburg: Rechtsgeldige cessie. Geen contractuele relatie tussen gedaagde en Energiedirect B.V. Afwijzing vordering (ECLI:NL:RBLIM:2018:1110)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:1110",
+   "date": "2018-02-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Rechtsgeldige cessie. Geen contractuele relatie tussen gedaagde en Energiedirect B.V. Afwijzing vordering.",
+   "source": "civiel",
+   "first_seen": "2018-02-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiedirect"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Schade kleine ondernemer door overspanning a.g.v. fout monteur. Exoneratiebeding netbeheerder niet onredelijk bezwarend. Wel naar… (ECLI:NL:RBROT:2018:675)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:675",
+   "date": "2018-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schade kleine ondernemer door overspanning a.g.v. fout monteur. Exoneratiebeding netbeheerder niet onredelijk bezwarend. Wel naar maatstaven van redelijkheid en billijkheid onaanvaardbaar om daar in dit geval beroep op te doen. Toewijzing schade.",
+   "source": "civiel",
+   "first_seen": "2018-02-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Den Haag: Kort geding. Exploitanten van snellaadvoorzieningen voor elektrische auto’s op verzorgingsplaatsen langs de snelweg vorderen een verbod… (ECLI:NL:RBDHA:2018:616)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:616",
