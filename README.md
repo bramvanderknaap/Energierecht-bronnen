@@ -24,14 +24,18 @@ Die lijsten staan bij de bron `hvjeu` in `sources.json`. Deze bron bewaart tot 4
 De bron `civiel` zoekt in alle civiele uitspraken op rechtspraak.nl sinds 2019 (open data, rechtsgebied civiel recht).
 Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een uitspraak telt als relevant als:
 
-- de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Warmtewet, Mijnbouwwet of de netcodes (`LAWS`);
+- de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet, Wet collectieve warmte,
+  Wet weerbaarheid kritieke entiteiten of de netcodes (`LAWS`). Eén vermelding is genoeg;
 - een energiebedrijf procespartij is, zoals een energieleverancier, netbeheerder of exploitant van een zonne- of windpark (`COMPANIES`);
 - de samenvatting een energiebegrip noemt, of de tekst er meerdere keren een noemt (`TERMS`).
 
 Zaken over hennepteelt (`EXCLUDE`) vallen af. De relevante uitspraken staan per jaar in `data/civiel/`, met in `grond` en `toelichting` waarom ze erin staan (welke wet, partij of welk begrip).
 Een energiebedrijf als partij telt alleen als de zaak ook over energie gaat, en niet in schuldsanerings-, arbeids- en familiezaken.
 Huur- en VvE-zaken tellen niet mee op losse energiewoorden in de tekst.
-Elke ochtend controleert de dagelijkse run de civiele uitspraken die sinds de vorige keer zijn gepubliceerd of gewijzigd.
+Elke ochtend controleert de dagelijkse run de civiele uitspraken die sinds de vorige keer zijn gepubliceerd of gewijzigd (met twee dagen overlap),
+en daarnaast alle civiele uitspraken met een uitspraakdatum in de laatste 60 dagen. Zo komt ook een uitspraak binnen die later in de zoekfunctie
+van rechtspraak.nl verschijnt. Wat al gecontroleerd is, staat in `data/civiel/gecontroleerd.json` en wordt overgeslagen.
+Mislukt het ophalen van een uitspraak, dan probeert de volgende run het opnieuw (`mislukt` in `data/civiel/stand.json`).
 
 Het archief is één keer opgebouwd met de workflow "Archief civiele uitspraken opbouwen". Die kan opnieuw, bijvoorbeeld om verder terug te gaan:
 in GitHub naar **Actions**, links **Archief civiele uitspraken opbouwen**, rechts **Run workflow**, en bij Jaren bijvoorbeeld `[2018, 2017]`.
