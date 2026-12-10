@@ -1,0 +1,64 @@
+{
+ "jaar": 2014,
+ "maanden": [
+  "2014-01"
+ ],
+ "mislukt": [],
+ "items": [
+  {
+   "title": "Rechtbank Gelderland: Stopzetting van levering van lagedrukstoom en drinkwater aan gedaagden (ontwikkelings- en productiebedrijven) op zichzelf gerechtvaardigd… (ECLI:NL:RBGEL:2014:1796)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2014:1796",
+   "date": "2014-01-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Stopzetting van levering van lagedrukstoom en drinkwater aan gedaagden (ontwikkelings- en productiebedrijven) op zichzelf gerechtvaardigd in verband met betalingsachterstand. Om gevaarlijke situaties te voorkomen, dient eiseres gedaagden voortaan op tijd te waarschuwen alvorens zij tot afsluiting overgaat.",
+   "source": "civiel",
+   "first_seen": "2014-03-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "SOLAR B.V."
+  },
+  {
+   "title": "Gerechtshof Den Haag: Vordering Stedin ter zake van herberekende energie en kosten vervanging meter, kan gedeeltelijk worden toegewezen op grond van de algemene… (ECLI:NL:GHDHA:2014:7)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2014:7",
+   "date": "2014-01-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering Stedin ter zake van herberekende energie en kosten vervanging meter, kan gedeeltelijk worden toegewezen op grond van de algemene voorwaarden van Stedin. Voor het overige deel van de vordering dient Stedin te stellen en te bewijzen dat met de meter is geknoeid gedurende de looptijd van het contract van geïntimeerde.",
+   "source": "civiel",
+   "first_seen": "2014-01-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, meetcode"
+  },
+  {
+   "title": "Rechtbank Overijssel: Elektronisch contracteren aangaande levering van energie. Schending van de in artikel 6:227c lid 2 BW neergelegde verplichting om de… (ECLI:NL:RBOVE:2014:91)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2014:91",
+   "date": "2014-01-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Elektronisch contracteren aangaande levering van energie. Schending van de in artikel 6:227c lid 2 BW neergelegde verplichting om de aanvaardingsverklaring via elektronische weg te verzenden, leidt ertoe dat de energieleverancier er niet gerechtvaardigd op mocht vertrouwen dat gedaagde haar contractuele wederpartij was. Het succesvol uitvoeren van een automatische incasso van de bankrekening van g",
+   "source": "civiel",
+   "first_seen": "2014-01-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, levering van energie"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Enquete; vaststelling vergoeding onderzoeker; 2:350 lid 3 BW (ECLI:NL:GHAMS:2014:16)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:16",
+   "date": "2014-01-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Enquete; vaststelling vergoeding onderzoeker; 2:350 lid 3 BW",
+   "source": "civiel",
+   "first_seen": "2014-01-14T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Energieleveringscontract; afrekening op basis van jarenlang geschatte meterstanden, zorgplicht energieleverancier, toepassing methode-Vink (ECLI:NL:RBOBR:2014:57)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2014:57",
+   "date": "2014-01-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleveringscontract; afrekening op basis van jarenlang geschatte meterstanden, zorgplicht energieleverancier, toepassing methode-Vink.",
+   "source": "civiel",
+   "first_seen": "2014-01-06T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet"
+  }
+ ]
+}
