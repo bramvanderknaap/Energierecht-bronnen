@@ -1,10 +1,66 @@
 {
  "jaar": 2017,
  "maanden": [
-  "2017-01"
+  "2017-01",
+  "2017-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Midden-Nederland: kort geding, aanbesteding. concurrentievoordeel, verstoring level playing field (eerlijk speelveld) (ECLI:NL:RBMNE:2017:3100)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2017:3100",
+   "date": "2017-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding, aanbesteding. concurrentievoordeel, verstoring level playing field (eerlijk speelveld)",
+   "source": "civiel",
+   "first_seen": "2017-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst met energieleverancier. Geschil over de hoogte van het in rekening gebrachte gasverbruik (ECLI:NL:GHARL:2017:1529)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:1529",
+   "date": "2017-02-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst met energieleverancier. Geschil over de hoogte van het in rekening gebrachte gasverbruik.",
+   "source": "civiel",
+   "first_seen": "2017-02-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Appel van ECLI:NL:RBAMS:2014:5716. Besloten vennootschap, glastuinbedrijf, wekte met WKK-installaties elektriciteit op, die ingevolge… (ECLI:NL:GHAMS:2017:446)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2017:446",
+   "date": "2017-02-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Appel van ECLI:NL:RBAMS:2014:5716. Besloten vennootschap, glastuinbedrijf, wekte met WKK-installaties elektriciteit op, die ingevolge overeenkomst aan Nuon werd teruggeleverd. Nuon ontbond de overeenkomst na faillissement van de BV en vordert schadevergoeding. Dit is niet in strijd met het beginsel van gelijkheid van schuldeisers en het fixatiebeginsel. Bekrachtiging.",
+   "source": "civiel",
+   "first_seen": "2017-02-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Overeenkomst niet rechtsgeldig tot stand gekomen (ECLI:NL:RBNHO:2017:6193)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:6193",
+   "date": "2017-02-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst niet rechtsgeldig tot stand gekomen.",
+   "source": "civiel",
+   "first_seen": "2017-07-20T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Innova Energie"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Vonnis in incident 843a Rv Na pleidooi deels toegewezen (ECLI:NL:RBNHO:2017:8287)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:8287",
+   "date": "2017-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vonnis in incident 843a Rv Na pleidooi deels toegewezen",
+   "source": "civiel",
+   "first_seen": "2017-10-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Ook in een onderhandelingsprocedure geldt dat elk risico van favoritisme en willekeur door de aanbestedende dienst wordt uitgebannen en dat… (ECLI:NL:GHARL:2017:665)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:665",
