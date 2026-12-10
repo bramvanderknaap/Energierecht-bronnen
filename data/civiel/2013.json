@@ -6,10 +6,55 @@
   "2013-03",
   "2013-04",
   "2013-05",
-  "2013-06"
+  "2013-06",
+  "2013-07"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Den Haag: Eiseres vordert vernietiging van het bindend advies van de Geschillencommissie Energie en Water (hierna: de commissie). In dit bindend… (ECLI:NL:RBDHA:2013:11412)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2013:11412",
+   "date": "2013-07-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiseres vordert vernietiging van het bindend advies van de Geschillencommissie Energie en Water (hierna: de commissie). In dit bindend advies is geoordeeld dat de in artikel 17.4 van de door eiseres gehanteerde algemene voorwaarden geformuleerde beperking van de aansprakelijkheid onredelijk bezwarend is. De kantonrechter wijst de vordering tot vernietiging van het bindend advies toe op grond van h",
+   "source": "civiel",
+   "first_seen": "2013-09-04T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Westland Infra"
+  },
+  {
+   "title": "Gerechtshof Den Haag: All-risksverzekering elektriciteitscentrale. Uitleg verzekeringsvoorwaarden elektriciteitsbedrijven. Is sprake van een onvoorziene… (ECLI:NL:GHDHA:2013:4023)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:4023",
+   "date": "2013-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "All-risksverzekering elektriciteitscentrale. Uitleg verzekeringsvoorwaarden elektriciteitsbedrijven. Is sprake van een onvoorziene beschadiging in de zin van de polisvoorwaarden? is sprake van normale slijtage of een andere geleidelijk werkende invloed va",
+   "source": "civiel",
+   "first_seen": "2013-10-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Incasso energienota's in eerste aanleg afgewezen omdat het bestaan van een overeenkomst niet is aangetoond. Ook in hoger beroep is dat… (ECLI:NL:GHARL:2013:4981)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:4981",
+   "date": "2013-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incasso energienota's in eerste aanleg afgewezen omdat het bestaan van een overeenkomst niet is aangetoond. Ook in hoger beroep is dat bewijs niet geleverd.",
+   "source": "civiel",
+   "first_seen": "2013-07-09T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Rechtbank Overijssel: Eiser maakt in conventie op grond van een tussen partijen bestaande overeenkomst aanspraak op betaling van vastrecht door gedaagde ter zake… (ECLI:NL:RBOVE:2013:1470)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2013:1470",
+   "date": "2013-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiser maakt in conventie op grond van een tussen partijen bestaande overeenkomst aanspraak op betaling van vastrecht door gedaagde ter zake van levering van warmte. Nu niet kan worden vastgesteld dat er een overeenkomst dan wel een in de huurovereenkomst opgenomen derdenbeding bestaat en gedaagde de levering van warmte al had opgezegd wijst de rechtbank de vordering af. In reconventie vordert geda",
+   "source": "civiel",
+   "first_seen": "2013-07-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
   {
    "title": "Rechtbank Noord-Holland: Foutieve meterstand komt niet voor rekening en risico van gedaagde. Nu niet vastgesteld kan worden hoeveel gas is geleverd, dient de… (ECLI:NL:RBNHO:2013:4863)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2013:4863",
