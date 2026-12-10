@@ -11,10 +11,77 @@
   "2016-08",
   "2016-09",
   "2016-10",
-  "2016-11"
+  "2016-11",
+  "2016-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Limburg: Ex-advocaat, zaak wordt op grond van bestaande praktijk, waarvan ex-advocaat is uitgegaan dat die kennelijk nog bestaat, verwezen naar… (ECLI:NL:RBLIM:2016:11577)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2016:11577",
+   "date": "2016-12-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ex-advocaat, zaak wordt op grond van bestaande praktijk, waarvan ex-advocaat is uitgegaan dat die kennelijk nog bestaat, verwezen naar andere rechtbank met vermelding dat er rekening mee moet worden gehouden dat zijn zaken in het vervolg weer door de rechtbank zullen worden behandeld.",
+   "source": "civiel",
+   "first_seen": "2017-01-04T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Redelijke maatregel ter voorkoming of beperking van toekomstige schade in verband met bodembeweging door gaswinning. Art. 6:184 BW (ECLI:NL:RBNNE:2016:5609)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:5609",
+   "date": "2016-12-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Redelijke maatregel ter voorkoming of beperking van toekomstige schade in verband met bodembeweging door gaswinning. Art. 6:184 BW.",
+   "source": "civiel",
+   "first_seen": "2016-12-21T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Verzoek werkgever ex artikel 7:669 lid 3 aanhef en onder d BW toegewezen. Werkgever heeft voldoende aannemelijk gemaakt dat de door haar… (ECLI:NL:RBGEL:2016:7119)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:7119",
+   "date": "2016-12-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek werkgever ex artikel 7:669 lid 3 aanhef en onder d BW toegewezen. Werkgever heeft voldoende aannemelijk gemaakt dat de door haar gestelde feiten en omstandigheden een redelijke grond voor ontbinding opleveren. Werkgever behoeft niet ieder kritiekpunt te bewijzen. Werkgever heeft een eigen beoordelingsvrijheid. Werkgever heeft voldoende werknemer van de ongeschiktheid om de bedongen werkzaa",
+   "source": "civiel",
+   "first_seen": "2017-01-23T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Alliander"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Overeenkomst tot leveren van energie. Alsnog betalen van niet eerder in rekening gebracht, maar wel verbruikte, elektriciteit. Geen… (ECLI:NL:RBROT:2016:9672)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:9672",
+   "date": "2016-12-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot leveren van energie. Alsnog betalen van niet eerder in rekening gebracht, maar wel verbruikte, elektriciteit. Geen ondubbelzinnig definitief karakter van eerder verzonden afrekeningen en onvoldoende onderbouwd dat gedaagde niet heeft kunnen begrijpen dat de afrekeningen niet juist konden zijn. Beroep op verjaring verworpen.",
+   "source": "civiel",
+   "first_seen": "2016-12-15T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "MAIN ENERGIE"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Ongevraagde levering energie; bestaan overeenkomst door Eneco onvoldoende onderbouwd. Dan geen beroep op ongerechtvaardigde verrijking… (ECLI:NL:RBAMS:2016:8006)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:8006",
+   "date": "2016-12-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ongevraagde levering energie; bestaan overeenkomst door Eneco onvoldoende onderbouwd. Dan geen beroep op ongerechtvaardigde verrijking gezien 7:7 lid 2 Burgerlijk Wetboek.",
+   "source": "civiel",
+   "first_seen": "2016-12-06T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering energie, eneco"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Graafschade. OD. Toerekenbaar. Grondroerder dient acht te slaan op uiterlijke kenmerken ter plaatse, i.c. lantaarnpalen nabij de… (ECLI:NL:RBROT:2016:9265)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:9265",
+   "date": "2016-12-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Graafschade. OD. Toerekenbaar. Grondroerder dient acht te slaan op uiterlijke kenmerken ter plaatse, i.c. lantaarnpalen nabij de graaflocatie. De precieze ligging van de daarop aangesloten kabel had bepaald moeten worden. Dat is verwijtbaar niet gebeurd.",
+   "source": "civiel",
+   "first_seen": "2016-12-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Midden-Nederland: Kort geding. Aanbestedingszaak. Vordering tot heraanbesteding omdat alle inschrijvingen ongeldig zouden zijn en sprake zou zijn van… (ECLI:NL:RBMNE:2016:6483)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2016:6483",
