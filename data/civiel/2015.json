@@ -10,10 +10,66 @@
   "2015-07",
   "2015-08",
   "2015-09",
-  "2015-10"
+  "2015-10",
+  "2015-11"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Feitelijke gang van zaken duidt op totstandkoming overeenkomst tot levering van energie (ECLI:NL:GHAMS:2015:4826)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:4826",
+   "date": "2015-11-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Feitelijke gang van zaken duidt op totstandkoming overeenkomst tot levering van energie.",
+   "source": "civiel",
+   "first_seen": "2015-11-19T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van energie"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: kort geding inzake aanbesteding, vraag of onvolledige inschrijving volgens Europese rechtspraak mag worden hersteld/aangevuld (ECLI:NL:RBOBR:2015:6560)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2015:6560",
+   "date": "2015-11-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding inzake aanbesteding, vraag of onvolledige inschrijving volgens Europese rechtspraak mag worden hersteld/aangevuld.",
+   "source": "civiel",
+   "first_seen": "2015-11-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Afwijzing vordering tot veroordeling van de Staat tot staking van de gaswinning in het Groningenveld (ECLI:NL:RBNNE:2015:5221)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2015:5221",
+   "date": "2015-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afwijzing vordering tot veroordeling van de Staat tot staking van de gaswinning in het Groningenveld.",
+   "source": "civiel",
+   "first_seen": "2015-11-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Aanpassing tarieven leveringsovereenkomst voor warmte, koude en tapwater door middel van een warmte-koude opslag (WKO) naar aanleiding van… (ECLI:NL:RBMNE:2015:7779)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2015:7779",
+   "date": "2015-11-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanpassing tarieven leveringsovereenkomst voor warmte, koude en tapwater door middel van een warmte-koude opslag (WKO) naar aanleiding van van kracht worden Warmtewet.",
+   "source": "civiel",
+   "first_seen": "2015-11-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Geluidsopname onvoldoende bewijs voor totstandkoming overeenkomst tot levering gas en elektriciteit (ECLI:NL:GHARL:2015:8311)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:8311",
+   "date": "2015-11-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geluidsopname onvoldoende bewijs voor totstandkoming overeenkomst tot levering gas en elektriciteit.",
+   "source": "civiel",
+   "first_seen": "2015-11-03T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "OXXIO"
+  },
   {
    "title": "Rechtbank Gelderland: Schadestaatprocedure (zie ECLI:NL:RBGEL:2014:6924: verwijzing naar schadestaatprocedure). Causaal verband tussen onrechtmatig beslag en… (ECLI:NL:RBGEL:2015:7247)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:7247",
