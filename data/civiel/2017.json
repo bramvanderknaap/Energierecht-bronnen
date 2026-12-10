@@ -9,10 +9,99 @@
   "2017-06",
   "2017-07",
   "2017-08",
-  "2017-09"
+  "2017-09",
+  "2017-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Overeenkomst tot energielevering. Geschil omtrent eindafrekening (ECLI:NL:GHAMS:2017:4416)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2017:4416",
+   "date": "2017-10-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot energielevering. Geschil omtrent eindafrekening.",
+   "source": "civiel",
+   "first_seen": "2017-11-02T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: De Gemeente heeft de inschrijving van Nuon terecht ongeldig verklaard. Allegro handelt niet in strijd met de Elektriciteitswet omdat een… (ECLI:NL:RBOBR:2017:5664)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2017:5664",
+   "date": "2017-10-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De Gemeente heeft de inschrijving van Nuon terecht ongeldig verklaard. Allegro handelt niet in strijd met de Elektriciteitswet omdat een andere leverancier de snel laadpalen op het stationsplein in Eindhoven van elektriciteit zal voorzien en daarvoor ook betaald zal krijgen.",
+   "source": "civiel",
+   "first_seen": "2017-10-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Verzoekster heeft de rechtbank verzocht om een onafhankelijke deskundige te benoemen en een voorlopig deskundigenbericht te bevelen in… (ECLI:NL:RBNNE:2017:4163)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:4163",
+   "date": "2017-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoekster heeft de rechtbank verzocht om een onafhankelijke deskundige te benoemen en een voorlopig deskundigenbericht te bevelen in verband met schade aan haar woning waarvan zij vermoedt dat deze is veroorzaakt door aardbevingen. Verzoek wordt toegewezen voor zover gericht tegen NAM. Het verzoek gericht tegen CVW is afgewezen. Gelet op de omstandigheden dat CVW slechts een uitvoerende rol heef",
+   "source": "civiel",
+   "first_seen": "2017-11-02T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gaswinning"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Verzoeker heeft de rechtbank verzocht om een onafhankelijke deskundige te benoemen en een voorlopig deskundigenbericht te bevelen in… (ECLI:NL:RBNNE:2017:4162)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:4162",
+   "date": "2017-10-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoeker heeft de rechtbank verzocht om een onafhankelijke deskundige te benoemen en een voorlopig deskundigenbericht te bevelen in verband met schade aan zijn woning waarvan hij vermoedt dat deze is veroorzaakt door aardbevingen. Verzoek wordt toegewezen. De - enkele - omstandigheid dat de Arbiter Aardbevingsschade heeft geoordeeld over (het merendeel van) de door verzoeker gestelde schade noopt",
+   "source": "civiel",
+   "first_seen": "2017-11-02T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "aardbevingsschade"
+  },
+  {
+   "title": "Rechtbank Rotterdam: “Huurcommissie bevoegd geacht om te oordelen over geschil tav de afrekening warmtekosten op basis van de Warmtewet. Kantonrechter… (ECLI:NL:RBROT:2017:7913)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:7913",
+   "date": "2017-10-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "“Huurcommissie bevoegd geacht om te oordelen over geschil tav de afrekening warmtekosten op basis van de Warmtewet. Kantonrechter anticipeert op voorgenomen wijziging van de Warmtewet “.",
+   "source": "civiel",
+   "first_seen": "2017-10-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Limburg: Geleverde energie. Vertrek uit de huurwoning betekent niet dat de overeenkomst met de energieleverancier automatisch eindigt. Niet gebleken… (ECLI:NL:RBLIM:2017:10102)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2017:10102",
+   "date": "2017-10-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geleverde energie. Vertrek uit de huurwoning betekent niet dat de overeenkomst met de energieleverancier automatisch eindigt. Niet gebleken is van opzegging van de overeenkomst door gedaagde partij, zodat de overeenkomst eerst door ontbinding wegens wanbetaling eindigt. Gedaagde moet betalen tot aan de einddatum.",
+   "source": "civiel",
+   "first_seen": "2017-10-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Hoge Raad: Art. 81 lid 1 RO. Schadevaring (art. 8:1002 BW). Kan voor schade aan oliedrukkabel, die door dekschuit is geraakt, vergoeding gevorderd… (ECLI:NL:HR:2017:2622)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2017:2622",
+   "date": "2017-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art. 81 lid 1 RO. Schadevaring (art. 8:1002 BW). Kan voor schade aan oliedrukkabel, die door dekschuit is geraakt, vergoeding gevorderd worden door netbeheerder die geen eigenaar van de kabel is? Is de verjaring tijdig gestuit?",
+   "source": "civiel",
+   "first_seen": "2017-10-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Limburg: Energielevering. Door leverancier op grond van art. 95cb lid 1 Elektriciteitswet in rekening gebrachte netwerkkosten. Vervaltermijn van… (ECLI:NL:RBLIM:2017:9403)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2017:9403",
+   "date": "2017-10-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energielevering. Door leverancier op grond van art. 95cb lid 1 Elektriciteitswet in rekening gebrachte netwerkkosten. Vervaltermijn van twee jaar (lid 4) overschreden.",
+   "source": "civiel",
+   "first_seen": "2017-09-27T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Rechtbank Den Haag: en in vrijwaringszaken (I t/m III) : C/09/516940 / HA ZA 16-995, C/09/516976 / HA ZA 16-1001 en C/09/517079 / HA ZA 16-1007. Vordering… (ECLI:NL:RBDHA:2017:11756)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:11756",
