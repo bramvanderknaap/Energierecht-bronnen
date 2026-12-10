@@ -2,10 +2,99 @@
  "jaar": 2016,
  "maanden": [
   "2016-01",
-  "2016-02"
+  "2016-02",
+  "2016-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Geschil over transformatorinstallatie die hele woonwijk blijkt te bedienen in te slopen pand. Recht van opstal? Bewijsopdracht (ECLI:NL:RBROT:2016:2463)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:2463",
+   "date": "2016-03-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over transformatorinstallatie die hele woonwijk blijkt te bedienen in te slopen pand. Recht van opstal? Bewijsopdracht",
+   "source": "civiel",
+   "first_seen": "2016-04-04T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Artikel 30 lid 2 (oud) Elektriciteitswet. Taakverdeling tussen de civiele rechter en de bestuursrechter. Stelsel van bindende… (ECLI:NL:RBROT:2016:3943)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:3943",
+   "date": "2016-03-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 30 lid 2 (oud) Elektriciteitswet. Taakverdeling tussen de civiele rechter en de bestuursrechter. Stelsel van bindende geschilbeslechting van artikel 51 Elektriciteitswet 1998. Geschil over de verschuldigdheid van door Desco aan Stedin betaalde vergoedingen voor systeemdiensten over de periode van 1 januari 2002 tot 1 juli 2011. Vraag is of de zaken moeten worden aangehouden hangende de pro",
+   "source": "civiel",
+   "first_seen": "2016-05-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Hoge Raad: Aanbestedingsrecht. Meervoudige onderhandse aanbesteding. Heeft het Kadaster onrechtmatig gehandeld door een hem bekende partij niet uit te… (ECLI:NL:HR:2016:503)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2016:503",
+   "date": "2016-03-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbestedingsrecht. Meervoudige onderhandse aanbesteding. Heeft het Kadaster onrechtmatig gehandeld door een hem bekende partij niet uit te nodigen voor het doen van een offerte? Objectieve criteria.",
+   "source": "civiel",
+   "first_seen": "2016-03-25T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (5x)"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Taalkundige uitleg overeenkomst energiesector. Geschil over de uitleg van een dienstenovereenkomst tussen EET en Greenchoice, op grond… (ECLI:NL:RBROT:2016:2761)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:2761",
+   "date": "2016-03-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Taalkundige uitleg overeenkomst energiesector. Geschil over de uitleg van een dienstenovereenkomst tussen EET en Greenchoice, op grond waarvan EET de inkoop van energie verzorgt voor Greenchoice. Zaak spitst zich toe op de vraag of Greenchoice het verschil tussen de geprognosticeerde afname van energie en het uiteindelijke daadwerkelijke energieverbruik van haar klanten (het zogeheten ‘MCF-volume’",
+   "source": "civiel",
+   "first_seen": "2016-04-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, systeemcode"
+  },
+  {
+   "title": "Rechtbank Overijssel: Duurovereenkomst m.b.t. het aanwezig zijn van gasleidingen in gemeentegrond. Mocht de overeenkomst in 2015 opgezegd worden en, zo ja, op… (ECLI:NL:RBOVE:2016:5326)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:5326",
+   "date": "2016-03-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Duurovereenkomst m.b.t. het aanwezig zijn van gasleidingen in gemeentegrond. Mocht de overeenkomst in 2015 opgezegd worden en, zo ja, op welke termijn en moet daarbij schade worden vergoed? De gemeente heeft opgezegd i.v.m. nieuwe in te voeren bestuursrechtelijke “verlegregeling”. Gemeente heeft beleidsvrijheid t.a.v. ondergrondse netwerken. Geen aanleiding voor oordeel dat de opzegging gepaard ha",
+   "source": "civiel",
+   "first_seen": "2017-05-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Energieleverancier komt in hoger beroep van bij verstek gewezen vonnis van de kantonrechter. De kantonrechter heeft toegewezen de vordering… (ECLI:NL:GHARL:2016:2182)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:2182",
+   "date": "2016-03-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleverancier komt in hoger beroep van bij verstek gewezen vonnis van de kantonrechter. De kantonrechter heeft toegewezen de vordering tot vergoeding van netwerkkosten, maar afgewezen de vordering tot machtiging het gas en de elektriciteit af te sluiten en Stuut te veroordelen dit te gedogen. In hoger beroep wordt verstek verleend. Het hof oordeelt dat de energieleverancier concrete feiten en",
+   "source": "civiel",
+   "first_seen": "2016-03-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst tot levering van gas en elektriciteit. Geschil omtrent de hoeveelheid in rekening gebrachte energie (ECLI:NL:GHARL:2016:1783)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:1783",
+   "date": "2016-03-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van gas en elektriciteit. Geschil omtrent de hoeveelheid in rekening gebrachte energie.",
+   "source": "civiel",
+   "first_seen": "2016-03-08T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Aanbesteding. Gedaagde (een speciale-sector bedrijf) schrijft in 2013 een aanbesteding uit voor herstelwerkzaamheden in een windmolenpark… (ECLI:NL:RBROT:2016:1676)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:1676",
+   "date": "2016-03-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding. Gedaagde (een speciale-sector bedrijf) schrijft in 2013 een aanbesteding uit voor herstelwerkzaamheden in een windmolenpark door middel van een onderhandelingsprocedure zonder aankondiging wegens dwingende spoed. Gedaagde doet een aanbieding, maar de opdracht wordt niet aan haar gegund. Eind 2013 beëindigt gedaagde de overeenkomst met de partij aan wie zij de opdracht had gegund wege",
+   "source": "civiel",
+   "first_seen": "2016-03-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Het gaat in deze zaak om de verkoop en installatie van een WarmteKrachtKoppelingsinstallatie (WWK) door Alfen aan [naam VOF] later… (ECLI:NL:GHARL:2016:2625)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:2625",
