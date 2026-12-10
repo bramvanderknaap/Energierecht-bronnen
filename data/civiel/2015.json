@@ -1,0 +1,42 @@
+{
+ "jaar": 2015,
+ "maanden": [
+  "2015-01"
+ ],
+ "mislukt": [],
+ "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Vermeerdering van eis een bij memorie van antwoord in hoger beroep, waarna de wederpartij niet meer aan het woord is geweest; in casu wordt… (ECLI:NL:GHAMS:2015:204)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:204",
+   "date": "2015-01-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vermeerdering van eis een bij memorie van antwoord in hoger beroep, waarna de wederpartij niet meer aan het woord is geweest; in casu wordt de wederpartij geacht te hebben afgezien van de mogelijkheid op de eisvermeerdering te reageren.",
+   "source": "civiel",
+   "first_seen": "2015-01-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Bekrachtiging veroordeling tot betaling van energierekening (ECLI:NL:GHAMS:2015:82)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:82",
+   "date": "2015-01-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bekrachtiging veroordeling tot betaling van energierekening.",
+   "source": "civiel",
+   "first_seen": "2015-01-20T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Huurovereenkomst bedrijfsruimte (wasserij). (Mogelijkheid) tot– voor gebruik als wasserij vereiste - gasaansluiting ontbrak. Geen gronden… (ECLI:NL:GHAMS:2015:86)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:86",
+   "date": "2015-01-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurovereenkomst bedrijfsruimte (wasserij). (Mogelijkheid) tot– voor gebruik als wasserij vereiste - gasaansluiting ontbrak. Geen gronden om mededelingen, handelen, nalaten van de makelaar toe te rekenen aan de verhuurster. 6:171 en 6:172 BW niet van toepassing. Aan bestemmingsbepaling kan in dit geval niet worden ontleend dat verhuurster zich had verbonden tot verhuur van een bedrijfsruimte die z",
+   "source": "civiel",
+   "first_seen": "2015-01-20T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gasaansluiting"
+  }
+ ]
+}
