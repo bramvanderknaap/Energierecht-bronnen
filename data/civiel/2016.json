@@ -4,10 +4,88 @@
   "2016-01",
   "2016-02",
   "2016-03",
-  "2016-04"
+  "2016-04",
+  "2016-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Den Haag: - (ECLI:NL:GHDHA:2016:1417)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:1417",
+   "date": "2016-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "-",
+   "source": "civiel",
+   "first_seen": "2016-05-23T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Eneco"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquête; verhoging van het onderzoeksbudget, bedrag dat het onderzoek ten hoogste mag kosten; art. 2:350 lid 3 BW (ECLI:NL:GHAMS:2016:2077)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:2077",
+   "date": "2016-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquête; verhoging van het onderzoeksbudget, bedrag dat het onderzoek ten hoogste mag kosten; art. 2:350 lid 3 BW.",
+   "source": "civiel",
+   "first_seen": "2016-06-02T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: onderhavige appelprocedure geldt als renvooiprocedure in beperkingsprocedure ex art. 642f Rv. Vraag of Liander ten aanzien van schade aan… (ECLI:NL:GHAMS:2016:2003)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:2003",
+   "date": "2016-05-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "onderhavige appelprocedure geldt als renvooiprocedure in beperkingsprocedure ex art. 642f Rv. Vraag of Liander ten aanzien van schade aan elektriciteitskabels als gevolg van aanvaring vorderingsgerechtigd is. Omvang schade. Wetsartikelen: artt. 8: 1000, 1002, 1005, 1060, 1065 BW, artt. 225, 642a, 642f , 642y Rv, artt. 1, 16 Elektriciteitswet 1998 (oud), het Koninklijk Besluit ter uitvoering van ar",
+   "source": "civiel",
+   "first_seen": "2016-05-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Appelgrens en vordering van onbepaalde waarde (vordering tot verklaring voor recht). In dit geval zijn er duidelijke aanwijzingen dat de… (ECLI:NL:GHARL:2016:3993)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:3993",
+   "date": "2016-05-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Appelgrens en vordering van onbepaalde waarde (vordering tot verklaring voor recht). In dit geval zijn er duidelijke aanwijzingen dat de vordering van geïntimeerde in eerste aanleg geen hogere waarde vertegenwoordigt dan de appelgrens. De door geïntimeerde in eerste aanleg gevorderde verklaring voor recht is namelijk gecombineerd met een vordering tot betaling van een (restant)bedrag van € 134,01 ",
+   "source": "civiel",
+   "first_seen": "2016-05-24T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Kort geding. Collectieve actie Consumentenbond tegen Essent. Is er sprake van overeenkomsten buiten de verkoopruimte als bedoeld in… (ECLI:NL:RBOBR:2016:2425)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2016:2425",
+   "date": "2016-05-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Collectieve actie Consumentenbond tegen Essent. Is er sprake van overeenkomsten buiten de verkoopruimte als bedoeld in Richtlijn 2011/83 EU betreffende consumentenrechten en artikel 6:230g BW? Had de consument recht op de wettelijke bedenktermijn?",
+   "source": "civiel",
+   "first_seen": "2016-05-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "essent"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Windmolenpark. Rijkscoördinatieregeling van toepassing? Artikel 9b Elektriciteitswet 1998 (ECLI:NL:GHDHA:2016:1229)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:1229",
+   "date": "2016-05-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Windmolenpark. Rijkscoördinatieregeling van toepassing? Artikel 9b Elektriciteitswet 1998.",
+   "source": "civiel",
+   "first_seen": "2016-05-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Contradictoir. Opzegging duurovereenkomst mbt gasleidingen. Door Gemeenten genoemde redenen voldoende zwaarwegend om opzegging te… (ECLI:NL:RBOBR:2016:2348)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2016:2348",
+   "date": "2016-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contradictoir. Opzegging duurovereenkomst mbt gasleidingen. Door Gemeenten genoemde redenen voldoende zwaarwegend om opzegging te rechtvaardigen. Vordering netbeheerder tot nakoming contractuele verplichting (vestiging opstalrechten) levert misbruik van bevoegdheid/ 6:248 lid 2 BW op. Vorderingen afgewezen.",
+   "source": "civiel",
+   "first_seen": "2016-05-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
   {
    "title": "Gerechtshof Amsterdam: Belemmeringenwet Privaatrecht. Beschikking Minster in stand gelaten (ECLI:NL:GHAMS:2016:1624)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:1624",
