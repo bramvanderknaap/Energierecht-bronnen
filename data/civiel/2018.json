@@ -10,10 +10,44 @@
   "2018-07",
   "2018-08",
   "2018-09",
-  "2018-10"
+  "2018-10",
+  "2018-11"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Limburg: Opzegvergoeding tussentijdse beëindiging energiecontract. Die opzegging is niet verschuldigd ingeval de leverancier het contract… (ECLI:NL:RBLIM:2018:11036)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:11036",
+   "date": "2018-11-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegvergoeding tussentijdse beëindiging energiecontract. Die opzegging is niet verschuldigd ingeval de leverancier het contract tussentijds beëindigt. In de algemene voorwaarden noch in de productvoorwaarden is dat overeengekomen. Ingeval van betalingsachterstand heeft de leverancier mede de mogelijkheid de levering op te schorten, zodat niet meteen het contract hoeft te worden beëindigd.",
+   "source": "civiel",
+   "first_seen": "2018-11-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiecontract"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Overeenkomstenrecht. Uitleg overeenkomst. Samenwerkingsovereenkomst op grond waarvan opdrachtneemster windturbines op de (landbouw)grond… (ECLI:NL:GHAMS:2018:4168)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:4168",
+   "date": "2018-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomstenrecht. Uitleg overeenkomst. Samenwerkingsovereenkomst op grond waarvan opdrachtneemster windturbines op de (landbouw)grond van opdrachtgevers mag plaatsen. Gemeente besluit dat een consortium van drie andere partijen windturbines mogen exploiteren (o.a. op grond van opdrachtgevers). Mochten opdrachtgevers de overeenkomst opzeggen? Antwoord: ja",
+   "source": "civiel",
+   "first_seen": "2018-11-14T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Dagvaarden van commanditaire vennootschap en niet tevens haar beherend vennoot, leidt niet tot niet ontvankelijkheid. Een CV… (ECLI:NL:RBROT:2018:11278)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:11278",
+   "date": "2018-11-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Dagvaarden van commanditaire vennootschap en niet tevens haar beherend vennoot, leidt niet tot niet ontvankelijkheid. Een CV (personenvennootschap) kan als zelfstandig rechtssubject als procespartij optreden.",
+   "source": "civiel",
+   "first_seen": "2019-02-14T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Stedin"
+  },
   {
    "title": "Rechtbank Rotterdam: Tussenvonnis na eerder tussenvonnis (ECLI:NL:RBROT:2016:9092). Uitleg commercieel contract Beoordeling beroep op onvoorziene omstandigheden (ECLI:NL:RBROT:2018:8813)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:8813",
