@@ -6,10 +6,121 @@
   "2016-03",
   "2016-04",
   "2016-05",
-  "2016-06"
+  "2016-06",
+  "2016-07"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Noord-Nederland: Een energieleverancier heeft in 1997 warmtekrachtkoppelingen geplaatst ten behoeve van een garnalenverwerkingsbedrijf. Destijds is in dit… (ECLI:NL:RBNNE:2016:4967)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:4967",
+   "date": "2016-07-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een energieleverancier heeft in 1997 warmtekrachtkoppelingen geplaatst ten behoeve van een garnalenverwerkingsbedrijf. Destijds is in dit verband ten behoeve van haar een recht van opstal gevestigd op grond die toen eigendom was van de gemeente en die nu eigendom is van één van de gedaagden. In 2014 is de rechtspersoon die het garnalenverwerkingsbedrijf exploiteerde, failliet gegaan en is de onder",
+   "source": "civiel",
+   "first_seen": "2016-11-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, warmtekrachtkoppeling"
+  },
+  {
+   "title": "Gerechtshof Den Haag: rechtsverwerking; formulering van eis in reconventie door in persoon procederende partij (ECLI:NL:GHDHA:2016:2032)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:2032",
+   "date": "2016-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "rechtsverwerking; formulering van eis in reconventie door in persoon procederende partij",
+   "source": "civiel",
+   "first_seen": "2016-07-11T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Eneco"
+  },
+  {
+   "title": "Rechtbank Den Haag: Opheffing conservatoir beslag op windturbines. Opstallers hebben de windturbines na beëindiging van de opstalovereenkomst verkocht aan een… (ECLI:NL:RBDHA:2016:8136)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2016:8136",
+   "date": "2016-07-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opheffing conservatoir beslag op windturbines. Opstallers hebben de windturbines na beëindiging van de opstalovereenkomst verkocht aan een derde partij en wensen tot levering over te gaan. De voorzieningenrechter oordeelt dat het wettelijk wegneemrecht van de opstallers niet is beperkt, noch dat er sprake is van een exploitatieplicht. Landeigenaren komt geen beroep toe op een koopoptie. Vordering ",
+   "source": "civiel",
+   "first_seen": "2016-07-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "stimulering duurzame energie"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquete; vaststelling van de vergoeding van de onderzoeker; onderzoekskosten; art. 2:350 lid 3 BW (ECLI:NL:GHAMS:2016:2998)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:2998",
+   "date": "2016-07-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquete; vaststelling van de vergoeding van de onderzoeker; onderzoekskosten; art. 2:350 lid 3 BW.",
+   "source": "civiel",
+   "first_seen": "2016-07-26T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: ontbinding toegewezen op grond van disfunctioneren. (7:671 b jo 7:669 lid 3 sub 2 BW). ondanks onvoldragen verbetertraject. Werknemer… (ECLI:NL:RBNNE:2016:4558)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:4558",
+   "date": "2016-07-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ontbinding toegewezen op grond van disfunctioneren. (7:671 b jo 7:669 lid 3 sub 2 BW). ondanks onvoldragen verbetertraject. Werknemer betwist disfunctioneren feitelijk ook noodzaak verbetertraject. Geen billijke vergoeding.",
+   "source": "civiel",
+   "first_seen": "2016-10-14T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Gasunie"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Kort geding. Aanbesteding. HvJ EU 12 februari 2004 C-230/02 (Grossmann). Geschiktheidseisen niet disproportioneel (ECLI:NL:RBROT:2016:6424)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:6424",
+   "date": "2016-07-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Aanbesteding. HvJ EU 12 februari 2004 C-230/02 (Grossmann). Geschiktheidseisen niet disproportioneel.",
+   "source": "civiel",
+   "first_seen": "2016-08-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Betwisting van de juistheid van de gefactureerde hoeveelheden elektrische energie. Bewijs (ECLI:NL:RBNNE:2016:5891)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:5891",
+   "date": "2016-07-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Betwisting van de juistheid van de gefactureerde hoeveelheden elektrische energie. Bewijs.",
+   "source": "civiel",
+   "first_seen": "2019-04-12T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst met energieleverancier. Geschil over de hoogte van het in rekening gebrachte gasverbruik (ECLI:NL:GHARL:2016:5726)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:5726",
+   "date": "2016-07-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst met energieleverancier. Geschil over de hoogte van het in rekening gebrachte gasverbruik.",
+   "source": "civiel",
+   "first_seen": "2016-07-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Hoge Raad: Mededingingsrecht, schadevergoeding. Schadeclaim wegens onrechtmatig handelen door schending kartelverbod. Doorberekeningsverweer.… (ECLI:NL:HR:2016:1483)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2016:1483",
+   "date": "2016-07-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mededingingsrecht, schadevergoeding. Schadeclaim wegens onrechtmatig handelen door schending kartelverbod. Doorberekeningsverweer. Schadevaststelling door middel van vermogensvergelijking (art. 6:95-6:97 BW) of met toepassing van voordeelstoerekening (art. 6:100 BW)? Richtlijn 2014/104/EU. Voordeelstoerekening vereist condicio sine qua non-verband en inachtneming van de in art. 6:98 BW besloten ma",
+   "source": "civiel",
+   "first_seen": "2016-07-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Energieleverancier mag niet zonder meer afrekenen op basis van geschatte meterstanden indien particuliere afnemer verzuimt standen door te… (ECLI:NL:RBROT:2016:4739)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:4739",
+   "date": "2016-07-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleverancier mag niet zonder meer afrekenen op basis van geschatte meterstanden indien particuliere afnemer verzuimt standen door te geven. Uitgangspunt is immers dat de afnemer slechts voor zijn daadwerkelijk verbruik betaalt.",
+   "source": "civiel",
+   "first_seen": "2016-06-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Rechtbank Amsterdam: De rechtbank is bevoegd kennis te nemen van de vordering ex artikel 431 lid 2 Rv (pseudo-exeqatur). Voldaan is aan de criteria… (ECLI:NL:RBAMS:2016:5691)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:5691",
