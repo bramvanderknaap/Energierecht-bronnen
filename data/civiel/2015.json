@@ -6,10 +6,77 @@
   "2015-03",
   "2015-04",
   "2015-05",
-  "2015-06"
+  "2015-06",
+  "2015-07"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Is de in dit geval opgetreden stroomstoring in het vleesverwerkend- en cateringbedrijf van de eisende partij te wijten aan een tekortkoming… (ECLI:NL:GHSHE:2015:2765)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2015:2765",
+   "date": "2015-07-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is de in dit geval opgetreden stroomstoring in het vleesverwerkend- en cateringbedrijf van de eisende partij te wijten aan een tekortkoming van het elektrotechnisch installatiebedrijf bij de aanleg van de elektrische installatie? Het hof acht dit voorshands bewezen en laat het elektrotechnisch installatiebedrijf toe tot het leveren van tegenbewijs.",
+   "source": "civiel",
+   "first_seen": "2015-07-21T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stroomstoring"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Eigendom grond. Beantwoording van de vraag of de betreffende strook grond is overgedragen aan de hand van de in de notariële akte van… (ECLI:NL:GHARL:2015:5537)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:5537",
+   "date": "2015-07-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eigendom grond. Beantwoording van de vraag of de betreffende strook grond is overgedragen aan de hand van de in de notariële akte van levering tot uitdrukking gebrachte partijbedoeling, onder verwijzing naar HR 8 december 2000, ECLI:NL:HR:2000:AA8901 en HR 2 december 2005, ECLI:NL:HR:205:AU2397. Geen verkrijging door extinctieve verjaring, want er is geen sprake geweest van (ondubbelzinnig) bezit.",
+   "source": "civiel",
+   "first_seen": "2015-07-22T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
+  {
+   "title": "Gerechtshof Den Haag: arbeidsovereenkomst; ontslag op staande voet bedrijfsleider (ECLI:NL:GHDHA:2015:1952)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1952",
+   "date": "2015-07-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "arbeidsovereenkomst; ontslag op staande voet bedrijfsleider",
+   "source": "civiel",
+   "first_seen": "2015-07-09T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "energiecontract (4x), energieleverancier (3x), levering van energie (1x)"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Klacht tegen een toegevoegd kandidaat-gerechtsdeurwaarder. De klacht ziet op het volgende: a. ten onrechte is de bewindvoerder niet in de… (ECLI:NL:GHAMS:2015:2967)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:2967",
+   "date": "2015-07-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Klacht tegen een toegevoegd kandidaat-gerechtsdeurwaarder. De klacht ziet op het volgende: a. ten onrechte is de bewindvoerder niet in de procedure en bij de verdere correspondentie betrokken; b. er is met een brief onnodige druk uitgeoefend door daarin te dreigen met afsluiting van de energielevering bij niet betaling; c. ten onrechte zijn de voorrijkosten van de slotenmaker in rekening gebracht,",
+   "source": "civiel",
+   "first_seen": "2015-07-15T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Beëindiging gasleveringsovereenkomst in verband met niet voldoen aan verzoek tot verstrekken van garantstelling of andere zekerheid (ECLI:NL:GHDHA:2015:1750)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1750",
+   "date": "2015-07-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beëindiging gasleveringsovereenkomst in verband met niet voldoen aan verzoek tot verstrekken van garantstelling of andere zekerheid.",
+   "source": "civiel",
+   "first_seen": "2015-06-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gaslevering"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Afwijzing van door de gemeente gevorderde verklaringen voor recht, dat Nuon contractuele verplichtingen met betrekking tot het “niet meer… (ECLI:NL:GHARL:2015:4991)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:4991",
+   "date": "2015-07-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afwijzing van door de gemeente gevorderde verklaringen voor recht, dat Nuon contractuele verplichtingen met betrekking tot het “niet meer dan”-principe (nmd) ter zake de levering van stadswarmte heeft geschonden.",
+   "source": "civiel",
+   "first_seen": "2015-07-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmteregeling"
+  },
   {
    "title": "Hoge Raad: Europees recht. Verdere afdoening na HR 24 feb. 2012 (na conclusie A-G Keus) en HvJ EU 22 oktober 2013, NJ 2014/21. Is groepsverbod in art.… (ECLI:NL:HR:2015:1727)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2015:1727",
