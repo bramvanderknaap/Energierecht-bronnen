@@ -3,10 +3,77 @@
  "maanden": [
   "2014-01",
   "2014-02",
-  "2014-03"
+  "2014-03",
+  "2014-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Geintimeerden exploiteren zeven windmolens aan een vaart. Zij hebben, daartoe door de gemeente ‘gedwongen’ met appellanten een overeenkomst… (ECLI:NL:GHARL:2014:3569)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:3569",
+   "date": "2014-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geintimeerden exploiteren zeven windmolens aan een vaart. Zij hebben, daartoe door de gemeente ‘gedwongen’ met appellanten een overeenkomst gesloten die appellanten recht geeft op een in de overeenkomst bepaalde vaste vergoeding. In verband met het verval van de MEP-subsidie aan de exploitanten is aan hen in juli 2007 een renovatievergoeding van 8 ton per windmolen toegekend door SenterNovum. Appe",
+   "source": "civiel",
+   "first_seen": "2014-04-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Rotterdam: verjaring elektriciteit en gas op grond van bepalingen consumentenkoop, niet op transport, meterkosten en vervoeren water, belang beroep op… (ECLI:NL:RBROT:2014:6293)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:6293",
+   "date": "2014-04-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verjaring elektriciteit en gas op grond van bepalingen consumentenkoop, niet op transport, meterkosten en vervoeren water, belang beroep op verjaring prevaleert boven ratio concentratie van verweer, brand maakt geen einde aan overeenkomst zonder mededelin",
+   "source": "civiel",
+   "first_seen": "2014-07-24T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "levering van elektriciteit (4x), levering van energie (1x)"
+  },
+  {
+   "title": "Rechtbank Limburg: Aan krediet- en incasso-onderneming Hoist gecedeerde vordering van energiebedrijf Essent afgewezen na één ronde van processueel debat.… (ECLI:NL:RBLIM:2014:3492)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2014:3492",
+   "date": "2014-04-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aan krediet- en incasso-onderneming Hoist gecedeerde vordering van energiebedrijf Essent afgewezen na één ronde van processueel debat. Eisende partij schendt in opvallende mate verplichtingen als bedoeld in de artikelen 21, 85 en 111 Rv. Deels door vergaand onvolledig en vaag te zijn, anderdeels door zelfs onware beweringen te doen in exploot. In dit geval acht de kantonrechter directe afwijzing v",
+   "source": "civiel",
+   "first_seen": "2014-04-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiebedrijf, essent"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geschil over energielevering aan advocaat tbv de door/namens hem geëxploiteerde buurtsupermarkt (ECLI:NL:RBROT:2014:2620)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:2620",
+   "date": "2014-04-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over energielevering aan advocaat tbv de door/namens hem geëxploiteerde buurtsupermarkt.",
+   "source": "civiel",
+   "first_seen": "2014-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Beschadiging van hoogspanningskabel tijdens grondboring ten behoeve van bodemonderzoek. Aansprakelijkheid van de aanvrager van de… (ECLI:NL:RBDHA:2014:6158)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2014:6158",
+   "date": "2014-04-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beschadiging van hoogspanningskabel tijdens grondboring ten behoeve van bodemonderzoek. Aansprakelijkheid van de aanvrager van de KLIC-melding en de feitelijk uitvoerder van graafwerkzaamheden. Eenheid van onderneming.",
+   "source": "civiel",
+   "first_seen": "2014-05-20T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Limburg: Cessionaris Hoist beroept zich voor een overgenomen vordering ter zake van energielevering op veel te vage en globale stellingen. Omdat de… (ECLI:NL:RBLIM:2014:3460)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2014:3460",
+   "date": "2014-04-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Cessionaris Hoist beroept zich voor een overgenomen vordering ter zake van energielevering op veel te vage en globale stellingen. Omdat de debiteur echter de overeenkomst met het energiebedrijf, de cessie noch de verplichting tot betaling van voorschotbedragen betwist en ook niet aanvoert dat hij deze al betaalde, komt dat deel van de hoofdvordering voor toewijzing in aanmerking. Het ingetreden zi",
+   "source": "civiel",
+   "first_seen": "2014-04-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiebedrijf, energielevering"
+  },
   {
    "title": "Rechtbank Midden-Nederland: Manipulatie aan energiemeters. Ontvankelijkheid netbeheerder. De meters zijn verwisseld voordat gedaagde contractant werd. Eiser heeft… (ECLI:NL:RBMNE:2014:1156)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:1156",
