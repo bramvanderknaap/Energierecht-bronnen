@@ -11,10 +11,66 @@
   "2015-08",
   "2015-09",
   "2015-10",
-  "2015-11"
+  "2015-11",
+  "2015-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Onvoldoende belang bij voorlopig getuigenverhoor (ECLI:NL:GHAMS:2015:5448)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:5448",
+   "date": "2015-12-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onvoldoende belang bij voorlopig getuigenverhoor.",
+   "source": "civiel",
+   "first_seen": "2015-12-24T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NUON"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Straatwerkzaamheden waardoor 10kV-kabel en transformatorhuisje van Liander worden beschadigd. Geen eigen schuld en geen… (ECLI:NL:GHAMS:2015:5256)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:5256",
+   "date": "2015-12-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Straatwerkzaamheden waardoor 10kV-kabel en transformatorhuisje van Liander worden beschadigd. Geen eigen schuld en geen voordeelsverrekening ten nadele van Liander.",
+   "source": "civiel",
+   "first_seen": "2015-12-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "liander"
+  },
+  {
+   "title": "Rechtbank Gelderland: Geschil tussen diverse betrokken partijen bij een zonne-energieproject in Roemenië. Uitleg geldleningsovereenkomst. Bewijsopdracht aan… (ECLI:NL:RBGEL:2015:8189)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:8189",
+   "date": "2015-12-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil tussen diverse betrokken partijen bij een zonne-energieproject in Roemenië. Uitleg geldleningsovereenkomst. Bewijsopdracht aan eiseressen dat de overeenkomst zo moet worden uitgelegd dat daarbij tevens is overeengekomen dat gedaagde sub 1 verplicht was om op eerste verzoek van eiseres sub 1 ervoor te zorgen dat ten gunste van eiseres sub 1 in Roemenië een recht van hypotheek zou worden gev",
+   "source": "civiel",
+   "first_seen": "2016-01-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "zonne-energie"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Uitleg onoverdraagbaarheidsbeding. Dwaling (ECLI:NL:GHARL:2015:9254)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:9254",
+   "date": "2015-12-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg onoverdraagbaarheidsbeding. Dwaling.",
+   "source": "civiel",
+   "first_seen": "2015-12-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "meetcode"
+  },
+  {
+   "title": "Rechtbank Gelderland: Geschil over panelen en omvormers in een zonnepanelenpark in Roemenië, die door één van de gedaagden aan eiseres zijn geleverd en… (ECLI:NL:RBGEL:2015:8276)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:8276",
+   "date": "2015-12-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over panelen en omvormers in een zonnepanelenpark in Roemenië, die door één van de gedaagden aan eiseres zijn geleverd en geïnstalleerd en die door eiseres aan één van de andere gedaagden worden verhuurd. Het beroep van laatstgenoemde gedaagde op eigendomsvoorbehoud slaagt niet. Zij moet het demonteren en verwijderen van de panelen staken en de panelen opnieuw monteren, op straffe van een ",
+   "source": "civiel",
+   "first_seen": "2016-01-20T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "DURASOLAR B.V."
+  },
   {
    "title": "Gerechtshof Amsterdam: Feitelijke gang van zaken duidt op totstandkoming overeenkomst tot levering van energie (ECLI:NL:GHAMS:2015:4826)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:4826",
