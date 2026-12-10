@@ -3,10 +3,88 @@
  "maanden": [
   "2017-01",
   "2017-02",
-  "2017-03"
+  "2017-03",
+  "2017-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Leidingschade bij baggerwerkzaamheden zonder KLIC(Kabels en Leidingen Informatie Centrum)-melding. Causaal verband en art. 5 lid 2 Besluit… (ECLI:NL:RBROT:2017:3566)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:3566",
+   "date": "2017-04-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leidingschade bij baggerwerkzaamheden zonder KLIC(Kabels en Leidingen Informatie Centrum)-melding. Causaal verband en art. 5 lid 2 Besluit informatie-uitwisseling ondergrondse netten (BION).",
+   "source": "civiel",
+   "first_seen": "2017-05-10T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (5x)"
+  },
+  {
+   "title": "Rechtbank Gelderland: Verzoek van de Staat om een voorlopig getuigenverhoor over de ontmantelingskosten van de kerncentrale Dodewaard toegewezen (ECLI:NL:RBGEL:2017:2183)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:2183",
+   "date": "2017-04-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek van de Staat om een voorlopig getuigenverhoor over de ontmantelingskosten van de kerncentrale Dodewaard toegewezen.",
+   "source": "civiel",
+   "first_seen": "2017-04-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENGIE"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geen schadevergoeding in verband met niet nakomen overeenkomst met bemiddelaar. Eneco mocht onderhandelingen met potentiele koper van de… (ECLI:NL:RBROT:2017:3530)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:3530",
+   "date": "2017-04-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen schadevergoeding in verband met niet nakomen overeenkomst met bemiddelaar. Eneco mocht onderhandelingen met potentiele koper van de Enecogon-centrale afbreken wegens een tweet.",
+   "source": "civiel",
+   "first_seen": "2017-05-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "eneco"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Afwijkingen aan de elektriciteitsmeter toe te rekenen aan afnemer. Omvang schade door illegaal maar niet geregistreerd verbruik (ECLI:NL:GHSHE:2017:1576)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2017:1576",
+   "date": "2017-04-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afwijkingen aan de elektriciteitsmeter toe te rekenen aan afnemer. Omvang schade door illegaal maar niet geregistreerd verbruik.",
+   "source": "civiel",
+   "first_seen": "2017-04-12T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Stichting die de belangen behartigt van energie-adviseurs vordert verklaring voor recht dat de Staat handelt in strijd met Unierecht en… (ECLI:NL:GHDHA:2017:1251)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:1251",
+   "date": "2017-04-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Stichting die de belangen behartigt van energie-adviseurs vordert verklaring voor recht dat de Staat handelt in strijd met Unierecht en artikel 6:162 BW door vertraagde/onjuiste implementatie van Europese richtlijn inzake energieprestaties van gebouwen.",
+   "source": "civiel",
+   "first_seen": "2017-05-04T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Solar Systems B.V."
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Wat is overeengekomen over de aansluitingsbijdrage van de stadsverwarming? Kosten aansluitbijdrage ten onrechte door Ennatuurlijk als… (ECLI:NL:GHSHE:2017:1424)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2017:1424",
+   "date": "2017-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wat is overeengekomen over de aansluitingsbijdrage van de stadsverwarming? Kosten aansluitbijdrage ten onrechte door Ennatuurlijk als periodiek vastrecht in rekening gebracht.",
+   "source": "civiel",
+   "first_seen": "2017-04-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stadsverwarming, ennatuurlijk"
+  },
+  {
+   "title": "Rechtbank Gelderland: Kort geding. Vordering tot verlenen van toestemming om perceel te betreden voor het uitvoeren van onderhoudswerkzaamheden aan… (ECLI:NL:RBGEL:2017:1842)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:1842",
+   "date": "2017-04-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Vordering tot verlenen van toestemming om perceel te betreden voor het uitvoeren van onderhoudswerkzaamheden aan laagspanningskabel toegewezen. Vordering tot betaling van een voorschot op de daaruit mogelijk voortvloeiende schade afgewezen.",
+   "source": "civiel",
+   "first_seen": "2017-04-03T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
   {
    "title": "Rechtbank Rotterdam: Eigendom afleverset. NDMA-beginsel. Haviltex (ECLI:NL:RBROT:2017:2356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:2356",
