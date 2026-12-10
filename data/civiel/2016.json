@@ -10,10 +10,143 @@
   "2016-07",
   "2016-08",
   "2016-09",
-  "2016-10"
+  "2016-10",
+  "2016-11"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Midden-Nederland: Kort geding. Aanbestedingszaak. Vordering tot heraanbesteding omdat alle inschrijvingen ongeldig zouden zijn en sprake zou zijn van… (ECLI:NL:RBMNE:2016:6483)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2016:6483",
+   "date": "2016-11-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Aanbestedingszaak. Vordering tot heraanbesteding omdat alle inschrijvingen ongeldig zouden zijn en sprake zou zijn van onrechtmatige kennisvoorsprong. Deze vordering wordt afgewezen. Formeel verweer eiser heeft zelf ongeldige inschrijving gedaan en kan daarom niet in vorderingen worden ontvangen. Dit verweer wordt afgewezen.",
+   "source": "civiel",
+   "first_seen": "2016-12-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Ondergrondse leidingen. Horizontale natrekking (ECLI:NL:GHSHE:2016:5306)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:5306",
+   "date": "2016-11-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ondergrondse leidingen. Horizontale natrekking.",
+   "source": "civiel",
+   "first_seen": "2016-11-29T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Ennatuurlijk"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: WWZ-zaak. WWZ. Engie heeft het afspiegelingsbeginsel niet juist toegepast (r.o. 5.6) en niet voldaan aan haar inspanningsverplichting tot… (ECLI:NL:RBNNE:2016:5234)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:5234",
+   "date": "2016-11-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "WWZ-zaak. WWZ. Engie heeft het afspiegelingsbeginsel niet juist toegepast (r.o. 5.6) en niet voldaan aan haar inspanningsverplichting tot herplaatsing (r.o. 5.12).",
+   "source": "civiel",
+   "first_seen": "2016-11-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "engie"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: WWZ-zaak. WWZ. Engie heeft het afspiegelingsbeginsel niet juist toegepast (r.o. 5.6) en niet voldaan aan haar inspanningsverplichting tot… (ECLI:NL:RBNNE:2016:5233)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:5233",
+   "date": "2016-11-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "WWZ-zaak. WWZ. Engie heeft het afspiegelingsbeginsel niet juist toegepast (r.o. 5.6) en niet voldaan aan haar inspanningsverplichting tot herplaatsing (r.o. 5.12).",
+   "source": "civiel",
+   "first_seen": "2016-11-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "engie"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Servicekosten. Warmtewet. Moet de verhuurder de gebruiksonafhankelijke warmtekosten specificeren? (ECLI:NL:RBROT:2016:8645)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:8645",
+   "date": "2016-11-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Servicekosten. Warmtewet. Moet de verhuurder de gebruiksonafhankelijke warmtekosten specificeren?",
+   "source": "civiel",
+   "first_seen": "2016-11-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Geschil over omvang aansprakelijkheid voor schade die is ontstaan aan de gasleiding van Liander na de grondroerende werkzaamheden van KWS.… (ECLI:NL:RBAMS:2016:8438)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:8438",
+   "date": "2016-11-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over omvang aansprakelijkheid voor schade die is ontstaan aan de gasleiding van Liander na de grondroerende werkzaamheden van KWS. Kantonrechter oordeelt over vraag welke inlichtingen en informatie Liander minimaal dient te verstrekken teneinde haar schade vergoed te krijgen en KWS in de gelegenheid te stellen te beoordelen of de gevorderde schadevergoeding gerechtvaardigd is.",
+   "source": "civiel",
+   "first_seen": "2016-12-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Verbintenissenrecht (ECLI:NL:RBGEL:2016:6267)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:6267",
+   "date": "2016-11-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht",
+   "source": "civiel",
+   "first_seen": "2016-11-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "RENDO"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Uitleg van bepaling in overeenkomst tot levering van gas. Vordering tot wijziging van de overeenkomst op grond van onvoorziene… (ECLI:NL:RBNHO:2016:9426)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2016:9426",
+   "date": "2016-11-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg van bepaling in overeenkomst tot levering van gas. Vordering tot wijziging van de overeenkomst op grond van onvoorziene omstandigheden afgewezen.",
+   "source": "civiel",
+   "first_seen": "2016-11-15T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: belangenvereniging voor parkbewoners. Contracten ter zake nutsvoorzieningen Servicekosten, administratiekosten (ECLI:NL:GHSHE:2016:5113)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:5113",
+   "date": "2016-11-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "belangenvereniging voor parkbewoners. Contracten ter zake nutsvoorzieningen Servicekosten, administratiekosten",
+   "source": "civiel",
+   "first_seen": "2016-11-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Geslaagd beroep op de vernietigbaarheid van een overeenkomst tot levering van gas en elektriciteit. Artikelen 95m lid 1 en 4… (ECLI:NL:RBAMS:2016:7607)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:7607",
+   "date": "2016-11-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geslaagd beroep op de vernietigbaarheid van een overeenkomst tot levering van gas en elektriciteit. Artikelen 95m lid 1 en 4 Elektriciteitswet 1998 en 52b lid 1 en 4 Gaswet brengen mee dat algemene voorwaarden vóór sluiting van de overeenkomst tot levering van energie dienen te zijn verstrekt aan een klein verbruiker, bij gebreke waarvan de overeenkomst vernietigbaar is. In het onderhavige geval i",
+   "source": "civiel",
+   "first_seen": "2016-11-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Tussenarrest. Handhaving van het groepsverbod ten aanzien van Delta mogelijk strijdig met artikel 1 Eerste Protocol EVRM in verband met… (ECLI:NL:GHAMS:2016:4286)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:4286",
+   "date": "2016-11-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussenarrest. Handhaving van het groepsverbod ten aanzien van Delta mogelijk strijdig met artikel 1 Eerste Protocol EVRM in verband met problematiek rond de kerncentrale in Borssele. Zie ECLI:NL:GHAMS:2017:2980",
+   "source": "civiel",
+   "first_seen": "2016-11-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Handhaving groepsverbod ten aanzien van Eneco niet strijdig met artikel 1 Eerste Protocol EVRM (ECLI:NL:GHAMS:2016:4285)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:4285",
+   "date": "2016-11-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Handhaving groepsverbod ten aanzien van Eneco niet strijdig met artikel 1 Eerste Protocol EVRM",
+   "source": "civiel",
+   "first_seen": "2016-11-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Gerechtshof Amsterdam: Bungalowpark. Geschil tussen eigenaar algemene delen (receptie, wegen etc) en eigenaren van huisjes op het park. Kettingbeding.… (ECLI:NL:GHAMS:2016:4267)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:4267",
