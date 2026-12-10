@@ -7,10 +7,66 @@
   "2013-04",
   "2013-05",
   "2013-06",
-  "2013-07"
+  "2013-07",
+  "2013-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerecht in Eerste Aanleg van Aruba: Arubaanse zaak. Afgebroken onderhandelingen. Uit de gang van zaken rond de uitnodiging tot het doen van een bod had eiser moeten begrijpen… (ECLI:NL:OGEAA:2013:3)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:OGEAA:2013:3",
+   "date": "2013-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Arubaanse zaak. Afgebroken onderhandelingen. Uit de gang van zaken rond de uitnodiging tot het doen van een bod had eiser moeten begrijpen dat het allerminst zeker was dat haar het werk, dat overigens uiteindelijk in het geheel niet is aanbesteed, zou worden gegund.",
+   "source": "civiel",
+   "first_seen": "2013-09-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY SERVICES B.V."
+  },
+  {
+   "title": "Gerechtshof Den Haag: Afrekening verbruik energiekosten. Schatting geoorloofd ? (ECLI:NL:GHDHA:2013:4256)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:4256",
+   "date": "2013-08-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afrekening verbruik energiekosten. Schatting geoorloofd ?",
+   "source": "civiel",
+   "first_seen": "2013-11-11T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGIEMAATSCHAPPIJ B.V."
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Spoedeisend belang bij vordering tot gaslevering, biedt aangeboden oplossing voldoende waarborg? Executoriale titel, belang bij tweede… (ECLI:NL:RBMNE:2013:3404)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2013:3404",
+   "date": "2013-08-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Spoedeisend belang bij vordering tot gaslevering, biedt aangeboden oplossing voldoende waarborg? Executoriale titel, belang bij tweede titel vanwege onduidelijkheid verbeuren dwangsom.",
+   "source": "civiel",
+   "first_seen": "2013-08-16T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "gaslevering"
+  },
+  {
+   "title": "Hoge Raad: Staatsaansprakelijkheid. Afgewezen schadevordering elektriciteitsbedrijven jegens Nederlandse staat wegens wetswijzigingen… (ECLI:NL:HR:2013:478)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2013:478",
+   "date": "2013-08-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Staatsaansprakelijkheid. Afgewezen schadevordering elektriciteitsbedrijven jegens Nederlandse staat wegens wetswijzigingen (voorrangsregeling) ten behoeve van liberalisering elektriciteitsmarkt die in strijd bleken met discriminatieverbod in Richtlijn 96/92/EG van 19 december 1996 betreffende gemeenschappelijke regels voor de interne markt voor elektriciteit (Elektriciteitsrichtlijn). Art. 13 Over",
+   "source": "civiel",
+   "first_seen": "2013-08-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: Kantonrechter wijst o.m. de vordering van eiseres (een regionale netbeheerder) tot vernietiging van een bindend advies van de… (ECLI:NL:RBZWB:2013:6074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2013:6074",
+   "date": "2013-08-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kantonrechter wijst o.m. de vordering van eiseres (een regionale netbeheerder) tot vernietiging van een bindend advies van de Geschillencommissie Energie en Water af. De kantonrechter gaat in zijn overwegingen in op het toetsingskader, de wijze van totstandkoming en de inhoudelijke toets van genoemd bindend advies.",
+   "source": "civiel",
+   "first_seen": "2013-08-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
   {
    "title": "Rechtbank Den Haag: Eiseres vordert vernietiging van het bindend advies van de Geschillencommissie Energie en Water (hierna: de commissie). In dit bindend… (ECLI:NL:RBDHA:2013:11412)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2013:11412",
