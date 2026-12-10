@@ -7,10 +7,110 @@
   "2017-04",
   "2017-05",
   "2017-06",
-  "2017-07"
+  "2017-07",
+  "2017-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Oost-Brabant: Stadsverwarming; warmteleveringsovereenkomst; aansluitovereenkomst; algemene voorwaarden; afleverset; aansluitbijdrage (ECLI:NL:RBOBR:2017:4593)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2017:4593",
+   "date": "2017-08-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Stadsverwarming; warmteleveringsovereenkomst; aansluitovereenkomst; algemene voorwaarden; afleverset; aansluitbijdrage.",
+   "source": "civiel",
+   "first_seen": "2017-08-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Beheerskosten recreatiecentrum. Niet voldaan aan stelplicht. Vorderingen afgewezen (ECLI:NL:RBGEL:2017:6606)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:6606",
+   "date": "2017-08-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beheerskosten recreatiecentrum. Niet voldaan aan stelplicht. Vorderingen afgewezen.",
+   "source": "civiel",
+   "first_seen": "2017-12-20T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "energieleverancier (5x), levering van energie (1x)"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Aannemer heeft opdracht gekregen voor oeverreconstructie. Bij het inbrengen van de damwanden door Aannemer zijn kabels beschadigd. Aannemer… (ECLI:NL:RBROT:2017:6926)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:6926",
+   "date": "2017-08-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aannemer heeft opdracht gekregen voor oeverreconstructie. Bij het inbrengen van de damwanden door Aannemer zijn kabels beschadigd. Aannemer stelt Stedin uit onrechtmatige daad aansprakelijk voor het verstrekken van onjuiste informatie omtrent de ligging van haar kabels. Wet van 7 februari 2008, houdende regels voor de informatie-uitwisseling betreffende ondergrondse netten (WION). Artt. 2, 8, 10, ",
+   "source": "civiel",
+   "first_seen": "2017-09-07T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stedin"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Cessie (ECLI:NL:GHSHE:2017:3622)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2017:3622",
+   "date": "2017-08-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Cessie.",
+   "source": "civiel",
+   "first_seen": "2017-08-16T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (12x)"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Afsluiten van energiecontract in winkel van Mediamarkt. Verkoop buiten verkoopruimte. Bedenktijd l.c. geen sprake van ontbinding, dus is de… (ECLI:NL:RBNNE:2017:2980)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:2980",
+   "date": "2017-08-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiten van energiecontract in winkel van Mediamarkt. Verkoop buiten verkoopruimte. Bedenktijd l.c. geen sprake van ontbinding, dus is de hoofdsom toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2017-08-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Tegenover de gemotiveerde betwisting door gedaagde dat er een causaal verband is tussen de aardbevingen en de schade, waarvan eiseres in… (ECLI:NL:RBNNE:2017:2977)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:2977",
+   "date": "2017-08-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tegenover de gemotiveerde betwisting door gedaagde dat er een causaal verband is tussen de aardbevingen en de schade, waarvan eiseres in dit kort geding primair een voorschot op de vergoeding daarvan vordert, heeft eiseres dit causaal verband niet aannemelijk gemaakt. Derhalve wordt deze vordering afgewezen. Tegenover de gemotiveerde betwisting van gedaagde, heeft eiseres in dit kort geding niet a",
+   "source": "civiel",
+   "first_seen": "2017-08-03T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Limburg: Wel buitengerechtelijke incassokosten verschuldigd, ook al wilde gedaagde betalen. 6:96 BW (ECLI:NL:RBLIM:2017:7396)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2017:7396",
+   "date": "2017-08-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wel buitengerechtelijke incassokosten verschuldigd, ook al wilde gedaagde betalen. 6:96 BW",
+   "source": "civiel",
+   "first_seen": "2017-07-28T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "MAIN ENERGIE"
+  },
+  {
+   "title": "Rechtbank Den Haag: Bij tussentijdse opzegging van het energiecontract door de gebruiker, is de gebruiker op grond van de algemene voorwaarden een… (ECLI:NL:RBDHA:2017:9448)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:9448",
+   "date": "2017-08-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bij tussentijdse opzegging van het energiecontract door de gebruiker, is de gebruiker op grond van de algemene voorwaarden een opzeggingsvergoeding verschuldigd. In dit geval heeft de energieleverancier echter de overeenkomst ontbonden wegens wanbetaling door de gebruiker. Uit de (algemene) voorwaarden volgt niet dat de energieleverancier ook in het geval van een dergelijke ontbinding een vergoedi",
+   "source": "civiel",
+   "first_seen": "2017-08-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energiecontract"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Ambtshalve toetsing algemene voorwaarden in kredietovereenkomst. Tussenarrest. Vertragingsvergoedingsbeding in de algemene voorwaarden. Dit… (ECLI:NL:GHARL:2017:6579)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:6579",
+   "date": "2017-08-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ambtshalve toetsing algemene voorwaarden in kredietovereenkomst. Tussenarrest. Vertragingsvergoedingsbeding in de algemene voorwaarden. Dit strekt ertoe dat de kredietnemer, nadat de volledige kredietsom opeisbaar is gesteld en hij in gebreke blijft met betaling daarvan, een contractuele vertragingsrente verschuldigd wordt. Dit beding is geen kernbeding en evenmin is dit oneerlijk. Wel is in dit b",
+   "source": "civiel",
+   "first_seen": "2017-08-01T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "rwe"
+  },
   {
    "title": "Rechtbank Limburg: Energieleverancier Essent verhandelt op grote schaal schuldendossiers van Nederlandse consumenten aan de Zweedse onderneming Hoist Kredit… (ECLI:NL:RBLIM:2017:6851)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2017:6851",
