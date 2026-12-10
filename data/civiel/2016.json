@@ -8,10 +8,88 @@
   "2016-05",
   "2016-06",
   "2016-07",
-  "2016-08"
+  "2016-08",
+  "2016-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Gelderland: Handelt Allego door de wijze waarop zij aan overheden geïntegreerd infrastructuur - laadpalen voor elektrische auto’s - én levering van… (ECLI:NL:RBGEL:2016:5169)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:5169",
+   "date": "2016-09-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Handelt Allego door de wijze waarop zij aan overheden geïntegreerd infrastructuur - laadpalen voor elektrische auto’s - én levering van elektriciteit aanbiedt in strijd met het groepsverbod van art. 10b Elektriciteitswet 1998 en het verbod op nevenactiviteiten van art. 17 leden 2 en 3 Elektriciteitswet 1998 en beconcurreert Allego Nuon hiermee onrechtmatig?",
+   "source": "civiel",
+   "first_seen": "2016-09-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Onverschuldigde betaling. Energielevering. Staat de rechtsverhouding tussen de klant en de projectontwikkelaar aan de vordering in de weg?… (ECLI:NL:GHSHE:2016:4293)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:4293",
+   "date": "2016-09-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onverschuldigde betaling. Energielevering. Staat de rechtsverhouding tussen de klant en de projectontwikkelaar aan de vordering in de weg? Berekeningsmethode. Wettelijke rente.",
+   "source": "civiel",
+   "first_seen": "2016-09-27T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Totstandkoming bemiddelingsovereenkomst met betrekking tot de werving en selectie personeel; verschuldigd loon (ECLI:NL:GHDHA:2016:2787)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:2787",
+   "date": "2016-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Totstandkoming bemiddelingsovereenkomst met betrekking tot de werving en selectie personeel; verschuldigd loon.",
+   "source": "civiel",
+   "first_seen": "2016-09-26T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Voorzitter van de OK. Verzoek machtiging tot het doen van mededelingen uit het onderzoeksverslag aan derden in een nog aanhangig te maken… (ECLI:NL:GHAMS:2016:3792)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:3792",
+   "date": "2016-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voorzitter van de OK. Verzoek machtiging tot het doen van mededelingen uit het onderzoeksverslag aan derden in een nog aanhangig te maken procedure. Verzoek afgewezen. Vertrouwelijkheid staat voorop. Vennootschap zelf heeft bezwaar. Niet toegelicht dat sprake is van een specifiek belang waarvoor het uitgangspunt van vertrouwelijkheid moet wijken. Kostenveroordeling.",
+   "source": "civiel",
+   "first_seen": "2016-09-20T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Kabelschade- WION- verplichtingen grondroerder (ECLI:NL:GHAMS:2016:3860)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:3860",
+   "date": "2016-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kabelschade- WION- verplichtingen grondroerder",
+   "source": "civiel",
+   "first_seen": "2016-09-26T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Energieleveringsovereenkomst. Onzekerheid omtrent de hoogte van de meterstanden bij het einde van de overeenkomst komt in de gegeven… (ECLI:NL:GHARL:2016:7329)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:7329",
+   "date": "2016-09-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleveringsovereenkomst. Onzekerheid omtrent de hoogte van de meterstanden bij het einde van de overeenkomst komt in de gegeven omstandigheden voor risico van de klant.",
+   "source": "civiel",
+   "first_seen": "2016-09-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Energierekeningen. Incassomaatschappij vordert betaling van de door de energiemaatschappij aan haar gecedeerde vorderingen. Verbruiker… (ECLI:NL:GHARL:2016:7327)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:7327",
+   "date": "2016-09-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energierekeningen. Incassomaatschappij vordert betaling van de door de energiemaatschappij aan haar gecedeerde vorderingen. Verbruiker beroept zich op onjuiste werking van de elektriciteitsmeter",
+   "source": "civiel",
+   "first_seen": "2016-09-13T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
   {
    "title": "Gerechtshof Den Haag: Vordering tot opheffing van conservatoir beslag op windturbines afgewezen (ECLI:NL:GHDHA:2016:2513)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:2513",
