@@ -5,10 +5,99 @@
   "2016-02",
   "2016-03",
   "2016-04",
-  "2016-05"
+  "2016-05",
+  "2016-06"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Amsterdam: De rechtbank is bevoegd kennis te nemen van de vordering ex artikel 431 lid 2 Rv (pseudo-exeqatur). Voldaan is aan de criteria… (ECLI:NL:RBAMS:2016:5691)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:5691",
+   "date": "2016-06-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De rechtbank is bevoegd kennis te nemen van de vordering ex artikel 431 lid 2 Rv (pseudo-exeqatur). Voldaan is aan de criteria Gazprombankarrest voor erkenning buitenlands vonnis. Bovendien is het Albanse vonnis op dit moment uitvoerbaar in Albanië. Vanwege het aanzienlijke resititutierisico wordt vonnis niet uitvoerbaar bij voorraad verklaard. De vorderingen ex artikelen 475g, 476a, 476b, 477 en ",
+   "source": "civiel",
+   "first_seen": "2016-09-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Rotterdam: Opheffen beslag (ECLI:NL:RBROT:2016:5141)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:5141",
+   "date": "2016-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opheffen beslag",
+   "source": "civiel",
+   "first_seen": "2016-07-07T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "energieleverancier (2x), levering van elektriciteit (1x), levering van gas (1x)"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: OK; Enquête; deponering onderzoeksverslag; ter inzage voor belanghebbenden; art. 2:353 lid 2 BW (ECLI:NL:GHAMS:2016:2487)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2016:2487",
+   "date": "2016-06-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "OK; Enquête; deponering onderzoeksverslag; ter inzage voor belanghebbenden; art. 2:353 lid 2 BW.",
+   "source": "civiel",
+   "first_seen": "2016-06-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Hoge Raad: Onrechtmatige overheidsdaad. Kostenverhaal door gemeenten op Staat i.v.m. stroomstoring door helikopterongeval. Doorkruising van… (ECLI:NL:HR:2016:1278)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2016:1278",
+   "date": "2016-06-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige overheidsdaad. Kostenverhaal door gemeenten op Staat i.v.m. stroomstoring door helikopterongeval. Doorkruising van bijdrageregeling Wet rampen en zware ongevallen? Verhaal brandweerkosten in strijd met HR 11 december 1992, ECLI:NL:HR:1992:ZC0788, NJ 1994/639 (Bluskosten Vlissingen)? Verwijzing naar HR 12 december 2014, ECLI:NL:HR:2014:3594, NJ 2015/366. Vergoedbaarheid loonkosten eig",
+   "source": "civiel",
+   "first_seen": "2016-06-23T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stroomstoring"
+  },
+  {
+   "title": "Rechtbank Overijssel: Door onderaannemer van gedaagde sub 1 is bij de aanleg van een stadspark een middenspanningskabel van eiseres geraakt, waarna een… (ECLI:NL:RBOVE:2016:5275)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:5275",
+   "date": "2016-06-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Door onderaannemer van gedaagde sub 1 is bij de aanleg van een stadspark een middenspanningskabel van eiseres geraakt, waarna een stroomstoring is ontstaan en schade is geleden. Gedaagde sub 1 moet worden aangemerkt als grondroerder in de zin van de WION. Zij heeft de Klic-meilding gedaan en het contact met eiseres geacht. Gedaagde sub 1 heef niet aan haar zorgplicht op grond van de WION voldaan. ",
+   "source": "civiel",
+   "first_seen": "2017-01-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stroomstoring"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Betwisting nota's energieleverancier, energiebelasting, voorschotbedragen en daadwerkelijk verbruik (ECLI:NL:GHDHA:2016:1622)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:1622",
+   "date": "2016-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Betwisting nota's energieleverancier, energiebelasting, voorschotbedragen en daadwerkelijk verbruik",
+   "source": "civiel",
+   "first_seen": "2016-06-07T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Overijssel: Verhaal van schade na beschadiging van elektriciteitskabel die bij heiwerkzaamheden is geraakt. Aansprakelijkheid aangenomen vanwege… (ECLI:NL:RBOVE:2016:2164)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:2164",
+   "date": "2016-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verhaal van schade na beschadiging van elektriciteitskabel die bij heiwerkzaamheden is geraakt. Aansprakelijkheid aangenomen vanwege onvoldoende onderzoek naar precieze ligging van de kabel, terwijl kenbaar dat de kabel in de onmiddellijke nabijheid lag.",
+   "source": "civiel",
+   "first_seen": "2016-06-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Vordering tot schadevergoeding wegens brand als gevolg van een gebrek in een elektriciteitsmeter die eigendom is van gedaagde (Liander).… (ECLI:NL:RBGEL:2016:3303)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2016:3303",
+   "date": "2016-06-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot schadevergoeding wegens brand als gevolg van een gebrek in een elektriciteitsmeter die eigendom is van gedaagde (Liander). Risicoaansprakelijkheid van Liander voor haar bezit (art. 6:174 juncto 6:181 BW). Beroep op eigen schuld wordt verworpen. Beroep op exoneratieclausules in algemene voorwaarden slaagt niet omdat eiser die clausules met recht vernietigd nu deze onredelijk bezwarend",
+   "source": "civiel",
+   "first_seen": "2016-06-17T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Gerechtshof Den Haag: - (ECLI:NL:GHDHA:2016:1417)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:1417",
