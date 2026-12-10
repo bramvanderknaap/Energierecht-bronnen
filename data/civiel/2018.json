@@ -9,10 +9,88 @@
   "2018-06",
   "2018-07",
   "2018-08",
-  "2018-09"
+  "2018-09",
+  "2018-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Tussenvonnis na eerder tussenvonnis (ECLI:NL:RBROT:2016:9092). Uitleg commercieel contract Beoordeling beroep op onvoorziene omstandigheden (ECLI:NL:RBROT:2018:8813)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:8813",
+   "date": "2018-10-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussenvonnis na eerder tussenvonnis (ECLI:NL:RBROT:2016:9092). Uitleg commercieel contract Beoordeling beroep op onvoorziene omstandigheden",
+   "source": "civiel",
+   "first_seen": "2018-10-25T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Overeenkomst levering en transport energie en warmte; energierekening. Ontoereikende volmacht wegnemen meetinrichting (5.8). Verjaring… (ECLI:NL:GHDHA:2018:3140)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2018:3140",
+   "date": "2018-10-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst levering en transport energie en warmte; energierekening. Ontoereikende volmacht wegnemen meetinrichting (5.8). Verjaring (5.12-21). Tekortschieten leverancier schatting warmte-afname (5.23-26). Toepassing methode-Vink op aansprakelijkheid leverancier/eigen schuld afnemer (5.32-38).",
+   "source": "civiel",
+   "first_seen": "2018-11-16T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Vorderingen tegen de aannemer/verkoper en de energieleverancier tot schending van beweerdelijke contractuele verplichtingen tot duurzame… (ECLI:NL:GHAMS:2018:3856)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:3856",
+   "date": "2018-10-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vorderingen tegen de aannemer/verkoper en de energieleverancier tot schending van beweerdelijke contractuele verplichtingen tot duurzame energievoorziening van een aantal woningen. Vorderingen tegen aannemer/verkoper stuiten af op contractueel vervalbeding. Overeengekomen uitzonderingen op het vervalbeding zijn niet van toepassing. 7:762 BW niet van toepassing. Artikelen 6:236 aanhef en sub en 6:2",
+   "source": "civiel",
+   "first_seen": "2018-10-24T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energielevering"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Autofabrikant Tesla moet een taxichauffeur onbeperkt en kosteloos gebruik laten maken van zijn supersnelle laadpalen, ook op de locatie… (ECLI:NL:RBAMS:2018:7422)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:7422",
+   "date": "2018-10-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Autofabrikant Tesla moet een taxichauffeur onbeperkt en kosteloos gebruik laten maken van zijn supersnelle laadpalen, ook op de locatie Amsterdam Zuidoost.",
+   "source": "civiel",
+   "first_seen": "2018-10-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "laadpa"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Fraude met elektriciteitsmeter en gasmeter. Contractuele zorgplicht jegens netbeheerder geschonden. Geen al te zware eisen aan bewijs… (ECLI:NL:GHSHE:2018:4262)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:4262",
+   "date": "2018-10-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Fraude met elektriciteitsmeter en gasmeter. Contractuele zorgplicht jegens netbeheerder geschonden. Geen al te zware eisen aan bewijs omvang energieafname, nu enige controlemiddel (de meters) (mede) door toedoen afnemer buiten werking is gesteld. Afnemer verzwaarde motiveringsplicht.",
+   "source": "civiel",
+   "first_seen": "2018-10-16T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: eiser vordert voorschot op schadevergoeding in verband met aardbevingschade. De voorzieningenrechter acht het in het kader van dit kort… (ECLI:NL:RBNNE:2018:4097)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2018:4097",
+   "date": "2018-10-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "eiser vordert voorschot op schadevergoeding in verband met aardbevingschade. De voorzieningenrechter acht het in het kader van dit kort geding niet aannemelijk geworden dat de schade inderdaad is of wordt veroorzaakt door aardbevingen. Volgt afwijzing.",
+   "source": "civiel",
+   "first_seen": "2018-10-15T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: De rechtbank heeft bij vonnis van 10 oktober 2018 prejudiciële vragen gesteld inzake aardbevingszaken (ECLI:NL:RBNNE:2018:4009)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2018:4009",
+   "date": "2018-10-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De rechtbank heeft bij vonnis van 10 oktober 2018 prejudiciële vragen gesteld inzake aardbevingszaken.",
+   "source": "civiel",
+   "first_seen": "2018-10-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
   {
    "title": "Rechtbank Midden-Nederland: Geschil over eindafrekening na beëindiging van een samenwerking op het gebied van zonne-energie. Bewijsopdracht (ECLI:NL:RBMNE:2018:4725)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:4725",
