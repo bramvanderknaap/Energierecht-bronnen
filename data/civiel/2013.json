@@ -1,10 +1,66 @@
 {
  "jaar": 2013,
  "maanden": [
-  "2013-01"
+  "2013-01",
+  "2013-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Vordering ex artikel 843a Rv tot verschaffen gegevens die van invloed waren bij de tussentijdse beeindiging van een mediacontract.… (ECLI:NL:RBROT:2013:BZ2635)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2013:BZ2635",
+   "date": "2013-02-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering ex artikel 843a Rv tot verschaffen gegevens die van invloed waren bij de tussentijdse beeindiging van een mediacontract. Vordering wordt na inhoudelijke tussenvonnissen gewijzigd in vordering tot nakoming. Wijziging van eis afgewezen in verband met strijd met een goede procesorde. Vordering ex artikel 843a Rv ook afgewezen omdat niet is voldaan aan instructie in tussenvonnis.",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Voorlopige gunning bij private aanbesteding. Totstandkoming overeenkomst? Onrechtmatig afgebroken onderhandelingen? (ECLI:NL:RBAMS:2013:BZ5795)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2013:BZ5795",
+   "date": "2013-02-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voorlopige gunning bij private aanbesteding. Totstandkoming overeenkomst? Onrechtmatig afgebroken onderhandelingen?",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGIE ONTWIKKELINGSBEDRIJF B.V."
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Vraag of netbeheerder, ruim 3 jaar nader energieleverancier zijn overeenkomst met bewoner heeft ontbonden, tot afsluiting mag overgaan,… (ECLI:NL:GHARL:2013:BZ1803)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:BZ1803",
+   "date": "2013-02-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag of netbeheerder, ruim 3 jaar nader energieleverancier zijn overeenkomst met bewoner heeft ontbonden, tot afsluiting mag overgaan, terwijl bij eerdere poging daartoe onderverhuurder aanwezig bleek. Hof: netbeheerder verstrekt te weinig informatie.",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Investeerders spreken windenergiebedrijf en betrokkenen aan. Verwijten betreffen misleiding, dwaling en overige afspraken bij de… (ECLI:NL:RBAMS:2013:BZ4278)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2013:BZ4278",
+   "date": "2013-02-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Investeerders spreken windenergiebedrijf en betrokkenen aan. Verwijten betreffen misleiding, dwaling en overige afspraken bij de investeringen.",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windenergie"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Onbetaald gebleven energielevernaties; levernacier erkent dat zij waarschijnlijk in periode 1 méér energie in rekening heeft gebracht dan… (ECLI:NL:GHSHE:2013:BZ0898)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2013:BZ0898",
+   "date": "2013-02-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onbetaald gebleven energielevernaties; levernacier erkent dat zij waarschijnlijk in periode 1 méér energie in rekening heeft gebracht dan door haar is geleverd; stelling dat haar dit niet mag worden tegengeworpen, gaat niet op. Toen de klant niet zelf de meterstanden doorgaf, had de levernacier de meterstanden kunnen (laten) openemen. Niet gesteld of gebleken is dat de leverancier de klant gewezen",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Oxxio"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Eneco moet vergoeding betalen aan Stichting Ronde van Nederland (ECLI:NL:GHARL:2013:BY9671)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:BY9671",
