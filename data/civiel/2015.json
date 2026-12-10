@@ -1,10 +1,33 @@
 {
  "jaar": 2015,
  "maanden": [
-  "2015-01"
+  "2015-01",
+  "2015-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: Verplichting voor Dow, als houder van een ontheffing van een particulier net, om het systeemdienstentarief (STD) aan TenneT, beheerder van… (ECLI:NL:RBZWB:2015:3497)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2015:3497",
+   "date": "2015-02-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verplichting voor Dow, als houder van een ontheffing van een particulier net, om het systeemdienstentarief (STD) aan TenneT, beheerder van het landelijk hoogspanningsnet, af te dragen over een periode van 1 juli 2011 tot en met 31 december 2014. De grondslag voor het innen en afdragen van het SDT is gelegen in artikel 15 van de Elektriciteitswet. Er is geen apart regime in het leven geroepen voor ",
+   "source": "civiel",
+   "first_seen": "2015-05-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode, meetcode"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Art 21 Rv. Art. 161 Rv. Schadevordering door kwekerij in verband met stroomstoring Bommelerwaard. Onherroepelijke strafrechtelijke… (ECLI:NL:GHAMS:2015:296)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:296",
+   "date": "2015-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art 21 Rv. Art. 161 Rv. Schadevordering door kwekerij in verband met stroomstoring Bommelerwaard. Onherroepelijke strafrechtelijke veroordeling wegens valsheid in geschrift en (poging tot) oplichting, meermalen gepleegd met betrekking tot de schadevordering die voorwerp is van het onderhavige geding. Er is sprake van een substantiële, systematische en doelbewuste schending van de waarheidsplicht. ",
+   "source": "civiel",
+   "first_seen": "2015-02-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stroomstoring"
+  },
   {
    "title": "Gerechtshof Amsterdam: Vermeerdering van eis een bij memorie van antwoord in hoger beroep, waarna de wederpartij niet meer aan het woord is geweest; in casu wordt… (ECLI:NL:GHAMS:2015:204)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:204",
