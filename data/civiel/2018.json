@@ -8,10 +8,77 @@
   "2018-05",
   "2018-06",
   "2018-07",
-  "2018-08"
+  "2018-08",
+  "2018-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Midden-Nederland: Geschil over eindafrekening na beëindiging van een samenwerking op het gebied van zonne-energie. Bewijsopdracht (ECLI:NL:RBMNE:2018:4725)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:4725",
+   "date": "2018-09-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over eindafrekening na beëindiging van een samenwerking op het gebied van zonne-energie. Bewijsopdracht.",
+   "source": "civiel",
+   "first_seen": "2018-10-01T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "zonne-energie"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: Kort geding. Aanbesteding (ECLI:NL:RBOBR:2018:4647)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2018:4647",
+   "date": "2018-09-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Aanbesteding",
+   "source": "civiel",
+   "first_seen": "2018-09-24T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Gerechtshof Den Haag: 843a Rv. Vordering afgewezen. Onwenselijke samenloop Warmtewet en huurrecht. Anticipatie op wijziging Warmtewet (ECLI:NL:GHDHA:2018:2278)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2018:2278",
+   "date": "2018-09-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "843a Rv. Vordering afgewezen. Onwenselijke samenloop Warmtewet en huurrecht. Anticipatie op wijziging Warmtewet.",
+   "source": "civiel",
+   "first_seen": "2018-09-06T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Twee aanbesteding levering groen gas moet worden ingetrokken. Geen wezenlijke wijziging (ECLI:NL:RBDHA:2018:11407)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:11407",
+   "date": "2018-09-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Twee aanbesteding levering groen gas moet worden ingetrokken. Geen wezenlijke wijziging.",
+   "source": "civiel",
+   "first_seen": "2018-09-24T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Greenchoice"
+  },
+  {
+   "title": "Rechtbank Limburg: Vordering tot betaling van energierekening toegewezen. Omdat eiseres slordig en onzorgvuldig te werk is gegaan, waardoor onduidelijkheid… (ECLI:NL:RBLIM:2018:8421)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:8421",
+   "date": "2018-09-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van energierekening toegewezen. Omdat eiseres slordig en onzorgvuldig te werk is gegaan, waardoor onduidelijkheid bij gedaagde heeft kunnen ontstaan, worden de gevorderde rente, buitengerechtelijke kosten en proceskosten afgewezen.",
+   "source": "civiel",
+   "first_seen": "2018-09-06T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
+  {
+   "title": "Rechtbank Overijssel: E.On wordt niet tot bewijs toegelaten van de door haar gestelde overeenkomst. Subsidiaire vordering uit hoofde van ongerechtvaardigde… (ECLI:NL:RBOVE:2018:3732)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2018:3732",
+   "date": "2018-09-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "E.On wordt niet tot bewijs toegelaten van de door haar gestelde overeenkomst. Subsidiaire vordering uit hoofde van ongerechtvaardigde verrijking evenmin toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2018-10-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "e.on"
+  },
   {
    "title": "Rechtbank Rotterdam: Beoordeling na deskundigenbericht. Aansprakelijkheid gedaagde in hoofdzaak voor 75% van schade van eiseressen in hoofdzaak. Deze schade… (ECLI:NL:RBROT:2018:8250)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:8250",
