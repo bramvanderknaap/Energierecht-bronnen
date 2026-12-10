@@ -3,10 +3,44 @@
  "maanden": [
   "2018-01",
   "2018-02",
-  "2018-03"
+  "2018-03",
+  "2018-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Limburg: Vordering ter incasso van twee energierekeningen tegen de juiste persoon ingesteld ? Lichtvaardig en onzorgvuldig (buiten)processueel… (ECLI:NL:RBLIM:2018:3092)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:3092",
+   "date": "2018-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering ter incasso van twee energierekeningen tegen de juiste persoon ingesteld ? Lichtvaardig en onzorgvuldig (buiten)processueel (niet-professioneel) optreden van eisende partij afgestraft. Relatief hoog bedrag aan proceskosten toegewezen aan in persoon optredende gedaagde partij.",
+   "source": "civiel",
+   "first_seen": "2018-04-04T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Eiser verleent aan [gedaagde] volmacht tot het sluiten van een nieuwe leveringsovereenkomst voor elektriciteit en gas met het oog op een te… (ECLI:NL:RBMNE:2018:1316)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:1316",
+   "date": "2018-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiser verleent aan [gedaagde] volmacht tot het sluiten van een nieuwe leveringsovereenkomst voor elektriciteit en gas met het oog op een te realiseren besparing van 5% ten opzicht van de huidige energieleverancier. [gedaagde] sluit een overeenkomst namens eiser met Essent. Daarna verzoekt eiser aan [gedaagde] in verband met wijziging van de aansluiting over te gaan tot een overeenkomst van leverin",
+   "source": "civiel",
+   "first_seen": "2018-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, essent"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Aanneming op basis van regie. Geschil over onderbouwing van facturen. Deze onderbouwing schiet te kort. De vorderingen worden afgewezen (ECLI:NL:GHARL:2018:3054)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:3054",
+   "date": "2018-04-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanneming op basis van regie. Geschil over onderbouwing van facturen. Deze onderbouwing schiet te kort. De vorderingen worden afgewezen.",
+   "source": "civiel",
+   "first_seen": "2018-04-03T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Solar B.V."
+  },
   {
    "title": "Rechtbank Rotterdam: Hoofdzaak en vrijwaring. Is gedaagde partij aansprakelijk voor schade aan een aan Stedin in eigendom toebehorende kabel? Dat gedaagde… (ECLI:NL:RBROT:2018:2797)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:2797",
