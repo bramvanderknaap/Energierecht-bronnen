@@ -7,10 +7,88 @@
   "2016-04",
   "2016-05",
   "2016-06",
-  "2016-07"
+  "2016-07",
+  "2016-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Den Haag: Vordering tot opheffing van conservatoir beslag op windturbines afgewezen (ECLI:NL:GHDHA:2016:2513)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:2513",
+   "date": "2016-08-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot opheffing van conservatoir beslag op windturbines afgewezen.",
+   "source": "civiel",
+   "first_seen": "2016-09-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "stimulering duurzame energie"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: machtiging afsluiten elektriciteit (ECLI:NL:GHSHE:2016:3797)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:3797",
+   "date": "2016-08-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "machtiging afsluiten elektriciteit",
+   "source": "civiel",
+   "first_seen": "2016-08-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Aanbestedingszaak. speciale-sectorbedrijf heeft een niet-openbare aanbestedingsprocedure gestart. Eiser is bericht dat zij niet in… (ECLI:NL:RBROT:2016:7827)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:7827",
+   "date": "2016-08-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbestedingszaak. speciale-sectorbedrijf heeft een niet-openbare aanbestedingsprocedure gestart. Eiser is bericht dat zij niet in aanmerking kwam voor gunning, omdat de kosten van de inschrijving het budget overschreden. Het budget is niet als gunningscriterium of anderszins bepalend voor de uitkomst van de aanbesteding in de aanbestedingsstukken genoemd. in feite is – naast de EMVI-formule, waar",
+   "source": "civiel",
+   "first_seen": "2016-10-13T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Afrekening netbeheerder - energieleverancier. Vordering voldoende onderbouwd? Is er sprake van opdracht? (ECLI:NL:GHDHA:2016:2428)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2016:2428",
+   "date": "2016-08-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afrekening netbeheerder - energieleverancier. Vordering voldoende onderbouwd? Is er sprake van opdracht?",
+   "source": "civiel",
+   "first_seen": "2016-08-23T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, netbeheerder"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: tekortschieten in contractuele verplichtingen kan niet leiden tot aanpassing akte van levering (ECLI:NL:RBNNE:2016:3949)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:3949",
+   "date": "2016-08-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "tekortschieten in contractuele verplichtingen kan niet leiden tot aanpassing akte van levering",
+   "source": "civiel",
+   "first_seen": "2016-08-25T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (5x)"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Bewijswaardering van de meetgegevens van gas- en elektriciteitsmeters (ECLI:NL:GHSHE:2016:3606)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2016:3606",
+   "date": "2016-08-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bewijswaardering van de meetgegevens van gas- en elektriciteitsmeters.",
+   "source": "civiel",
+   "first_seen": "2016-08-09T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nuon"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Een loonwerker beschadigt tijdens het maaien van de berm / groenstrook met een klepelmaaier een door de netbeheerder in de berm van de weg… (ECLI:NL:GHARL:2016:6308)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2016:6308",
+   "date": "2016-08-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een loonwerker beschadigt tijdens het maaien van de berm / groenstrook met een klepelmaaier een door de netbeheerder in de berm van de weg geplaatste gasverdeelkast met een hoogte van 50 cm. De netbeheerder vordert vergoeding van de kosten van herstel. Onzorgvuldig handelen van de loonwerker door niet voorafgaand aan de maaiwerkzaamheden het terrein, waarop het gras een hoogte van 1 meter had bere",
+   "source": "civiel",
+   "first_seen": "2016-08-02T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
   {
    "title": "Rechtbank Noord-Nederland: Een energieleverancier heeft in 1997 warmtekrachtkoppelingen geplaatst ten behoeve van een garnalenverwerkingsbedrijf. Destijds is in dit… (ECLI:NL:RBNNE:2016:4967)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2016:4967",
