@@ -2,10 +2,66 @@
  "jaar": 2014,
  "maanden": [
   "2014-01",
-  "2014-02"
+  "2014-02",
+  "2014-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Midden-Nederland: Manipulatie aan energiemeters. Ontvankelijkheid netbeheerder. De meters zijn verwisseld voordat gedaagde contractant werd. Eiser heeft… (ECLI:NL:RBMNE:2014:1156)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:1156",
+   "date": "2014-03-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Manipulatie aan energiemeters. Ontvankelijkheid netbeheerder. De meters zijn verwisseld voordat gedaagde contractant werd. Eiser heeft onvoldoende gesteld om vast te stellen dat de manipulatie heeft plaatsgevonden in de periode dat gedaagde contractant wa",
+   "source": "civiel",
+   "first_seen": "2014-03-24T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet, meetcode"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Is de Wet- Van Dam van toepassing op overeenkomsten die voor 1-12-2011 zijn gesloten? In het onderhavige geval is de overeenkomst vóór de… (ECLI:NL:GHSHE:2014:830)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:830",
+   "date": "2014-03-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is de Wet- Van Dam van toepassing op overeenkomsten die voor 1-12-2011 zijn gesloten? In het onderhavige geval is de overeenkomst vóór de intwerkingtredeing van deze wet uitgewerkt, zodat de overeenkomst naar het oordeel van het hof niet meer onder de Wet-Van Dam kan vallen. Zie r.o. 4.6.1 - 4.6.4.",
+   "source": "civiel",
+   "first_seen": "2014-03-25T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Vordering wegens openstaande facturen levering electriciteit. Schending artikel 21 Rv. Gevolgtrekking daaruit (ECLI:NL:GHSHE:2014:755)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:755",
+   "date": "2014-03-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering wegens openstaande facturen levering electriciteit. Schending artikel 21 Rv. Gevolgtrekking daaruit.",
+   "source": "civiel",
+   "first_seen": "2014-03-18T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (4x), levering van gas (1x)"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Rechtmatigheid tussentijdse opzegging contract voor bepaalde tijd. Nakoming niet meer aan de orde. Schadevergoeding (ECLI:NL:RBROT:2014:2376)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2014:2376",
+   "date": "2014-03-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Rechtmatigheid tussentijdse opzegging contract voor bepaalde tijd. Nakoming niet meer aan de orde. Schadevergoeding.",
+   "source": "civiel",
+   "first_seen": "2014-03-31T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Amsterdam: De onderaannemer heeft bij grondroerende werkzaamheden hoogspanningskabels van de netbeheerder doorkliefd. Hoofdaannemer en onderaannemer… (ECLI:NL:RBAMS:2014:1128)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2014:1128",
+   "date": "2014-03-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De onderaannemer heeft bij grondroerende werkzaamheden hoogspanningskabels van de netbeheerder doorkliefd. Hoofdaannemer en onderaannemer zijn jegens de netbeheerder aansprakelijk voor de daardoor ontstane schade. De hoofdaannemer heeft nagelaten de kabels, die blijkens de Klic-tekeningen in de nabijheid van het heitracé lagen, te lokaliseren en aldus zijn onderzoeksplicht jegens de netbeheerder v",
+   "source": "civiel",
+   "first_seen": "2014-03-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Gerechtshof Amsterdam: OK; voorzitter OK; enquete; machtiging mededeling uit het onderzoeksverslag aan derden; artikel 2:353 lid 3 BW (ECLI:NL:GHAMS:2014:424)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:424",
