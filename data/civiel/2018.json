@@ -7,10 +7,77 @@
   "2018-04",
   "2018-05",
   "2018-06",
-  "2018-07"
+  "2018-07",
+  "2018-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Beoordeling na deskundigenbericht. Aansprakelijkheid gedaagde in hoofdzaak voor 75% van schade van eiseressen in hoofdzaak. Deze schade… (ECLI:NL:RBROT:2018:8250)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:8250",
+   "date": "2018-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beoordeling na deskundigenbericht. Aansprakelijkheid gedaagde in hoofdzaak voor 75% van schade van eiseressen in hoofdzaak. Deze schade bestaat met name uit schade van werknemer wegens opgelopen letsel. Afwijzing vordering in vrijwaring.",
+   "source": "civiel",
+   "first_seen": "2018-10-04T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Kartelschadeverhaal; bevoegdheid; toepasselijk recht; klachtplicht; Verhouding onherroepelijke beschikking Europese Commissie/… (ECLI:NL:GHARL:2018:7753)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:7753",
+   "date": "2018-08-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kartelschadeverhaal; bevoegdheid; toepasselijk recht; klachtplicht; Verhouding onherroepelijke beschikking Europese Commissie/ beoordelingsruimte civiele rechter; aansprakelijke vennootschappen",
+   "source": "civiel",
+   "first_seen": "2018-08-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Limburg: Overeenkomst tot stand gekomen met energieleverancier na machtiging via telefoongesprek aan tussenpersoon? (ECLI:NL:RBLIM:2018:7955)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:7955",
+   "date": "2018-08-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot stand gekomen met energieleverancier na machtiging via telefoongesprek aan tussenpersoon?",
+   "source": "civiel",
+   "first_seen": "2018-08-23T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Levering van gas. Onduidelijkheid over beginstand komt in dit geval niet voor rekening van de leverancier (ECLI:NL:GHSHE:2018:3588)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:3588",
+   "date": "2018-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Levering van gas. Onduidelijkheid over beginstand komt in dit geval niet voor rekening van de leverancier.",
+   "source": "civiel",
+   "first_seen": "2018-08-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Overeenkomstenrecht. Samenwerkingsovereenkomst op grond waarvan opdrachtneemster windturbines op de (landbouw)grond van opdrachtgevers… (ECLI:NL:GHAMS:2018:2945)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:2945",
+   "date": "2018-08-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomstenrecht. Samenwerkingsovereenkomst op grond waarvan opdrachtneemster windturbines op de (landbouw)grond van opdrachtgevers mogen plaatsen, als daarvoor vergunning wordt verleend. Gemeente en rijk bepalen dat een consortium van drie andere partijen windturbines mogen exploiteren (o.a. op grond van opdrachtgevers). Mochten opdrachtgevers de overeenkomst opzeggen/ontbinden? Antwoord: ja.",
+   "source": "civiel",
+   "first_seen": "2018-08-16T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Vordering nakoming overeenkomst zonneparken; beëindigingsovereenkomst; dwaling; afwijzing conventie; toewijzing reconventie (ECLI:NL:RBAMS:2018:10053)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:10053",
+   "date": "2018-08-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering nakoming overeenkomst zonneparken; beëindigingsovereenkomst; dwaling; afwijzing conventie; toewijzing reconventie.",
+   "source": "civiel",
+   "first_seen": "2019-07-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "zonnepark"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Tussenarrest. Bewijsopdracht zijnde kosten van rioolgemaal en straatverlichting in rekening gebracht bij boer? (ECLI:NL:GHARL:2018:6972)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:6972",
