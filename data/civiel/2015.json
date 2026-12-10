@@ -4,10 +4,66 @@
   "2015-01",
   "2015-02",
   "2015-03",
-  "2015-04"
+  "2015-04",
+  "2015-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Noord-Nederland: Geschil over beslaglegging ten laste van voormalig directeur Rendo. De vordering tot opheffing van het beslag op een bankrekening wordt… (ECLI:NL:RBNNE:2015:2478)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2015:2478",
+   "date": "2015-05-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over beslaglegging ten laste van voormalig directeur Rendo. De vordering tot opheffing van het beslag op een bankrekening wordt afgewezen.",
+   "source": "civiel",
+   "first_seen": "2015-05-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: bouw windturbinepark, winstgerechtigheid, betekenis fiscaal oogmerk, verrekening, subrogatie, art. 6:151 BW, pandrecht bank op banksaldo, (ECLI:NL:GHDHA:2015:1191)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1191",
+   "date": "2015-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "bouw windturbinepark, winstgerechtigheid, betekenis fiscaal oogmerk, verrekening, subrogatie, art. 6:151 BW, pandrecht bank op banksaldo,",
+   "source": "civiel",
+   "first_seen": "2015-05-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Kort geding. Uitkomst van procedure uitgifte erfpacht percelen voor nieuwbouwproject in Amsterdam (Centrum) (vrijwillige… (ECLI:NL:RBAMS:2015:3654)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2015:3654",
+   "date": "2015-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Uitkomst van procedure uitgifte erfpacht percelen voor nieuwbouwproject in Amsterdam (Centrum) (vrijwillige ‘aanbestedings’procedure) gehandhaafd. Gemeente heeft volgens de voorzieningenrechter niet in strijd gehandeld met de beginselen van aanbestedingsrecht en/of (anderszins) met algemene beginselen van behoorlijk bestuur. Vorderingen inschrijvers die niet als eerste waren geëindigd",
+   "source": "civiel",
+   "first_seen": "2015-06-12T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "warmtelevering (5x)"
+  },
+  {
+   "title": "Rechtbank Rotterdam: afsluiten gas en/of warmtemeters, Warmteregeling (ECLI:NL:RBROT:2015:3655)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2015:3655",
+   "date": "2015-05-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "afsluiten gas en/of warmtemeters, Warmteregeling",
+   "source": "civiel",
+   "first_seen": "2015-05-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet, warmtebesluit, warmteregeling"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Middenspanningskabel loopt op de plaats van het graafgebied anders dan op de revisietekening. Grondroerder aansprakelijk voor de schade aan… (ECLI:NL:RBNHO:2015:4090)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2015:4090",
+   "date": "2015-05-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Middenspanningskabel loopt op de plaats van het graafgebied anders dan op de revisietekening. Grondroerder aansprakelijk voor de schade aan de kabel?",
+   "source": "civiel",
+   "first_seen": "2015-05-19T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
   {
    "title": "Rechtbank Limburg: Slecht onderbouwde vordering van ziektekostenverzekeraar haalt toch grotendeels de eindstreep. Vaak moeilijk te volgen redeneringen… (ECLI:NL:RBLIM:2015:3418)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2015:3418",
