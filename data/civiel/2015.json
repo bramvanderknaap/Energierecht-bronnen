@@ -3,10 +3,66 @@
  "maanden": [
   "2015-01",
   "2015-02",
-  "2015-03"
+  "2015-03",
+  "2015-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Limburg: Slecht onderbouwde vordering van ziektekostenverzekeraar haalt toch grotendeels de eindstreep. Vaak moeilijk te volgen redeneringen… (ECLI:NL:RBLIM:2015:3418)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2015:3418",
+   "date": "2015-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Slecht onderbouwde vordering van ziektekostenverzekeraar haalt toch grotendeels de eindstreep. Vaak moeilijk te volgen redeneringen gedaagde, die op geheim adres in Maastricht woonachtig is . Debat over hoofdverplichting - achterstallige premie - berust op weigering verzekerde om de over twee maanden gestorneerde premie alsnog te voldoen omdat hij zich op ‘opzegging’ beroept. Verwerping van dit be",
+   "source": "civiel",
+   "first_seen": "2015-04-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Oproeping in vrijwaring. Eis dat de waarborg krachtens zijn rechtsverhouding tot de gewaarborgde, ook als is deze van geheel andere aard… (ECLI:NL:RBGEL:2015:4407)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:4407",
+   "date": "2015-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Oproeping in vrijwaring. Eis dat de waarborg krachtens zijn rechtsverhouding tot de gewaarborgde, ook als is deze van geheel andere aard dan die waarop de vordering in de hoofdzaak is gegrond, verplicht de nadelige gevolgen van een veroordeling van de gewaarborgde in de hoofdzaak te dragen (HR 10 april 1992, NJ 1992, 446). Onrechtmatige daad kan een dergelijke rechtsverhouding zijn.",
+   "source": "civiel",
+   "first_seen": "2015-07-07T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "DURASOLAR B.V."
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Geschil over energienota’s (ECLI:NL:GHAMS:2015:1514)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:1514",
+   "date": "2015-04-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over energienota’s",
+   "source": "civiel",
+   "first_seen": "2015-04-23T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Greenchoice"
+  },
+  {
+   "title": "Hoge Raad: Onrechtmatige overheidsdaad. Elektriciteitswet 1998. Onrechtmatig handelen Staat bij verdeling importcapaciteit energiemarkt. Berekening… (ECLI:NL:HR:2015:1070)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2015:1070",
+   "date": "2015-04-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige overheidsdaad. Elektriciteitswet 1998. Onrechtmatig handelen Staat bij verdeling importcapaciteit energiemarkt. Berekening schadevergoeding. Daadwerkelijk gemaakte kosten, gehanteerde tarief voor vaste kosten ‘bijcontractering’. Boetes wegens overschrijding van gecontracteerde hoeveelheid elektriciteit, toerekening aan de Staat.",
+   "source": "civiel",
+   "first_seen": "2015-04-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Geschil tussen grootverbruiker electriciteit en meetbedrijf naar aanleiding van het niet doorgeven van een wijziging in de omzetverhouding… (ECLI:NL:RBDHA:2015:6619)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2015:6619",
+   "date": "2015-04-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil tussen grootverbruiker electriciteit en meetbedrijf naar aanleiding van het niet doorgeven van een wijziging in de omzetverhouding door de netbeheerder. Wanprestatie meetbedrijf door het blijven hanteren van de oude omzetverhouding ? Uitleg overeenkomst. Onderlinge verantwoordelijkheidsverdeling tussen de bij meting van energiebedrijf betrokken partijen.",
+   "source": "civiel",
+   "first_seen": "2015-06-10T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiebedrijf, netbeheerder"
+  },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Uitleg overeenkomst ten aanzien van bemoeienis met de aanleg van een windmolenpark. Stellingen van eiser zijn niet op voorhand aannemelijk.… (ECLI:NL:GHARL:2015:2356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2015:2356",
