@@ -2,10 +2,99 @@
  "jaar": 2017,
  "maanden": [
   "2017-01",
-  "2017-02"
+  "2017-02",
+  "2017-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Eigendom afleverset. NDMA-beginsel. Haviltex (ECLI:NL:RBROT:2017:2356)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:2356",
+   "date": "2017-03-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eigendom afleverset. NDMA-beginsel. Haviltex",
+   "source": "civiel",
+   "first_seen": "2017-03-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Het afsluiten van een energiecontract in een winkel van de Mediamarkt is volgens de kantonrechter verkoop buiten verkoopruimte en er moet… (ECLI:NL:RBAMS:2017:2005)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:2005",
+   "date": "2017-03-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het afsluiten van een energiecontract in een winkel van de Mediamarkt is volgens de kantonrechter verkoop buiten verkoopruimte en er moet dus gewezen worden op de 14 dagen bedenktijd. Zo niet: gratis energie.",
+   "source": "civiel",
+   "first_seen": "2017-03-30T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Gelderland: Kartelschade Geen vertrouwelijkheidsregime, mede in verband met de gestelde doorberekening. Begroting schadeomvang aan de hand van offertes… (ECLI:NL:RBGEL:2017:1724)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2017:1724",
+   "date": "2017-03-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kartelschade Geen vertrouwelijkheidsregime, mede in verband met de gestelde doorberekening. Begroting schadeomvang aan de hand van offertes tijdens en na het kartel. Daarbij zijn de winstcijfers van ABB niet relevant. Doorberekeningsverweer verworpen op grond van het doeltreffendheidsbeginsel. Mogelijk belastingvoordeel buiten beschouwing gelaten. Bij onrechtmatige daad in groepsverband hoofdelijk",
+   "source": "civiel",
+   "first_seen": "2017-03-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "TENNET"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: In eerste aanleg is appellant veroordeeld tot betaling van een geldsom. Hangende hoger beroep heeft appellant bij wege van incident… (ECLI:NL:GHARL:2017:2672)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:2672",
+   "date": "2017-03-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In eerste aanleg is appellant veroordeeld tot betaling van een geldsom. Hangende hoger beroep heeft appellant bij wege van incident schorsing van de uitvoerbaarheid bij voorraad van het veroordelende vonnis in eerste aanleg gevraagd, dan wel zekerheidstelling. De incidentele vorderingen zijn door het hof beoordeeld op de voet van de artikelen 351 Rv en 235 Rv. Het hof heeft de belangen gewogen bij",
+   "source": "civiel",
+   "first_seen": "2017-03-28T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Energy Sales B.V."
+  },
+  {
+   "title": "Gerechtshof Den Haag: Merkenrecht;:oppositie. geen verwarringsgevaar, nu de elementen van de merken \"Nederlandse\" en \"Maatschappij\" niet als herkomstaanduiding… (ECLI:NL:GHDHA:2017:3096)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:3096",
+   "date": "2017-03-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Merkenrecht;:oppositie. geen verwarringsgevaar, nu de elementen van de merken \"Nederlandse\" en \"Maatschappij\" niet als herkomstaanduiding zullen worden opgevat en niet is aan te nemen dat groot onderscheidend vermogen.",
+   "source": "civiel",
+   "first_seen": "2017-10-31T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Energieleverantie; uitleg overeenkomst; wijze van nacalculatie en eindafrekening; rol van het Toegankelijk Meet Register (ECLI:NL:RBROT:2017:3540)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:3540",
+   "date": "2017-03-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energieleverantie; uitleg overeenkomst; wijze van nacalculatie en eindafrekening; rol van het Toegankelijk Meet Register.",
+   "source": "civiel",
+   "first_seen": "2017-05-10T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "informatiecode"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Kort geding tot opheffing beslag, gelegd in verband met vordering tot vernietiging van kwijtingsbeding in vaststellingsovereenkomst… (ECLI:NL:GHAMS:2017:839)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2017:839",
+   "date": "2017-03-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding tot opheffing beslag, gelegd in verband met vordering tot vernietiging van kwijtingsbeding in vaststellingsovereenkomst (misbruik van omstandigheden). Samenhang met HR 27 januari 2017, ECLI:NL:HR:2017:95.",
+   "source": "civiel",
+   "first_seen": "2017-03-17T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: De Nederlandse Aardolie Maatschappij (NAM) moet aan een deel van de inwoners van het Groningenveld de immateriële schade vergoeden, zo… (ECLI:NL:RBNNE:2017:715)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2017:715",
+   "date": "2017-03-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De Nederlandse Aardolie Maatschappij (NAM) moet aan een deel van de inwoners van het Groningenveld de immateriële schade vergoeden, zo oordeelt de rechtbank Noord-Nederland. De NAM is aansprakelijk voor de door inwoners van het Groningenveld geleden en/of nog te lijden immateriële schade, als gevolg van de aardbevingen.",
+   "source": "civiel",
+   "first_seen": "2017-03-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
   {
    "title": "Rechtbank Midden-Nederland: kort geding, aanbesteding. concurrentievoordeel, verstoring level playing field (eerlijk speelveld) (ECLI:NL:RBMNE:2017:3100)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2017:3100",
