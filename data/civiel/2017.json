@@ -8,10 +8,88 @@
   "2017-05",
   "2017-06",
   "2017-07",
-  "2017-08"
+  "2017-08",
+  "2017-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Den Haag: en in vrijwaringszaken (I t/m III) : C/09/516940 / HA ZA 16-995, C/09/516976 / HA ZA 16-1001 en C/09/517079 / HA ZA 16-1007. Vordering… (ECLI:NL:RBDHA:2017:11756)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:11756",
+   "date": "2017-09-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "en in vrijwaringszaken (I t/m III) : C/09/516940 / HA ZA 16-995, C/09/516976 / HA ZA 16-1001 en C/09/517079 / HA ZA 16-1007. Vordering meerwerk. Bèta campus Universiteit Leiden. Verklaring Acceptatie Contractstukken Uitvoering. Uitleg overeenkomst - Haviltex. Ontwerpverantwoordelijkheid. Geen traditionele scheiding van ontwerpfase en uitvoering. Vrijwaring.",
+   "source": "civiel",
+   "first_seen": "2017-10-16T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENGIE"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: GEVOEGDE ZAAK, SAMEN MET ZAAKNUMMER C/01/322355 / KG ZA 17-383) Aanbestedingsrecht. Cure is voornemens om in samenwerking met DONG Energy… (ECLI:NL:RBOBR:2017:4945)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2017:4945",
+   "date": "2017-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "GEVOEGDE ZAAK, SAMEN MET ZAAKNUMMER C/01/322355 / KG ZA 17-383) Aanbestedingsrecht. Cure is voornemens om in samenwerking met DONG Energy Thermal Power A/S (“DONG”) REnescience afvalverwerkingsinstallatie te ontwikkelen en realiseren, waarbij biogas wordt opgewekt door middel van recycling met behulp van de unieke REnescience techniek. Cure en DONG hebben in dat kader ‘Cure DONG Energy REnescience",
+   "source": "civiel",
+   "first_seen": "2017-09-20T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "biogas"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing… (ECLI:NL:GHARL:2017:8029)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8029",
+   "date": "2017-09-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing precariobelasting Reikwijdte arrest in de zaak SNU – Stedin/gemeente de Ronde Venen",
+   "source": "civiel",
+   "first_seen": "2017-09-14T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stedin"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Kwalificatie overeenkomst voor bepaalde tijd Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging… (ECLI:NL:GHARL:2017:8035)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8035",
+   "date": "2017-09-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kwalificatie overeenkomst voor bepaalde tijd Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing precariobelasting Reikwijdte arrest in de zaak SNU – Stedin/gemeente de Ronde Venen Registratie opstalrechten",
+   "source": "civiel",
+   "first_seen": "2017-09-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Kort geding. Executiegeschil m.b.t. aan beslagverlof verbonden voorwaarde dat zekerheid moet worden gesteld. Vorderingen afgewezen omdat… (ECLI:NL:RBROT:2017:8373)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:8373",
+   "date": "2017-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Executiegeschil m.b.t. aan beslagverlof verbonden voorwaarde dat zekerheid moet worden gesteld. Vorderingen afgewezen omdat deze ertoe strekken de voorwaarde te wijzigen en dit zich niet verdraagt met het gesloten stelsel van rechtsmiddelen.",
+   "source": "civiel",
+   "first_seen": "2017-10-31T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "S'ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Rotterdam: Recht van opstal door verjaring van elektriciteitshuisje? Geen bruikleenovereenkomst. Bewijsopdracht (ECLI:NL:RBROT:2017:6974)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2017:6974",
+   "date": "2017-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Recht van opstal door verjaring van elektriciteitshuisje? Geen bruikleenovereenkomst. Bewijsopdracht.",
+   "source": "civiel",
+   "first_seen": "2017-09-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Huur woonruimte. Betwisting hoogte energierekening (ECLI:NL:GHARL:2017:7780)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:7780",
+   "date": "2017-09-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur woonruimte. Betwisting hoogte energierekening.",
+   "source": "civiel",
+   "first_seen": "2017-09-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
   {
    "title": "Rechtbank Oost-Brabant: Stadsverwarming; warmteleveringsovereenkomst; aansluitovereenkomst; algemene voorwaarden; afleverset; aansluitbijdrage (ECLI:NL:RBOBR:2017:4593)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2017:4593",
