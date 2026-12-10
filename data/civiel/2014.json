@@ -11,10 +11,66 @@
   "2014-08",
   "2014-09",
   "2014-10",
-  "2014-11"
+  "2014-11",
+  "2014-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: MACHTIGING BINNENTREDEN OM ELEKTRICITEIT AF TE SLUITEN. In strijd met Alg. Wet Binnentreden? (ECLI:NL:GHSHE:2014:5484)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:5484",
+   "date": "2014-12-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "MACHTIGING BINNENTREDEN OM ELEKTRICITEIT AF TE SLUITEN. In strijd met Alg. Wet Binnentreden?",
+   "source": "civiel",
+   "first_seen": "2014-12-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Limburg: --- (ECLI:NL:RBLIM:2014:11063)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2014:11063",
+   "date": "2014-12-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "---",
+   "source": "civiel",
+   "first_seen": "2014-12-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Onrechtmatig handelen door gemeente, artt. 6:162 en 6:163 BW. Eiser heeft een recht van opstal op een perceel en op de daarop gebouwde… (ECLI:NL:GHARL:2014:9833)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2014:9833",
+   "date": "2014-12-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatig handelen door gemeente, artt. 6:162 en 6:163 BW. Eiser heeft een recht van opstal op een perceel en op de daarop gebouwde windturbine. De eigenaar van het perceel vraagt een bouwvergunning aan voor het vergroten van de gondel van de turbine en zal deze vergunning na verkrijging overdragen aan eiser. Is eiser belanghebbende in de zin van 1:2 Awb?. Termijnoverschrijding, publicatieplich",
+   "source": "civiel",
+   "first_seen": "2014-12-17T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Huurder heeft in strijd heeft gehandeld met de verplichting zich als een goed huurder te gedragen doordat hij zijn verantwoordelijkheid… (ECLI:NL:RBAMS:2014:8277)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2014:8277",
+   "date": "2014-12-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder heeft in strijd heeft gehandeld met de verplichting zich als een goed huurder te gedragen doordat hij zijn verantwoordelijkheid voor hetgeen in het gehuurde gebeurt in redelijkheid niet kan dragen. Huurder brengt zoveel tijd in het buitenland door dat zijn verblijfplaats daar is aan te merken als zijn woning. Dat dit zo is kan ook worden opgemaakt uit het feit dat hij aan Nuon om een leegs",
+   "source": "civiel",
+   "first_seen": "2014-12-09T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Geschil over afrekening van energiemaatschappij. Levert een te late opstelling van de jaarafrekening grond voor ontbinding van de… (ECLI:NL:RBMNE:2014:6159)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2014:6159",
+   "date": "2014-12-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over afrekening van energiemaatschappij. Levert een te late opstelling van de jaarafrekening grond voor ontbinding van de overeenkomst? Nee. Wel wettelijke rente over te laat terugbetaalde voorschot.",
+   "source": "civiel",
+   "first_seen": "2014-11-27T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "energieleverancier (4x), netbeheerder (2x)"
+  },
   {
    "title": "Gerechtshof Amsterdam: OK; Enquete; aanwijzing commissarissen; art. 2:356 sub c BW (ECLI:NL:GHAMS:2014:5071)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2014:5071",
