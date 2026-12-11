@@ -961,6 +961,17 @@
    "toelichting": "NUON"
   },
   {
+   "title": "Rechtbank Amsterdam: Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering toewijsbaar (ECLI:NL:RBAMS:2026:5433)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:5433",
+   "date": "2026-05-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2026-06-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Benoeming deskundige voor vaststelling hoogte schade (ECLI:NL:RBZWB:2026:5042)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2026:5042",
    "date": "2026-05-20T00:00:00+00:00",
@@ -2098,6 +2109,7 @@
   "2026-01",
   "2026-02",
   "2026-03",
-  "2026-04"
+  "2026-04",
+  "2026-05"
  ]
 }
