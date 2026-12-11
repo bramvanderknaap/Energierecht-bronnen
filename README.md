@@ -39,6 +39,9 @@ Elke ochtend controleert de dagelijkse run de civiele uitspraken die sinds de vo
 en daarnaast alle civiele uitspraken met een uitspraakdatum in de laatste 60 dagen. Zo komt ook een uitspraak binnen die later in de zoekfunctie
 van rechtspraak.nl verschijnt. Wat al gecontroleerd is, staat in `data/civiel/gecontroleerd.json` en wordt overgeslagen.
 Mislukt het ophalen van een uitspraak, dan probeert de volgende run het opnieuw (`mislukt` in `data/civiel/stand.json`).
+Wordt de selectie gewijzigd, zet dan `SELECTION` in `scripts/civiel.py` op de datum van de wijziging: de dagelijkse run controleert
+dan alles in zijn zoekvensters opnieuw. Is de selectie ruimer geworden, doorzoek dan ook het archief opnieuw met de workflow
+"Archief civiele uitspraken opbouwen" en modus `herzoek` (maak eerst `herzocht` in de jaarbestanden leeg als die er al staat).
 
 Het archief is één keer opgebouwd met de workflow "Archief civiele uitspraken opbouwen". Die kan opnieuw, bijvoorbeeld om verder terug te gaan:
 in GitHub naar **Actions**, links **Archief civiele uitspraken opbouwen**, rechts **Run workflow**, en bij Jaren bijvoorbeeld `[2018, 2017]`.
