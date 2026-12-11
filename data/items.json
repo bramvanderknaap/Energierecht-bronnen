@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:28:34+00:00",
+ "updated": "2026-12-11T21:37:51+00:00",
  "items": [
   {
    "title": "Energiemonitor ACM: Hoogste inzet kolencentrales sinds 2022",
@@ -44,16 +44,16 @@
    "first_seen": "2026-12-10T20:29:18+00:00"
   },
   {
-   "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
-   "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
+   "title": "Codebesluit VVTR op het EHS-net buiten congestiegebieden",
+   "url": "https://www.acm.nl/nl/publicaties/codebesluit-vvtr-op-het-ehs-net-buiten-congestiegebieden",
    "date": "2026-12-10T00:00:00+00:00",
    "summary": "",
    "source": "acm",
    "first_seen": "2026-12-10T20:29:18+00:00"
   },
   {
-   "title": "Codebesluit VVTR op het EHS-net buiten congestiegebieden",
-   "url": "https://www.acm.nl/nl/publicaties/codebesluit-vvtr-op-het-ehs-net-buiten-congestiegebieden",
+   "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
+   "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
    "date": "2026-12-10T00:00:00+00:00",
    "summary": "",
    "source": "acm",
@@ -160,6 +160,15 @@
    "summary": "",
    "source": "ceer",
    "first_seen": "2026-12-04T05:40:31+00:00"
+  },
+  {
+   "title": "5 things you should know about how climate policy can save you money",
+   "url": "https://climate.ec.europa.eu/news-other-reads/news/5-things-you-should-know-about-how-climate-policy-can-save-you-money-2026-12-02_en",
+   "date": "2026-12-02T14:50:53+00:00",
+   "summary": "Cutting energy waste, making smarter everyday choices and preparing for extreme weather can help protect household budgets.",
+   "source": "ec",
+   "first_seen": "2026-12-11T21:37:51+00:00",
+   "date_checked": true
   },
   {
    "title": "Commissioner Jørgensen discusses solar energy, hydrogen and homelessness with Belgian authorities and stakeholders",
