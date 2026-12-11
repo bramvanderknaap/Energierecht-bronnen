@@ -8,10 +8,99 @@
   "2011-05",
   "2011-06",
   "2011-07",
-  "2011-08"
+  "2011-08",
+  "2011-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Assen: Het geschil betreft de op een geschat verbruik gebaseerde eindafrekening gas en elektra, na het overstappen van energieleverancier. De… (ECLI:NL:RBASS:2011:BT6873)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBASS:2011:BT6873",
+   "date": "2011-09-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het geschil betreft de op een geschat verbruik gebaseerde eindafrekening gas en elektra, na het overstappen van energieleverancier. De stelling van de 'oude' energieleverancier inhoudende dat indien en voor zover daar een correctie op moet worden toegepast, het zo is dat de nieuwe leverancier daarvoor de aangewezen partij is en dat deze de verschillen tussen de meterstanden dient te crediteren, wo",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Arnhem: Geen bevredigend antwoord op vragen klant over afwijkende meterstanden. Vordering Oxxio afgewezen als onvoldoende ondeugdelijk onderbouwd (ECLI:NL:GHARN:2011:BT5847)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2011:BT5847",
+   "date": "2011-09-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen bevredigend antwoord op vragen klant over afwijkende meterstanden. Vordering Oxxio afgewezen als onvoldoende ondeugdelijk onderbouwd.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "oxxio"
+  },
+  {
+   "title": "Rechtbank Arnhem: Een aantal werknemers van Helianthos B.V. - onderdeel van Nuon - heeft gevorderd dat voor Helianthos B.V. een eigen Ondernemingsraad wordt… (ECLI:NL:RBARN:2011:BT6576)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2011:BT6576",
+   "date": "2011-09-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een aantal werknemers van Helianthos B.V. - onderdeel van Nuon - heeft gevorderd dat voor Helianthos B.V. een eigen Ondernemingsraad wordt ingesteld. De kantonrechter is van oordeel dat de twee formele verweren van Nuon en Helianthos B.V. op zichzelf doel treffen. Nuon en Helianthos B.V. hebben op die weren echter niet een zodanig beroep gedaan dat aan een inhoudelijk oordeel niet meer wordt toege",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Energienota's; overeenkomst door betalingen van de energieleveringen (ECLI:NL:GHSGR:2011:BS8935)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BS8935",
+   "date": "2011-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energienota's; overeenkomst door betalingen van de energieleveringen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: winning delfstoffen in Nederlands deel continentaal plat; onttrekking door vergunninghouder uit concessiegebied van een ander; vervolg op… (ECLI:NL:GHSGR:2011:BT2500)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BT2500",
+   "date": "2011-09-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "winning delfstoffen in Nederlands deel continentaal plat; onttrekking door vergunninghouder uit concessiegebied van een ander; vervolg op LJN: AT7537, Hoge Raad, 14-10-2005; schadevaststelling; tussenarrest na deskundigenbericht",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Schadevergoeding gevorderd wegens hinder van windmolenpark vlak over de grens bij Duitsland. Tussenarrest. De rechtbank heeft ten onrechte… (ECLI:NL:GHLEE:2011:BT7512)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BT7512",
+   "date": "2011-09-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadevergoeding gevorderd wegens hinder van windmolenpark vlak over de grens bij Duitsland. Tussenarrest. De rechtbank heeft ten onrechte geoordeeld dat de exploitant haar ontvankelijkheidsverweer heeft prijsgegeven.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Boete verschuldigd wegens het te laat verwijderen van windmolens. De boete was contractueel overeengekomen. Omdat de gemeente niet… (ECLI:NL:GHLEE:2011:BR6829)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BR6829",
+   "date": "2011-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Boete verschuldigd wegens het te laat verwijderen van windmolens. De boete was contractueel overeengekomen. Omdat de gemeente niet duidelijk was in haar berichtgeving hierover, is de verschuldigdheid van de boete beperkt tot € 15.000,--.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Boete verschuldigd wegens het te laat verwijderen van windmolend. De boete was contractueel overeengekomen. Omdat de gemeente niet… (ECLI:NL:GHLEE:2011:BR6831)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BR6831",
+   "date": "2011-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Boete verschuldigd wegens het te laat verwijderen van windmolend. De boete was contractueel overeengekomen. Omdat de gemeente niet duidelijk was in haar berichtgeving hierover, is de verschuldigdheid van de boete beperkt tot € 30.000,--.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
   {
    "title": "Rechtbank Haarlem: Telefonische overeenkomst tot levering van energie. De Nederlandse Energie Maatschappij (hierna: NEM) vordert betaling van de kosten van… (ECLI:NL:RBHAA:2011:BT2279)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2011:BT2279",
