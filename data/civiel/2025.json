@@ -1733,6 +1733,17 @@
    "toelichting": "netcode elektriciteit"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Beroep op financieringsvoorbehoud dat als ontbindende voorwaarde in de overeenkomst is opgenomen (ECLI:NL:GHARL:2025:2631)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:2631",
+   "date": "2025-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep op financieringsvoorbehoud dat als ontbindende voorwaarde in de overeenkomst is opgenomen.",
+   "source": "civiel",
+   "first_seen": "2025-04-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Rotterdam: Overeenkomst tot levering van energie. Onbetaalde facturen. Hoofdsom betaald na dagvaarding. Eiseres vordert daarom alleen nog de… (ECLI:NL:RBROT:2025:4823)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2025:4823",
    "date": "2025-04-25T00:00:00+00:00",
@@ -1929,6 +1940,17 @@
    "first_seen": "2025-04-01T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "warmtewet, warmteregeling"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Ambtshalve toetsing. Vordering Waternet erkend, waardoor vast is komen te staan dat tussen partijen een overeenkomst tot stand is gekomen,… (ECLI:NL:RBAMS:2025:2228)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:2228",
+   "date": "2025-04-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ambtshalve toetsing. Vordering Waternet erkend, waardoor vast is komen te staan dat tussen partijen een overeenkomst tot stand is gekomen, uit hoofde waarvan een betalingsverplichting bestaat voor geleverd drinkwater. Toetsing informatieplichten niet aan de orde. Wel getoetst aan Richtlijn oneerlijke bedingen. Voor zover prijsbeding intransparant niet oneerlijk, nu tarieven o.g.v. Drinkwaterwet ko",
+   "source": "civiel",
+   "first_seen": "2025-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Rotterdam: Overeenkomst tot levering energie. Gedaagde heeft een betalingsachterstand laten ontstaan. Hij wordt veroordeeld om die achterstand te… (ECLI:NL:RBROT:2025:3980)",
@@ -2572,6 +2594,7 @@
  "herzocht": [
   "2025-01",
   "2025-02",
-  "2025-03"
+  "2025-03",
+  "2025-04"
  ]
 }
