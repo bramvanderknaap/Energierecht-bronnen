@@ -8,10 +8,55 @@
   "2012-05",
   "2012-06",
   "2012-07",
-  "2012-08"
+  "2012-08",
+  "2012-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Arnhem: Conclusie na deskundigenbericht. In verband met een aantal opmerkingen van de deskundige heeft ASR opdracht gegeven aan CIJ Borculo B.V.… (ECLI:NL:RBARN:2012:BX8895)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BX8895",
+   "date": "2012-09-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Conclusie na deskundigenbericht. In verband met een aantal opmerkingen van de deskundige heeft ASR opdracht gegeven aan CIJ Borculo B.V. voormeld tot het doen van een nader onderzoek. Naast dezelfde drie metingen die al door de deskundige waren gedaan is in dit onderzoek een vierde meting gedaan, waarbij is getracht het openen en sluiten van een drukregelaar te simuleren. De resultaten van dat ond",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Rechtbank Arnhem: Slaafse nabootsing gasmeterkoppelstuk. Bosma en BK-Formteile hebben het “hertengewei-koppelstuk” ontwikkeld, geproduceerd en op de markt… (ECLI:NL:RBARN:2012:BX9527)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BX9527",
+   "date": "2012-09-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Slaafse nabootsing gasmeterkoppelstuk. Bosma en BK-Formteile hebben het “hertengewei-koppelstuk” ontwikkeld, geproduceerd en op de markt gebracht met het oog op de ombouw van gasmeters. Enige jaren later hebben Sinfra en Siral een vergelijkbaar koppelstuk (het “Siral-koppelstuk”) voor de ombouw van gasmeters geproduceerd en op de markt gebracht, waarmee zij directe concurrenten van Bosma en BK-For",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Bij het plaatsen van een lichtmast door Imtech is een elektriciteitskabel, die wordt beheerd door Liander, beschadigd. Liander stelt Imtech… (ECLI:NL:RBAMS:2012:BY7229)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2012:BY7229",
+   "date": "2012-09-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bij het plaatsen van een lichtmast door Imtech is een elektriciteitskabel, die wordt beheerd door Liander, beschadigd. Liander stelt Imtech als \"grondroerder\" aansprakelijk voor de schade. Imtech voert het volgende verweer: - een Klic-melding was in dit geval (om meer redenen) niet vereist; - het causaal verband tussen het achterwege laten van de Klic-melding en het beschadigen van de kabel ontbre",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Telefonische aquisitie door energieleverancier. Wijze van stellen van vragen ten behoeve van het sluiten van de overeenkomst.… (ECLI:NL:RBAMS:2012:BX6881)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2012:BX6881",
+   "date": "2012-09-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Telefonische aquisitie door energieleverancier. Wijze van stellen van vragen ten behoeve van het sluiten van de overeenkomst. Wilsverklaring. Geen overeenkomst tot stand gekomen. Geen vergoeding voor geleverde energie op grond van ongerechtvaardigde verrijking.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
   {
    "title": "Rechtbank Rotterdam: Stadsverwarmingsnet-wanprestatie-is de oorzaak van de problemen afwijkende kwaliteit water of ondeugdelijke kleppen (ECLI:NL:RBROT:2012:8440)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:8440",
