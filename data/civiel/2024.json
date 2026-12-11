@@ -1766,6 +1766,17 @@
    "toelichting": "elektriciteitswet, netcode elektriciteit"
   },
   {
+   "title": "Gerechtshof Amsterdam: Opzegging erfpachtrecht en opstalrecht; gebruik grond voor ‘activiteiten ten behoeve van openbare drinkwatervoorziening’. Uitleg… (ECLI:NL:GHAMS:2024:884)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2024:884",
+   "date": "2024-04-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging erfpachtrecht en opstalrecht; gebruik grond voor ‘activiteiten ten behoeve van openbare drinkwatervoorziening’. Uitleg vestigingsakte. Ernstige tekortkoming, art. 5:87 lid 2 BW; onvoorziene omstandigheden, art. 5:97 BW; misbruik van recht, art. 3:13 BW",
+   "source": "civiel",
+   "first_seen": "2024-04-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Voorshands is komen vast te staan dat het voor eiseres ten behoeve van het amoveren van een oude hoogspanningsverbinding noodzakelijk is om… (ECLI:NL:RBNNE:2024:1147)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:1147",
    "date": "2024-03-29T00:00:00+00:00",
@@ -2451,6 +2462,7 @@
  "herzocht": [
   "2024-01",
   "2024-02",
-  "2024-03"
+  "2024-03",
+  "2024-04"
  ]
 }
