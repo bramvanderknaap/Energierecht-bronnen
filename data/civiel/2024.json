@@ -1172,6 +1172,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Rechtbank Overijssel: Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en… (ECLI:NL:RBOVE:2024:3880)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2024:3880",
+   "date": "2024-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en als hij dat niet doet, wil zij een machtiging krijgen om onder andere het water af te sluiten. Ook wil Vitens dat de woning wordt ontruimd zodat zij de werkzaamheden voor de waterafsluiting kan uitvoeren. Gedaagde geeft aan dat hij niet kan betalen. De kantonrech",
+   "source": "civiel",
+   "first_seen": "2024-07-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Vordering tegen Budget Thuis ingesteld door 52 eisers. Het gaat om schade die eisers stellen te hebben geleden omdat na het faillissement… (ECLI:NL:RBAMS:2024:4351)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2024:4351",
    "date": "2024-07-12T00:00:00+00:00",
@@ -1291,6 +1302,17 @@
    "first_seen": "2024-07-12T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "aardbevingsschade"
+  },
+  {
+   "title": "Rechtbank Gelderland: eindvonnis (ECLI:NL:RBGEL:2024:4094)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2024:4094",
+   "date": "2024-07-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "eindvonnis",
+   "source": "civiel",
+   "first_seen": "2024-07-02T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Amsterdam: Overeenkomst energielevering. De vordering tot afsluiting van de levering van warmte wordt afgewezen omdat niet is voldaan aan de hiervoor… (ECLI:NL:RBAMS:2024:4249)",
@@ -2476,6 +2498,7 @@
   "2024-03",
   "2024-04",
   "2024-05",
-  "2024-06"
+  "2024-06",
+  "2024-07"
  ]
 }
