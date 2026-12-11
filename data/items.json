@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-11T08:47:16+00:00",
+ "updated": "2026-12-11T14:28:34+00:00",
  "items": [
+  {
+   "title": "Energiemonitor ACM: Hoogste inzet kolencentrales sinds 2022",
+   "url": "https://www.acm.nl/nl/publicaties/energiemonitor-acm-hoogste-inzet-kolencentrales-sinds-2022",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "",
+   "source": "acm",
+   "first_seen": "2026-12-11T14:28:34+00:00"
+  },
+  {
+   "title": "Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales",
+   "date": "2026-12-11T00:00:00+00:00",
+   "summary": "",
+   "source": "rijksoverheid",
+   "first_seen": "2026-12-11T14:28:34+00:00"
+  },
+  {
+   "title": "RENEWFM: 8 solar projects selected for €38.2 million in Finland and Bulgaria",
+   "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
+   "date": "2026-12-10T18:14:22+00:00",
+   "summary": "The European Commission has selected 8 solar photovoltaic (PV) projects under the 2026 call of the EU Renewable Energy Financing Mechanism (RENEWFM).",
+   "source": "ec",
+   "first_seen": "2026-12-11T14:28:34+00:00",
+   "date_checked": true
+  },
   {
    "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment",
    "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
@@ -19,16 +44,16 @@
    "first_seen": "2026-12-10T20:29:18+00:00"
   },
   {
-   "title": "Codebesluit VVTR op het EHS-net buiten congestiegebieden",
-   "url": "https://www.acm.nl/nl/publicaties/codebesluit-vvtr-op-het-ehs-net-buiten-congestiegebieden",
+   "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
+   "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
    "date": "2026-12-10T00:00:00+00:00",
    "summary": "",
    "source": "acm",
    "first_seen": "2026-12-10T20:29:18+00:00"
   },
   {
-   "title": "ACM breidt mogelijkheden flexibel gebruik stroomnet uit",
-   "url": "https://www.acm.nl/nl/publicaties/acm-breidt-mogelijkheden-flexibel-gebruik-stroomnet-uit",
+   "title": "Codebesluit VVTR op het EHS-net buiten congestiegebieden",
+   "url": "https://www.acm.nl/nl/publicaties/codebesluit-vvtr-op-het-ehs-net-buiten-congestiegebieden",
    "date": "2026-12-10T00:00:00+00:00",
    "summary": "",
    "source": "acm",
@@ -118,6 +143,15 @@
    "first_seen": "2026-12-05T13:58:04+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
+   "url": "https://www.eib.org/en/press/news/news-eib-backs-subsidy-free-zeevonk-phase-1-offshore-wind-project-in-the-netherlands-with-eur210-million-financing",
+   "date": "2026-12-03T23:00:00+00:00",
+   "summary": "EIB backs subsidy-free Zeevonk Phase 1 offshore wind project in the Netherlands with €210 million financing",
+   "source": "ec",
+   "first_seen": "2026-12-11T14:28:34+00:00",
+   "date_checked": true
   },
   {
    "title": "EU4Energy Phase III Strengthens Regulatory Expertise of the Eastern Partnership Countries in Energy Infrastructure Development",
@@ -741,6 +775,17 @@
    "first_seen": "2026-11-10T05:42:14+00:00"
   },
   {
+   "title": "Rechtbank Den Haag: Kort geding. Geschil over de vraag of een drinkwaterbedrijf een gekraakte woning moet aansluiten op het drinkwaternet (ECLI:NL:RBDHA:2026:33139)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:33139",
+   "date": "2026-11-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Geschil over de vraag of een drinkwaterbedrijf een gekraakte woning moet aansluiten op het drinkwaternet.",
+   "source": "civiel",
+   "first_seen": "2026-12-11T14:29:34+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "EU emissions continue to fall as clean energy gains ground",
    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2343",
    "date": "2026-11-08T23:00:00+00:00",
@@ -782,8 +827,8 @@
    "summary": "Graafschade drinkwaterleiding. Boren met handbediende grondboor is mechanisch grondroeren (art. 1 WIBON). Geen graafmelding en geen lokalisatie ingetekende leiding: schending zorgplicht en CROW 500. Causaal verband via omkeringsregel. Geen eigen schuld netbeheerder. Abstract begrote schade onvoldoende betwist, toegewezen.",
    "source": "civiel",
    "first_seen": "2026-11-20T13:46:28+00:00",
-   "grond": "samenvatting",
-   "toelichting": "netbeheerder"
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "EU to push for accelerated global climate action at COP31",
@@ -2378,6 +2423,17 @@
    "first_seen": "2026-08-24T00:00:00+00:00",
    "grond": "tekst",
    "toelichting": "netbeheerder (10x)"
+  },
+  {
+   "title": "Rechtbank Den Haag: Onrechtmatige overheidsdaad? Kort geding. Collectieve actie tbv omwonenden Tata Steel mbt (mogelijke) maatwerkafspraak (ECLI:NL:RBDHA:2026:20559)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:20559",
+   "date": "2026-07-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige overheidsdaad? Kort geding. Collectieve actie tbv omwonenden Tata Steel mbt (mogelijke) maatwerkafspraak.",
+   "source": "civiel",
+   "first_seen": "2026-12-11T14:29:34+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
   },
   {
    "title": "EU4Energy Phase III Supports Armenia’s Electricity Market Reform through Regulatory Expert Exchanges",
@@ -4060,6 +4116,17 @@
    "first_seen": "2026-01-07T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Overijssel: Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en… (ECLI:NL:RBOVE:2026:62)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2026:62",
+   "date": "2026-01-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en voor het geval hij dat niet doet, wil zij een machtiging krijgen om het water af te sluiten en de meter te verzegelen. Ook wil Vitens dat de woning tijdelijk wordt ontruimd zodat zij de werkzaamheden voor de waterafsluiting kan uitvoeren. Gedaagde geeft aan dat h",
+   "source": "civiel",
+   "first_seen": "2026-01-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "CEER Publishes Its Strategy for 2026-2029, Emphasising Regulatory Stability, Citizen Engagement and Efficient Decarbonisation as well as Deeper System Integration",
