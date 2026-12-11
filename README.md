@@ -25,9 +25,12 @@ De bron `civiel` zoekt in alle civiele uitspraken op rechtspraak.nl sinds 2010 (
 Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een uitspraak telt als relevant als:
 
 - de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet, Wet collectieve warmte,
-  Wet weerbaarheid kritieke entiteiten of de netcodes (`LAWS`). Eén vermelding is genoeg;
+  Wet weerbaarheid kritieke entiteiten, Drinkwaterwet of de netcodes (`LAWS`). Eén vermelding is genoeg. Afkortingen (Wcw, Mbw, E-wet, Ew)
+  tellen mee als ze direct na een artikelnummer staan, zoals "art. 2 Wcw" (`ABBREVIATIONS`);
+- de tekst een zoekwoord van Wintervlam noemt: BESS, batterijopslag, CCS, CCUS, CO2-opslag, gasopslag, SDE(++) of maatwerksubsidie
+  (`SEARCH_TERMS`). Eén vermelding is genoeg; afkortingen tellen alleen in hoofdletters;
 - een energiebedrijf procespartij is, zoals een energieleverancier, netbeheerder of exploitant van een zonne- of windpark (`COMPANIES`);
-- de samenvatting een energiebegrip noemt, of de tekst er meerdere keren een noemt (`TERMS`).
+- de samenvatting een energiebegrip noemt (ook "subsidie", als het over energie gaat), of de tekst er meerdere keren een noemt (`TERMS`).
 
 Zaken over hennepteelt (`EXCLUDE`) vallen af. De relevante uitspraken staan per jaar in `data/civiel/`, met in `grond` en `toelichting` waarom ze erin staan (welke wet, partij of welk begrip).
 Een energiebedrijf als partij telt alleen als de zaak ook over energie gaat, en niet in schuldsanerings-, arbeids- en familiezaken.
@@ -36,6 +39,9 @@ Elke ochtend controleert de dagelijkse run de civiele uitspraken die sinds de vo
 en daarnaast alle civiele uitspraken met een uitspraakdatum in de laatste 60 dagen. Zo komt ook een uitspraak binnen die later in de zoekfunctie
 van rechtspraak.nl verschijnt. Wat al gecontroleerd is, staat in `data/civiel/gecontroleerd.json` en wordt overgeslagen.
 Mislukt het ophalen van een uitspraak, dan probeert de volgende run het opnieuw (`mislukt` in `data/civiel/stand.json`).
+Wordt de selectie gewijzigd, zet dan `SELECTION` in `scripts/civiel.py` op de datum van de wijziging: de dagelijkse run controleert
+dan alles in zijn zoekvensters opnieuw. Is de selectie ruimer geworden, doorzoek dan ook het archief opnieuw met de workflow
+"Archief civiele uitspraken opbouwen" en modus `herzoek` (maak eerst `herzocht` in de jaarbestanden leeg als die er al staat).
 
 Het archief is één keer opgebouwd met de workflow "Archief civiele uitspraken opbouwen". Die kan opnieuw, bijvoorbeeld om verder terug te gaan:
 in GitHub naar **Actions**, links **Archief civiele uitspraken opbouwen**, rechts **Run workflow**, en bij Jaren bijvoorbeeld `[2018, 2017]`.

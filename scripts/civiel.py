@@ -25,6 +25,7 @@ START_YEAR = 2019  # eerste jaar van het archief; verder terug gaat met de workf
 MAX_PER_RUN = 4000  # dagelijkse run: maximaal zoveel uitspraken controleren
 OVERLAP = timedelta(days=2)  # gewijzigde uitspraken: zoveel terugkijken, voor uitspraken die later in de zoekfunctie verschijnen
 SWEEP_DAYS = 60  # en elke dag alle uitspraken van de laatste zoveel dagen (op uitspraakdatum) nalopen
+SELECTION = "2026-12-11"  # datum van de laatste wijziging in de selectie; bij een nieuwe datum wordt alles opnieuw gecontroleerd
 
 SEARCH = ("https://data.rechtspraak.nl/uitspraken/zoeken?subject=http://psi.rechtspraak.nl/rechtsgebied%23civielRecht"
           "&type=Uitspraak&return=DOC")
@@ -41,7 +42,19 @@ LAWS = [
     "mijnbouwbesluit", "tijdelijke wet groningen", "besluit aanleg energie-infrastructuur",
     "wet voortgang energietransitie", "besluit leveringszekerheid", "regeling inzake tariefstructuren",
     "stimulering duurzame energie", "wet opslag duurzame energie", "wet weerbaarheid kritieke entiteiten", "wwke",
+    "drinkwaterwet",
 ]
+# Afkortingen van energiewetten. Ze tellen alleen direct na een artikelnummer ("art. 2 Wcw", "artikel 95a lid 1 E-wet"),
+# hoofdlettergevoelig, zodat bijvoorbeeld de Grondwet (Gw) of de Werkloosheidswet (WW) niet meetellen.
+CITE = (r"\b\d+[a-z]?(?:[.:]\d+[a-z]?)*(?:,?\s+(?:lid|leden)\s+\d+(?:\s*(?:en|,)\s*\d+)*)?"
+        r"(?:,?\s+(?:onder|sub|aanhef en onder)\s+[a-z0-9]+)?\s+")
+ABBREVIATIONS = {
+    "Wcw": re.compile(r"(?:" + CITE + r"|\bde\s+)Wcw\b"),  # Wet collectieve warmte
+    "Mbw": re.compile(r"(?:" + CITE + r"|\bde\s+)Mbw\b"),  # Mijnbouwwet
+    "E-wet": re.compile(r"\bE-wet\b"),         # Elektriciteitswet 1998
+    "Ew": re.compile(CITE + r"Ew\b"),          # Energiewet, soms ook de Elektriciteitswet 1998
+    "G-wet": re.compile(CITE + r"G-wet\b"),    # Gaswet (zelden afgekort; Gw is de Grondwet)
+}
 # Energiebedrijven die als partij herkenbaar zijn aan hun naam.
 COMPANIES = [
     "eneco", "essent", "vattenfall", "nuon", "greenchoice", "vandebron", "energiedirect", "budget energie",
@@ -51,7 +64,7 @@ COMPANIES = [
     "nederlandse energie maatschappij", "agem", "gulf gas", "e.on", "rwe", "uniper", "tennet", "stedin",
     "liander", "alliander", "enexis", "westland infra", "coteq", "rendo", "gasunie", "gasterra",
     "energie beheer nederland", "nederlandse aardolie maatschappij", "ennatuurlijk", "eteck", "procent energie",
-    "energiecollectief", "inkoopcollectief",
+    "energiecollectief", "inkoopcollectief", "taqa", "ttep", "ebn",
 ]
 KNOWN_COMPANIES = re.compile(r"\b(" + "|".join(re.escape(c) for c in COMPANIES) + r")\b", re.I)
 # Andere bedrijfsnamen met energie, energy of solar erin tellen alleen als de tekst ook over energie gaat.
@@ -82,6 +95,21 @@ CORE = [
     "levering van energie", "energiecontract", "energieovereenkomst",
 ]
 CORE_THRESHOLD = 5
+# Zoekwoorden van Wintervlam (december 2026): één vermelding in de tekst of samenvatting is genoeg, als de uitspraak
+# ook energie noemt (zie relevance). Afkortingen tellen alleen in hoofdletters en als heel woord.
+SEARCH_TERMS = {
+    "BESS": re.compile(r"\bBESS\b"),
+    "batterijopslag": re.compile(r"\bbatterij-?opslag|\bbattery (?:energy )?storage", re.I),
+    "CCS": re.compile(r"\bCCS\b"),
+    "CCUS": re.compile(r"\bCCUS\b"),
+    "CO2-opslag": re.compile(r"\bcarbon capture|\bco2-?opslag|\bopslag van co2\b", re.I),
+    "gasopslag": re.compile(r"\bgasopslag|\bgas storage", re.I),
+    "SDE": re.compile(r"\bSDE(?:\+|\b)"),
+    "maatwerksubsidie": re.compile(r"\bmaatwerksubsidie", re.I),
+}
+# "Subsidie" telt alleen als de samenvatting ook over energie gaat.
+ENERGY_SUBSIDY = re.compile(r"\b(energie\w*|elektriciteit\w*|aardgas\w*|zonnepane\w*|zonne-energie|windenergie|windpark\w*|"
+                            r"warmtepomp\w*|warmtenet\w*|waterstof\w*|biogas|groen gas|duurzame energie)\b")
 EXCLUDE = ["hennep", "cannabis", "growshop", "wietplant", "wietteelt", "wietkwekerij"]
 
 
@@ -171,13 +199,17 @@ def signals(r):
     laws = [law for law in LAWS if re.search(r"\b" + re.escape(law), low)]
     if "wet weerbaarheid kritieke entiteiten" in laws and "wwke" in laws:
         laws.remove("wwke")  # afkorting naast de volledige naam niet dubbel tellen
+    laws += [abbr for abbr, pattern in ABBREVIATIONS.items() if pattern.search(r["text"])]
     return {
         "subject": [x.lower() for x in r["subject"]],
         "laws": laws,
         "parties": sorted({m.group(0).strip() for m in KNOWN_COMPANIES.finditer(head)}),
         "other_parties": sorted({m.group(0).strip() for m in OTHER_COMPANIES.finditer(head)}),
+        "search_terms": [t for t, pattern in SEARCH_TERMS.items()
+                         if pattern.search(r["text"]) or pattern.search(r["summary"])],
         "summary_terms": {**count_terms(summary, TERMS + LAWS),
-                          **{m.group(0).lower(): 1 for m in KNOWN_COMPANIES.finditer(r["summary"])}},
+                          **{m.group(0).lower(): 1 for m in KNOWN_COMPANIES.finditer(r["summary"])},
+                          **({"subsidie": 1} if "subsidie" in summary and ENERGY_SUBSIDY.search(summary) else {})},
         "text_terms": count_terms(low, TERMS),
         "energy_words": len(ENERGY_WORDS.findall(low)),
         "rental": bool(RENTAL.search(summary)),
@@ -188,10 +220,12 @@ def signals(r):
 def relevance(sig):
     """Geeft (reden, toelichting) als een uitspraak relevant is, anders None.
     - wet: de tekst verwijst naar energiewetgeving;
-    - samenvatting: de samenvatting noemt een energiebegrip of energiebedrijf;
+    - samenvatting: de samenvatting noemt een energiebegrip of energiebedrijf (of subsidie, als het over energie gaat);
+    - zoekwoord: de tekst noemt een zoekwoord van Wintervlam (BESS, CCS, gasopslag, SDE enz.) en noemt ook energie
+      (zodat "CCS" of "SDE" als afkorting van een bedrijfsnaam niet meetelt);
     - partij: een energiebedrijf is partij en de zaak gaat over energie (de tekst noemt energie vaker dan terloops);
     - tekst: de tekst noemt vijf keer of vaker een kernbegrip, en het is geen huur- of VvE-zaak.
-    Partij en tekst tellen niet in insolventie-, arbeids- en familiezaken."""
+    Zoekwoord, partij en tekst tellen niet in insolventie-, arbeids- en familiezaken."""
     if sig["hennep"]:
         return None
     if sig["laws"]:
@@ -200,6 +234,8 @@ def relevance(sig):
         return "samenvatting", ", ".join(list(sig["summary_terms"])[:3])
     if any(s.endswith(x) for s in sig["subject"] for x in NO_PARTY_SUBJECTS):
         return None
+    if sig["search_terms"] and (sig["energy_words"] or sig["text_terms"]):
+        return "zoekwoord", ", ".join(sig["search_terms"][:3])
     about_energy = sig["energy_words"] >= 3
     if about_energy and sig["parties"]:
         return "partij", sig["parties"][0]
@@ -295,6 +331,41 @@ def archive_year(year, on_month=None):
     return data
 
 
+def rescan_year(year, on_month=None):
+    """Doorzoekt een jaar opnieuw met de huidige selectie en voegt uitspraken toe die er nog niet in staan.
+    Nodig als de selectie ruimer is gemaakt; bestaande uitspraken blijven staan. Welke maanden al opnieuw
+    zijn doorzocht, staat in "herzocht" (hervat waar het gebleven was; leegmaken voor een volgende keer)."""
+    data = load_year(year)
+    done = data.setdefault("herzocht", [])
+    today = date.today()
+    for month in range(1, 13):
+        key = f"{year}-{month:02d}"
+        if key in done or date(year, month, 1) > today:
+            continue
+        end = (date(year + month // 12, month % 12 + 1, 1) - timedelta(days=1)).isoformat()
+        entries = search(date=(f"{key}-01", end))
+        t0, found = time.time(), 0
+        known = {i["url"] for i in data["items"]}
+        for e in entries:
+            try:
+                item, _ = check(e["ecli"], None)
+            except Exception as ex:
+                data["mislukt"].append(e["ecli"])
+                print(f"  FOUT {e['ecli']}: {type(ex).__name__}: {ex}", flush=True)
+                continue
+            if item and item["url"] not in known:
+                data["items"].append(item)
+                known.add(item["url"])
+                found += 1
+                print(f"  nieuw: {e['ecli']} ({item['grond']}: {item['toelichting']})", flush=True)
+        done.append(key)
+        save_year(data)
+        print(f"{key}: {len(entries)} uitspraken opnieuw bekeken, {found} nieuw relevant ({time.time() - t0:.0f}s)", flush=True)
+        if on_month:
+            on_month(key)
+    return data
+
+
 def retry_failed(year):
     data = load_year(year)
     todo, data["mislukt"] = data["mislukt"], []
@@ -345,6 +416,8 @@ def update(now=None):
     today = now[:10]
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     ledger = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else {}
+    if state.get("selectie") != SELECTION:
+        ledger = {}  # selectie gewijzigd: wat eerder is gecontroleerd, opnieuw beoordelen
     since = state.get("gewijzigd_sinds") or (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%S")
     query_from = (datetime.fromisoformat(since) - OVERLAP).strftime("%Y-%m-%dT%H:%M:%S")
     sweep_from = (date.fromisoformat(today) - timedelta(days=SWEEP_DAYS)).isoformat()
@@ -393,8 +466,8 @@ def update(now=None):
     ARCHIVE.mkdir(parents=True, exist_ok=True)
     LEDGER.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in ledger.items()) + "\n}\n",
                       encoding="utf-8")
-    STATE.write_text(json.dumps({"gewijzigd_sinds": last, "mislukt": sorted(set(failed))[:500]}, indent=1) + "\n",
-                     encoding="utf-8")
+    STATE.write_text(json.dumps({"gewijzigd_sinds": last, "selectie": SELECTION, "mislukt": sorted(set(failed))[:500]},
+                                indent=1) + "\n", encoding="utf-8")
     rest = len(todo) - len(entries)
     return (f"  {len(entries)} civiele uitspraken gecontroleerd ({len(found)} gevonden, {rest} voor de volgende run), "
             f"{added} nieuw relevant, {removed} vervallen, {len(failed)} mislukt")
@@ -402,10 +475,11 @@ def update(now=None):
 
 if __name__ == "__main__":
     # python scripts/civiel.py archief 2025        (archief van één jaar opbouwen)
+    # python scripts/civiel.py herzoek 2025        (jaar opnieuw doorzoeken na een ruimere selectie)
     # python scripts/civiel.py herbeoordeel 2025   (selectie opnieuw toepassen op het archief)
     if len(sys.argv) >= 3 and sys.argv[1] == "herbeoordeel":
         reassess(int(sys.argv[2]))
-    elif len(sys.argv) >= 3 and sys.argv[1] == "archief":
+    elif len(sys.argv) >= 3 and sys.argv[1] in ("archief", "herzoek"):
         year = int(sys.argv[2])
         if not STATE.exists():  # vanaf nu houdt de dagelijkse run de nieuwe uitspraken bij
             ARCHIVE.mkdir(parents=True, exist_ok=True)
@@ -424,7 +498,7 @@ if __name__ == "__main__":
                                 subprocess.run(["git", "push", "-q"]).returncode == 0:
                             break
                         time.sleep(5)
-        archive_year(year, on_month=commit)
+        (rescan_year if sys.argv[1] == "herzoek" else archive_year)(year, on_month=commit)
         retry_failed(year)
         if commit:
             commit(f"{year} (herhaalde pogingen)")

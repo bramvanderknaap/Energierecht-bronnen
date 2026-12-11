@@ -1,7 +1,8 @@
 name: Archief civiele uitspraken opbouwen
 
 # Haalt per jaar alle civiele uitspraken op bij rechtspraak.nl en bewaart de relevante in data/civiel/.
-# Dit duurt ongeveer drie uur per jaar, omdat van elke uitspraak de volledige tekst wordt gelezen.
+# Dit duurt een tot drie uur per jaar, omdat van elke uitspraak de volledige tekst wordt gelezen.
+# Modus "herzoek" doorzoekt bestaande jaren opnieuw, nadat de selectie ruimer is gemaakt (nieuwe wetten of zoekwoorden).
 # De jaren lopen na elkaar, zodat rechtspraak.nl maar één verzoek tegelijk krijgt.
 on:
   workflow_dispatch:
@@ -9,6 +10,9 @@ on:
       jaren:
         description: "Jaren, bijvoorbeeld [2018, 2017]"
         default: "[2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019]"
+      modus:
+        description: "archief (nieuwe jaren opbouwen) of herzoek (bestaande jaren opnieuw doorzoeken na een ruimere selectie)"
+        default: "archief"
 
 permissions:
   contents: write
@@ -32,7 +36,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Uitspraken ${{ matrix.jaar }} doorzoeken
+        env:
+          MODUS: ${{ inputs.modus || 'archief' }}
+          JAAR: ${{ matrix.jaar }}
         run: |
+          case "$MODUS" in archief|herzoek) ;; *) echo "Onbekende modus: $MODUS"; exit 1 ;; esac
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python scripts/civiel.py archief ${{ matrix.jaar }} --commit
+          python scripts/civiel.py "$MODUS" "$JAAR" --commit
