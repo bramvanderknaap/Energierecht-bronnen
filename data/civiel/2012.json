@@ -3,10 +3,77 @@
  "maanden": [
   "2012-01",
   "2012-02",
-  "2012-03"
+  "2012-03",
+  "2012-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: De bevindingen van de Nederlandse Mededingingsautoriteit (NMa) houden in dat de vennootschap jarenlang een beleid heeft gevoerd dat erop… (ECLI:NL:GHAMS:2012:BW6048)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2012:BW6048",
+   "date": "2012-04-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De bevindingen van de Nederlandse Mededingingsautoriteit (NMa) houden in dat de vennootschap jarenlang een beleid heeft gevoerd dat erop gericht was om geen eindafrekening te verzenden aan (voormalige) klanten aan wie zij volgens die eindafrekening nog geld verschuldigd was en dat dit beleid mede werd uitgevoerd door “directieleden” van de vennootschap. Deze handelwijze doet ernstig twijfelen aan ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Arnhem: Aanbestedingszaak. De vraag die thans voor ligt is of TenneT al dan niet terecht heeft geconcludeerd dat Mikronika op basis van de door… (ECLI:NL:RBARN:2012:BW5490)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW5490",
+   "date": "2012-04-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbestedingszaak. De vraag die thans voor ligt is of TenneT al dan niet terecht heeft geconcludeerd dat Mikronika op basis van de door haar aangeleverde informatie niet is toegelaten tot de erkenningsregeling (en daarmee dus niet is geplaatst op de shortlist). Het toelaten tot een erkenningsregeling kan niet gelijk gesteld worden aan een beslissing tot het voorlopig gunnen van een opdracht aan ee",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "tennet"
+  },
+  {
+   "title": "Rechtbank Arnhem: Geschil over de nakoming van ee nprovisieregeling in een overeenkomst m.b.t. te plaatsen windmolens. Bewijsopdrachten aan eiser, die zich… (ECLI:NL:RBARN:2012:BW3666)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW3666",
+   "date": "2012-04-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over de nakoming van ee nprovisieregeling in een overeenkomst m.b.t. te plaatsen windmolens. Bewijsopdrachten aan eiser, die zich beroept op toerekenbare tekortkoming in de nakoming van de (provisieregeling in de) overeenkomst.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Zutphen: Energielevering na einde overeenkomst. Vordering is afgewezen, er is onvoldoende gesteld om aan te nemen dat sprake is van… (ECLI:NL:RBZUT:2012:BW9378)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2012:BW9378",
+   "date": "2012-04-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energielevering na einde overeenkomst. Vordering is afgewezen, er is onvoldoende gesteld om aan te nemen dat sprake is van ongerechtvaardigde verrijking.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Groningen: Essent reageert voorafgaand aan de procedure niet op bezwaar tegen hoogte van de bijkomende kosten. In de dagvaarding worden deze wel… (ECLI:NL:RBGRO:2012:BW2299)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGRO:2012:BW2299",
+   "date": "2012-04-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Essent reageert voorafgaand aan de procedure niet op bezwaar tegen hoogte van de bijkomende kosten. In de dagvaarding worden deze wel verlaagd. Reden om de buitengerechtelijke kosten af te wijzen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "essent"
+  },
+  {
+   "title": "Rechtbank Zutphen: Een lasthebber die in rechte optreedt ten behoeve van een ander (de lastgever), is niet verplicht in de dagvaarding of anderszins te… (ECLI:NL:RBZUT:2012:BW0702)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2012:BW0702",
+   "date": "2012-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een lasthebber die in rechte optreedt ten behoeve van een ander (de lastgever), is niet verplicht in de dagvaarding of anderszins te vermelden dat hij ter behartiging van de belangen van een ander optreedt. Pas wanneer het verweer van de wederpartij daartoe aanleiding geeft, zal de lasthebber moeten stellen en zonodig bewijzen dat hij uit hoofde van lastgeving bevoegd is op eigen naam ten behoeve ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "levering van gas (9x)"
+  },
   {
    "title": "Rechtbank Roermond: Manipulatie van de elektriciteitsmeter, contractant aansprakelijk voor schade (ECLI:NL:RBROE:2012:BV7443)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROE:2012:BV7443",
