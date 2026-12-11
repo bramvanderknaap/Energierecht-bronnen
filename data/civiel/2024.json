@@ -1887,6 +1887,17 @@
    "toelichting": "energieleverancier, netbeheerder"
   },
   {
+   "title": "Gerechtshof Den Haag: Afsluiting van water van gezinnen met minderjarige kinderen wegens wanbetaling; onrechtmatig handelen Staat en drinkwaterbedrijven Dunea en… (ECLI:NL:GHDHA:2024:363)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:363",
+   "date": "2024-03-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting van water van gezinnen met minderjarige kinderen wegens wanbetaling; onrechtmatig handelen Staat en drinkwaterbedrijven Dunea en PWN door niet al het redelijkerwijs mogelijke te doen om te voorkomen dat minderjarige kinderen in een situatie terechtkomen waarin zij niet voldoende toegang hebben tot drinkwater (conform WHO-normen)",
+   "source": "civiel",
+   "first_seen": "2024-03-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Kort geding; vordering tot intrekking bezwaar bij de bestuursrechter. Eiseres is ontvankelijk bij de civiele voorzieningenrechter.… (ECLI:NL:RBNHO:2024:2627)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:2627",
    "date": "2024-03-18T00:00:00+00:00",
@@ -2439,6 +2450,7 @@
  ],
  "herzocht": [
   "2024-01",
-  "2024-02"
+  "2024-02",
+  "2024-03"
  ]
 }
