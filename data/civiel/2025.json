@@ -1568,6 +1568,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Amsterdam: Waternet - uitdraai administratie van door of namens gedaagde verrichte betalingen onvoldoende voor vaststelling dat sprake is van een… (ECLI:NL:RBAMS:2025:3237)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:3237",
+   "date": "2025-05-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waternet - uitdraai administratie van door of namens gedaagde verrichte betalingen onvoldoende voor vaststelling dat sprake is van een overeenkomst tussen partijen",
+   "source": "civiel",
+   "first_seen": "2025-05-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Eiser was energieleverancier van gedaagde, die een [.] in Utrecht exploiteerde. In deze procedure vordert eiser van gedaagde de betaling… (ECLI:NL:RBMNE:2025:2255)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2025:2255",
    "date": "2025-05-14T00:00:00+00:00",
@@ -2595,6 +2606,7 @@
   "2025-01",
   "2025-02",
   "2025-03",
-  "2025-04"
+  "2025-04",
+  "2025-05"
  ]
 }
