@@ -10,10 +10,55 @@
   "2013-07",
   "2013-08",
   "2013-09",
-  "2013-10"
+  "2013-10",
+  "2013-11"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Voorafgaand aan het in de grond slaan van stalen damwanden is een Klic-melding gedaan, waarna Liander een tekening heeft toegezonden waarop… (ECLI:NL:GHAMS:2013:4170)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:4170",
+   "date": "2013-11-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voorafgaand aan het in de grond slaan van stalen damwanden is een Klic-melding gedaan, waarna Liander een tekening heeft toegezonden waarop de later beschadigde gasleiding was ingetekend. Bij voldoende nauwkeurige bestudering van de tekening had - zo oordeelt het hof voorshands - de grondroerder moeten constateren dat hij de gasleiding zou beschadigen. Partijen mogen zich hierover nog uitlaten.",
+   "source": "civiel",
+   "first_seen": "2013-11-27T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "liander"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Vordering om de aanleg van leidingen in/door een aan de wederpartij toebehorend perceel te dulden. Beroep op een in een brief vervat… (ECLI:NL:GHARL:2013:8725)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:8725",
+   "date": "2013-11-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering om de aanleg van leidingen in/door een aan de wederpartij toebehorend perceel te dulden. Beroep op een in een brief vervat aanbod, op opstalrecht en op art. 23 Elektriciteitswet 1998. Hof: Haviltex, eiseres had zich van de bedoeling van de brief moeten vergewissen. Het recht van opstal komt aan een ander dan eiseres toe. Art. 23 Elektriciteitswet 1998 is tot de netbeheerder gericht.",
+   "source": "civiel",
+   "first_seen": "2013-11-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Leidingschade ontstaan bij werkzaamheden met een kraan vanaf een ponton, die aan de wal was aangemeerd. De regeling van de aanvaring is van… (ECLI:NL:GHARL:2013:8714)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:8714",
+   "date": "2013-11-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leidingschade ontstaan bij werkzaamheden met een kraan vanaf een ponton, die aan de wal was aangemeerd. De regeling van de aanvaring is van toepassing, nu de schade is toegebracht door een schip op het water. Daarmee is de schade toegebracht \"in de maritieme sfeer\". Dat betekent onder meer dat de korte verjaringstermijn van twee jaren geldt. De verjaringstermijn is gestuit. Het beroep op rechtsver",
+   "source": "civiel",
+   "first_seen": "2013-11-18T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Enexis"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Eiser stelt gemeente en/of de provincie ex o.d. aansprakelijk wegens: - het niet kunnen exploiteren van windturbines; hetgeen hem volgens… (ECLI:NL:RBNHO:2013:12971)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2013:12971",
+   "date": "2013-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiser stelt gemeente en/of de provincie ex o.d. aansprakelijk wegens: - het niet kunnen exploiteren van windturbines; hetgeen hem volgens eiser was beloofd, en - het te lang laten voortduren (en vervolgens toch afblazen) van het Wieringerrandmeerplan, waarvoor eiser investeringen had gedaan. De vorderingen worden afgewezen. Eiser had tot voor kort nooit een vergunning voor het plaatsen van een win",
+   "source": "civiel",
+   "first_seen": "2014-01-03T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windturbine"
+  },
   {
    "title": "Gerechtshof Amsterdam: Verzoek Van Westen met onmiddellijke ingang te ontheffen als bestuurder van Greenchoice, een ander te benoemen tot bestuurder van… (ECLI:NL:GHAMS:2013:3385)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:3385",
