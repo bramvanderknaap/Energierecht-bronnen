@@ -5,10 +5,121 @@
   "2012-02",
   "2012-03",
   "2012-04",
-  "2012-05"
+  "2012-05",
+  "2012-06"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Uitleg algemene voorwaarden; contractuele verplichting tot stellen van zekerheid in leveringsvoorwaarden; ontbinding; schadevergoeding (ECLI:NL:RBROT:2012:BX1273)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BX1273",
+   "date": "2012-06-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg algemene voorwaarden; contractuele verplichting tot stellen van zekerheid in leveringsvoorwaarden; ontbinding; schadevergoeding.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Dit vonnis telt 76 bladzijden. Vonnis in een uitstotings- en aansprakelijkheidszaak aangaande een vastgelopen joint venture. Zeer beknopt… (ECLI:NL:RBROT:2012:BW8951)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW8951",
+   "date": "2012-06-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Dit vonnis telt 76 bladzijden. Vonnis in een uitstotings- en aansprakelijkheidszaak aangaande een vastgelopen joint venture. Zeer beknopt weergegeven verwijten eisers gedaagden dat zij de joint venture hebben doen mislukken door geen uitvoering te geven aan de gemaakte afspraken over de innovatieve projectontwikkeling en door iedere besluitvorming in de BV te blokkeren. Daartegenover stellen gedaa",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Verstek. De door eiser gevorderde ‘kosten afsluiten in het pand’ zullen echter worden afgewezen, omdat dit kosten zijn die zien op de… (ECLI:NL:RBALK:2012:BX6346)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BX6346",
+   "date": "2012-06-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verstek. De door eiser gevorderde ‘kosten afsluiten in het pand’ zullen echter worden afgewezen, omdat dit kosten zijn die zien op de mogelijke executie van het vonnis, van welke kosten de verschuldigdheid nog niet vast staat. Zie ook LJN:BX6345, LJN:BX6350",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Gedaagde is niet verschenen op de comparitie. De door eiser gevorderde ‘kosten afsluiten in het pand’ zullen echter worden afgewezen, omdat… (ECLI:NL:RBALK:2012:BX6345)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BX6345",
+   "date": "2012-06-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde is niet verschenen op de comparitie. De door eiser gevorderde ‘kosten afsluiten in het pand’ zullen echter worden afgewezen, omdat dit kosten zijn die zien op de mogelijke executie van het vonnis, van welke kosten de verschuldigdheid nog niet vast staat. Zie ook LJN:BX6346, LJN:BX6350",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Gedaagde is verschenen op de comparitie maar heeft geen rechtens relevant verweer gevoerd. De door eiser gevorderde ‘kosten afsluiten in… (ECLI:NL:RBALK:2012:BX6350)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BX6350",
+   "date": "2012-06-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde is verschenen op de comparitie maar heeft geen rechtens relevant verweer gevoerd. De door eiser gevorderde ‘kosten afsluiten in het pand’ zullen echter worden afgewezen, omdat dit kosten zijn die zien op de mogelijke executie van het vonnis, van welke kosten de verschuldigdheid nog niet vast staat. Zie ook LJN:BX6345, LJN:BX6346",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Aanspraak op zekerheidstelling ogv algemene voorwaarden? Onzorgvuldig handelen leidt tot gerechtvaardigde ontbinding door wederpartij (ECLI:NL:RBROT:2012:BW9058)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW9058",
+   "date": "2012-06-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanspraak op zekerheidstelling ogv algemene voorwaarden? Onzorgvuldig handelen leidt tot gerechtvaardigde ontbinding door wederpartij.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Rechtbank Arnhem: Vraag of gedaagde met Oxxio één of twee overeenkomsten tot levering van elektriciteit is overeengekomen. Het antwoord luidt: één. Geen… (ECLI:NL:RBARN:2012:BW9900)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW9900",
+   "date": "2012-06-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag of gedaagde met Oxxio één of twee overeenkomsten tot levering van elektriciteit is overeengekomen. Het antwoord luidt: één. Geen sprake van onverschuldigde betaling of ongerechtvaardigde verrijking. Vordreing tot betaling van openstaande facturen toegewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "informatiecode"
+  },
+  {
+   "title": "Rechtbank Arnhem: Verzetzaak. Melkveehouder vordert verklaring voor recht dat Liander jegens hem toerekenbaar is tekortgeschoten in de levering van… (ECLI:NL:RBARN:2012:BW9365)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW9365",
+   "date": "2012-06-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzetzaak. Melkveehouder vordert verklaring voor recht dat Liander jegens hem toerekenbaar is tekortgeschoten in de levering van elektriciteit met voldoende spanning en vergoeding van zijn schade. Hij stelt schade te hebben geleden doordat de installatie niet van netaarding was voorzien. De rechtbank oordeelt na uitleg van de overeenkomst dat de melkveehouder er niet vanuit mocht gaan dat het doo",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van elektriciteit, liander"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Gerechtvaardigd beroep op zekerheidstelling ogv algemene voorwaarden? Onzorgvuldig handelen leidt tot gerechtvaardigd beroep op ontbinding… (ECLI:NL:RBROT:2012:BW8534)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW8534",
+   "date": "2012-06-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gerechtvaardigd beroep op zekerheidstelling ogv algemene voorwaarden? Onzorgvuldig handelen leidt tot gerechtvaardigd beroep op ontbinding door wederpartij.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Uitspraak Ondernemingskamer d.d. 5 juni 2012; Global Power Services B .V. c.s. / Koen Dirven B.V. e.a (ECLI:NL:GHAMS:2012:BX0371)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2012:BX0371",
+   "date": "2012-06-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitspraak Ondernemingskamer d.d. 5 juni 2012; Global Power Services B .V. c.s. / Koen Dirven B.V. e.a.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ABSOLAR B.V."
+  },
   {
    "title": "Rechtbank Arnhem: Incidentele vordering tot afgave van/inzage in documenten (artikel 843a Rv.). Voldoende aannemelijk dat niet méér stukken voorhanden zijn… (ECLI:NL:RBARN:2012:BW7444)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW7444",
