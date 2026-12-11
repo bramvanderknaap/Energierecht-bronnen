@@ -226,6 +226,28 @@
    "toelichting": "windmolen"
   },
   {
+   "title": "Rechtbank Gelderland: Geen overeenkomst van opdracht ex art. 7:400 BW tussen partijen tot stand gekomen t.b.v. aanvraag subsidie (ECLI:NL:RBGEL:2025:11675)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:11675",
+   "date": "2025-12-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen overeenkomst van opdracht ex art. 7:400 BW tussen partijen tot stand gekomen t.b.v. aanvraag subsidie",
+   "source": "civiel",
+   "first_seen": "2026-01-27T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Centraal in deze zaak staat de berekening van de schade die Groen Gas heeft geleden doordat haar bedrijf als gevolg van de beschadiging van… (ECLI:NL:GHARL:2025:7696)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:7696",
+   "date": "2025-12-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Centraal in deze zaak staat de berekening van de schade die Groen Gas heeft geleden doordat haar bedrijf als gevolg van de beschadiging van de 50 kilovolt (kV) elektriciteitskabel enige tijd heeft stilgelegen. Vaststaat dat de beschadiging het gevolg is van de werkzaamheden die Altenburg in opdracht van HoSt heeft verricht. In de vrijwaringszaak gaat het om de vraag wie in de onderlinge verhouding",
+   "source": "civiel",
+   "first_seen": "2025-12-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Overijssel: Vordering betaling openstaande facturen. Vordering wordt toegewezen (ECLI:NL:RBOVE:2025:6845)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2025:6845",
    "date": "2025-11-25T00:00:00+00:00",
@@ -2646,6 +2668,7 @@
   "2025-08",
   "2025-09",
   "2025-10",
-  "2025-11"
+  "2025-11",
+  "2025-12"
  ]
 }
