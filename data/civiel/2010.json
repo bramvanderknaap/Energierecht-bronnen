@@ -1,0 +1,86 @@
+{
+ "jaar": 2010,
+ "maanden": [
+  "2010-01"
+ ],
+ "mislukt": [],
+ "items": [
+  {
+   "title": "Rechtbank Maastricht: Vordering tot betaling onbetaald gelaten tussentijdse eindafrekening wordt toegelaten, ondanks het feit dat deze eindafrekening was… (ECLI:NL:RBMAA:2010:BL1499)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL1499",
+   "date": "2010-01-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling onbetaald gelaten tussentijdse eindafrekening wordt toegelaten, ondanks het feit dat deze eindafrekening was gebaseerd op \"kennelijk onjuiste\" meterstanden die de netbeheerder had opgegeven. Oxxio was op grond van de algemene voorwaarden bevoegd uit de gaan van geschatte meterstanden. Verstappen heeft nagelaten de juiste meterstanden door te geven. Zonder de juiste meterstan",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder, oxxio"
+  },
+  {
+   "title": "Rechtbank 's-Gravenhage: Aanbesteding. Gedaagde dient inschrijving van eisers te (her)beoordelen omdat niet is gebleken dat een ongeldige inschrijving is gedaan.… (ECLI:NL:RBSGR:2010:BL1919)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2010:BL1919",
+   "date": "2010-01-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding. Gedaagde dient inschrijving van eisers te (her)beoordelen omdat niet is gebleken dat een ongeldige inschrijving is gedaan. Transparantiebeginsel. Tegenstrijdigheid in aanbestedingsdocumenten.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Main Energie"
+  },
+  {
+   "title": "Rechtbank Leeuwarden: Bouw van afvaloven te Harlingen. Vordering van stichting Afvaloven Nee en omwonenden tot het opleggen van een bouwstop afgewezen (ECLI:NL:RBLEE:2010:BL0396)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2010:BL0396",
+   "date": "2010-01-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bouw van afvaloven te Harlingen. Vordering van stichting Afvaloven Nee en omwonenden tot het opleggen van een bouwstop afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "RESTSTOFFENENERGIECENTRALE B.V."
+  },
+  {
+   "title": "Rechtbank Maastricht: Ten tijde van levering hadden partijen geen overeenkomst. Een vordering gebaseerd op \"ongerechtvaardigde verrijking\" of \"onverschuldigde… (ECLI:NL:RBMAA:2010:BL1966)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL1966",
+   "date": "2010-01-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ten tijde van levering hadden partijen geen overeenkomst. Een vordering gebaseerd op \"ongerechtvaardigde verrijking\" of \"onverschuldigde betaling\" wordt eveneens niet aangenomen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "OXXIO"
+  },
+  {
+   "title": "Rechtbank Maastricht: Vordering wegens niet-betaalde eindafrekening geleverde nutsvoorzieningen en bijkomende diensten. Gedaagde voert verweer tegen de… (ECLI:NL:RBMAA:2010:BK8401)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BK8401",
+   "date": "2010-01-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering wegens niet-betaalde eindafrekening geleverde nutsvoorzieningen en bijkomende diensten. Gedaagde voert verweer tegen de eindafrekening omdat de meterstanden onjuist zijn. Essent voert aan dat aan de eindafrekening de meterstanden zoals doorgegeven door de netwerkbeheerder ten grondslag hebben gelegen. Gedaagde dient zich volgens Essent voor verrekening van het verschil tot de nieuwe ener",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, essent"
+  },
+  {
+   "title": "Rechtbank Middelburg: \"Algemene voorwaarden energiebedrijf. Boete van € 50,-- per afgenomen product bij voortijdige beëindiging van contract. Onredelijk… (ECLI:NL:RBMID:2010:BL7332)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2010:BL7332",
+   "date": "2010-01-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "\"Algemene voorwaarden energiebedrijf. Boete van € 50,-- per afgenomen product bij voortijdige beëindiging van contract. Onredelijk bezwarend beding. \"Blauwe\" lijst.\"",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiebedrijf"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Overeenkomst tot levering van energie. Vordering uit onverschuldigde betaling door afnemer ter zake door energieleverancier in rekening… (ECLI:NL:RBROT:2010:BL1779)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BL1779",
+   "date": "2010-01-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van energie. Vordering uit onverschuldigde betaling door afnemer ter zake door energieleverancier in rekening gebrachte naheffing wegens fraude met de meter. In het licht van concrete betwisting heeft afnemer de vordering onvoldoende onderbouwd.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "meetcode"
+  }
+ ]
+}
