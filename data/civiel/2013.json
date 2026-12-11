@@ -11,10 +11,77 @@
   "2013-08",
   "2013-09",
   "2013-10",
-  "2013-11"
+  "2013-11",
+  "2013-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Gelderland: Als gevolg van montagefout van medewerker van Liander heeft zich in de laagspanningsinstallatie een overspanningssituatie voorgedaan… (ECLI:NL:RBGEL:2013:5967)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2013:5967",
+   "date": "2013-12-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Als gevolg van montagefout van medewerker van Liander heeft zich in de laagspanningsinstallatie een overspanningssituatie voorgedaan waardoor eigenaar en huurder van een bedrijfspand schade hebben geleden. Liander heeft onder verwijzing naar exoneratieclausule in algemene voorwaarden schade gedeeltelijk vergoed. Eigenaar en huurder vorderen betaling van de resterende schade. Liander heeft aan haar",
+   "source": "civiel",
+   "first_seen": "2013-12-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet, informatiecode"
+  },
+  {
+   "title": "Rechtbank Den Haag: Niet ontvankelijkheid: vordering van energiemaatschappijen strekkende tot een verklaring voor recht dat artikel XII A en artikel 36 Wbm… (ECLI:NL:RBDHA:2013:19337)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2013:19337",
+   "date": "2013-12-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Niet ontvankelijkheid: vordering van energiemaatschappijen strekkende tot een verklaring voor recht dat artikel XII A en artikel 36 Wbm voor zover deze artikelen leiden tot belastingheffing op de invoer en uitslag van kolen die worden gebruikt voor het opwekken van elektriciteit, dan wel de tot 1 januari 2013 bestaande vrijstelling van belasting op dergelijk gebruik van kolen intrekken, in strijd ",
+   "source": "civiel",
+   "first_seen": "2014-04-15T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "E.ON"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Aanbesteding van een raamovereenkomst voor de levering van moffen voor het koppelen van elektriciteitskabels. Verliezende inschrijver… (ECLI:NL:GHDHA:2013:5247)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:5247",
+   "date": "2013-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding van een raamovereenkomst voor de levering van moffen voor het koppelen van elektriciteitskabels. Verliezende inschrijver vordert een verbod tot uitvoering van de overeenkomst.",
+   "source": "civiel",
+   "first_seen": "2014-03-10T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Uitleg van overeenkomst tussen twee professionele partijen. Maatstaf uitleg overeenkomst als beide partijen zich op het standpunt stellen… (ECLI:NL:GHDHA:2013:4790)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2013:4790",
+   "date": "2013-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg van overeenkomst tussen twee professionele partijen. Maatstaf uitleg overeenkomst als beide partijen zich op het standpunt stellen dat de schriftelijke tekst prevaleert. Verkoop van olie- en gasvelden in de Noordzee. ‘Entire agreement’ clausule.",
+   "source": "civiel",
+   "first_seen": "2013-12-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geschil tussen een regionale netbeheerder en een energieleverancier die de tussen hen bestaande overeenkomst niet op schrift hebben… (ECLI:NL:RBROT:2013:10236)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2013:10236",
+   "date": "2013-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil tussen een regionale netbeheerder en een energieleverancier die de tussen hen bestaande overeenkomst niet op schrift hebben gesteld. Zij hanteren een eigen versie van het leveranciersmodel, dat inhoudt dat de consument de transportkosten aan de energieleverancier betaalt en dat de energieleverancier de transportkosten achteraf aan de netbeheerder vergoedt. De netbeheerder vordert betaling ",
+   "source": "civiel",
+   "first_seen": "2013-12-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Aansluitkosten windmolenpark. Formele rechtskracht uitspraak CBB. Geslaagd beroep op rechtsdwaling (ECLI:NL:GHSHE:2013:5973)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2013:5973",
+   "date": "2013-12-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansluitkosten windmolenpark. Formele rechtskracht uitspraak CBB. Geslaagd beroep op rechtsdwaling.",
+   "source": "civiel",
+   "first_seen": "2013-12-10T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
   {
    "title": "Gerechtshof Amsterdam: Voorafgaand aan het in de grond slaan van stalen damwanden is een Klic-melding gedaan, waarna Liander een tekening heeft toegezonden waarop… (ECLI:NL:GHAMS:2013:4170)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:4170",
