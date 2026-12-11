@@ -391,6 +391,28 @@
    "toelichting": "liander"
   },
   {
+   "title": "Gerechtshof Den Haag: Disclaimer: The translation of this judgment on appeal is solely intended to provide information. The text of the translation is an… (ECLI:NL:GHDHA:2024:2100)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:2100",
+   "date": "2024-11-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Disclaimer: The translation of this judgment on appeal is solely intended to provide information. The text of the translation is an unofficial translation. Liability cannot be claimed for possible errors and/or omissions in this translation. The Dutch text of the judgment is the only authentic and formal text (ECLI-number: ECLI:NL:GHDHA:2024:2099)",
+   "source": "civiel",
+   "first_seen": "2024-11-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
+  },
+  {
+   "title": "Gerechtshof Den Haag: English version: ECLI:NL:GHDHA:2024:2100 Milieudefensie heeft gevorderd dat Shell verplicht is haar CO2-emissies in 2030 met 45% te… (ECLI:NL:GHDHA:2024:2099)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:2099",
+   "date": "2024-11-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "English version: ECLI:NL:GHDHA:2024:2100 Milieudefensie heeft gevorderd dat Shell verplicht is haar CO2-emissies in 2030 met 45% te verminderen ten opzichte van het niveau van 2019. Milieudefensie stelt dat Shell onrechtmatig handelt als zij dat niet doet. Het hof heeft aan de hand van objectieve aanknopingspunten vastgesteld dat er een verplichting op Shell rust om gevaarlijke klimaatverandering ",
+   "source": "civiel",
+   "first_seen": "2024-11-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Onterechte opzegging energiecontracten. Toewijzing vordering tot schadevergoeding als gevolg daarvan (ECLI:NL:RBAMS:2024:6738)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2024:6738",
    "date": "2024-11-06T00:00:00+00:00",
@@ -2546,6 +2568,7 @@
   "2024-07",
   "2024-08",
   "2024-09",
-  "2024-10"
+  "2024-10",
+  "2024-11"
  ]
 }
