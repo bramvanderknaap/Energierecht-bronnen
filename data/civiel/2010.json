@@ -1,10 +1,110 @@
 {
  "jaar": 2010,
  "maanden": [
-  "2010-01"
+  "2010-01",
+  "2010-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Maastricht: Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg (ECLI:NL:RBMAA:2010:BL7687)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL7687",
+   "date": "2010-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Maastricht: Doorsneezaak over kosten energielevering aan ondernemer die voorschotnota's en/of afrekeningen onbetaald laat. Gedaagde schakelt wel… (ECLI:NL:RBMAA:2010:BL8626)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL8626",
+   "date": "2010-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Doorsneezaak over kosten energielevering aan ondernemer die voorschotnota's en/of afrekeningen onbetaald laat. Gedaagde schakelt wel advocaat in, doch deze volstaat met verweer in één ronde en laat zonder verder bericht mogelijkheid van dupliek onbenut. Energiecontract als zodanig niet betwist en hetzelfde geldt voor omvang en beloop van nota's en restantschuld (hoofdsom). Betalingsonmacht en ande",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energiecontract, energielevering"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Levering van gas en electra. Vergoeding op basis van leveringsovereenkomst op grond van verschuldigde betaling (ECLI:NL:GHLEE:2010:BL4472)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BL4472",
+   "date": "2010-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Levering van gas en electra. Vergoeding op basis van leveringsovereenkomst op grond van verschuldigde betaling.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Vordering van energieleverancier tot betaling van achterstallige termijnbedragen (ECLI:NL:GHLEE:2010:BL4480)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BL4480",
+   "date": "2010-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering van energieleverancier tot betaling van achterstallige termijnbedragen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Arnhem: Aanbestedingszaak. Kernvraag is of eiseres geldig ingeschreven? De strategische wijze van inschrijven op een relatief klein deel van de… (ECLI:NL:RBARN:2010:BL5214)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BL5214",
+   "date": "2010-02-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbestedingszaak. Kernvraag is of eiseres geldig ingeschreven? De strategische wijze van inschrijven op een relatief klein deel van de opdracht, waarvan een inschatting is gemaakt dat de diensten slechts beperkt geleverd hoeven te worden, kan onder deze omstandigheden en gelet op de in de Leidraad gestelde vereisten vooralsnog niet worden beschouwd als ontoelaatbaar, niet marktconform, irreëel of",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "alliander"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Uitleg borgstellingsovereenkomst energielevering tuinbouwbedrijf (ECLI:NL:GHSGR:2010:BL3165)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2010:BL3165",
+   "date": "2010-02-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg borgstellingsovereenkomst energielevering tuinbouwbedrijf.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank 's-Gravenhage: In verband met het voorkomen en verhinderen van de uitbereiding van nucleaire activiteiten door Iran hebben de ministers van Buitenlandse… (ECLI:NL:RBSGR:2010:BL1862)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2010:BL1862",
+   "date": "2010-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In verband met het voorkomen en verhinderen van de uitbereiding van nucleaire activiteiten door Iran hebben de ministers van Buitenlandse Zaken en van Onderwijs, Cultuur en Wetenschap, ter uitvoering van een resolutie van de Veiligheidsraad en een regeling van de Raad voor de Europese Unie de Wijziging Sanctieregeling Iran 2007 uitgevaardigd. Deze Wijziging Sanctieregeling verbiedt iedereen met de",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "kernenergie"
+  },
+  {
+   "title": "Rechtbank Arnhem: Geschil over niet functionerende windmolen. Nu herstel aan de tandwielkast heeft plaatsgevonden onder de eerste garantietermijn van vijf… (ECLI:NL:RBARN:2010:BP2659)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BP2659",
+   "date": "2010-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over niet functionerende windmolen. Nu herstel aan de tandwielkast heeft plaatsgevonden onder de eerste garantietermijn van vijf jaar is de garantie op de tandwielkast met ten minste één jaar verlengd. De tandwielkast dient dan ook op kosten van Vestas te worden hersteld.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Middelburg: Ook levering van gas en electriciteit aan een consument valt onder begrip consumentenkoop waarvoor de korte verjaringstermijn van twee… (ECLI:NL:RBMID:2010:BP2186)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2010:BP2186",
+   "date": "2010-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ook levering van gas en electriciteit aan een consument valt onder begrip consumentenkoop waarvoor de korte verjaringstermijn van twee geldt (art. 7:28 BW). Het feit dat de basisovereenkomst tot levering van de energie is gesloten vóór de wettelijke invoering van de korte verjaringstermijn doet daaraan niet af. Bepalend is het moment waarop de vordering opeisbaar wordt, zijnde aan het einde van he",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
   {
    "title": "Rechtbank Maastricht: Vordering tot betaling onbetaald gelaten tussentijdse eindafrekening wordt toegelaten, ondanks het feit dat deze eindafrekening was… (ECLI:NL:RBMAA:2010:BL1499)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL1499",
