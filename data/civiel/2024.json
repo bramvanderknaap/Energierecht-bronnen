@@ -468,6 +468,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Den Haag: Bouwzaak; verbouwing van een woonhuis. De prestaties van de aannemer voldoen niet aan de eisen van goed en deugdelijk werk. De… (ECLI:NL:RBDHA:2024:23756)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2024:23756",
+   "date": "2024-10-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bouwzaak; verbouwing van een woonhuis. De prestaties van de aannemer voldoen niet aan de eisen van goed en deugdelijk werk. De aannemingsovereenkomst is rechtsgeldig ontbonden. Ongedaanmaking over en weer geleverde prestaties.",
+   "source": "civiel",
+   "first_seen": "2025-08-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Overijssel: Consumentenovereenkomst. Ambtshalve toetsing. Levering van warmte. Eisende partij heeft niet voldaan aan de precontractuele… (ECLI:NL:RBOVE:2024:5791)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2024:5791",
    "date": "2024-10-29T00:00:00+00:00",
@@ -2534,6 +2545,7 @@
   "2024-06",
   "2024-07",
   "2024-08",
-  "2024-09"
+  "2024-09",
+  "2024-10"
  ]
 }
