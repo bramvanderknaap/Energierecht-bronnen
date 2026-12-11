@@ -41,6 +41,7 @@ LAWS = [
     "mijnbouwbesluit", "tijdelijke wet groningen", "besluit aanleg energie-infrastructuur",
     "wet voortgang energietransitie", "besluit leveringszekerheid", "regeling inzake tariefstructuren",
     "stimulering duurzame energie", "wet opslag duurzame energie", "wet weerbaarheid kritieke entiteiten", "wwke",
+    "drinkwaterwet",
 ]
 # Afkortingen van energiewetten. Ze tellen alleen direct na een artikelnummer ("art. 2 Wcw", "artikel 95a lid 1 E-wet"),
 # hoofdlettergevoelig, zodat bijvoorbeeld de Grondwet (Gw) of de Werkloosheidswet (WW) niet meetellen.
@@ -62,7 +63,7 @@ COMPANIES = [
     "nederlandse energie maatschappij", "agem", "gulf gas", "e.on", "rwe", "uniper", "tennet", "stedin",
     "liander", "alliander", "enexis", "westland infra", "coteq", "rendo", "gasunie", "gasterra",
     "energie beheer nederland", "nederlandse aardolie maatschappij", "ennatuurlijk", "eteck", "procent energie",
-    "energiecollectief", "inkoopcollectief",
+    "energiecollectief", "inkoopcollectief", "taqa", "ttep", "ebn",
 ]
 KNOWN_COMPANIES = re.compile(r"\b(" + "|".join(re.escape(c) for c in COMPANIES) + r")\b", re.I)
 # Andere bedrijfsnamen met energie, energy of solar erin tellen alleen als de tekst ook over energie gaat.
@@ -93,6 +94,21 @@ CORE = [
     "levering van energie", "energiecontract", "energieovereenkomst",
 ]
 CORE_THRESHOLD = 5
+# Zoekwoorden van Wintervlam (december 2026): één vermelding in de tekst of samenvatting is genoeg, net als bij een wet.
+# Afkortingen tellen alleen in hoofdletters en als heel woord.
+SEARCH_TERMS = {
+    "BESS": re.compile(r"\bBESS\b"),
+    "batterijopslag": re.compile(r"\bbatterij-?opslag|\bbattery (?:energy )?storage", re.I),
+    "CCS": re.compile(r"\bCCS\b"),
+    "CCUS": re.compile(r"\bCCUS\b"),
+    "CO2-opslag": re.compile(r"\bcarbon capture|\bco2-?opslag|\bopslag van co2\b", re.I),
+    "gasopslag": re.compile(r"\bgasopslag|\bgas storage", re.I),
+    "SDE": re.compile(r"\bSDE(?:\+|\b)"),
+    "maatwerksubsidie": re.compile(r"\bmaatwerksubsidie", re.I),
+}
+# "Subsidie" telt alleen als de samenvatting ook over energie gaat.
+ENERGY_SUBSIDY = re.compile(r"\b(energie\w*|elektriciteit\w*|aardgas\w*|zonnepane\w*|zonne-energie|windenergie|windpark\w*|"
+                            r"warmtepomp\w*|warmtenet\w*|waterstof\w*|biogas|groen gas|duurzame energie)\b")
 EXCLUDE = ["hennep", "cannabis", "growshop", "wietplant", "wietteelt", "wietkwekerij"]
 
 
@@ -188,8 +204,11 @@ def signals(r):
         "laws": laws,
         "parties": sorted({m.group(0).strip() for m in KNOWN_COMPANIES.finditer(head)}),
         "other_parties": sorted({m.group(0).strip() for m in OTHER_COMPANIES.finditer(head)}),
+        "search_terms": [t for t, pattern in SEARCH_TERMS.items()
+                         if pattern.search(r["text"]) or pattern.search(r["summary"])],
         "summary_terms": {**count_terms(summary, TERMS + LAWS),
-                          **{m.group(0).lower(): 1 for m in KNOWN_COMPANIES.finditer(r["summary"])}},
+                          **{m.group(0).lower(): 1 for m in KNOWN_COMPANIES.finditer(r["summary"])},
+                          **({"subsidie": 1} if "subsidie" in summary and ENERGY_SUBSIDY.search(summary) else {})},
         "text_terms": count_terms(low, TERMS),
         "energy_words": len(ENERGY_WORDS.findall(low)),
         "rental": bool(RENTAL.search(summary)),
@@ -200,7 +219,8 @@ def signals(r):
 def relevance(sig):
     """Geeft (reden, toelichting) als een uitspraak relevant is, anders None.
     - wet: de tekst verwijst naar energiewetgeving;
-    - samenvatting: de samenvatting noemt een energiebegrip of energiebedrijf;
+    - samenvatting: de samenvatting noemt een energiebegrip of energiebedrijf (of subsidie, als het over energie gaat);
+    - zoekwoord: de tekst noemt een zoekwoord van Wintervlam (BESS, CCS, gasopslag, SDE enz.);
     - partij: een energiebedrijf is partij en de zaak gaat over energie (de tekst noemt energie vaker dan terloops);
     - tekst: de tekst noemt vijf keer of vaker een kernbegrip, en het is geen huur- of VvE-zaak.
     Partij en tekst tellen niet in insolventie-, arbeids- en familiezaken."""
@@ -210,6 +230,8 @@ def relevance(sig):
         return "wet", ", ".join(sig["laws"][:3])
     if sig["summary_terms"]:
         return "samenvatting", ", ".join(list(sig["summary_terms"])[:3])
+    if sig["search_terms"]:
+        return "zoekwoord", ", ".join(sig["search_terms"][:3])
     if any(s.endswith(x) for s in sig["subject"] for x in NO_PARTY_SUBJECTS):
         return None
     about_energy = sig["energy_words"] >= 3
