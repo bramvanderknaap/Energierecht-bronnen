@@ -11,10 +11,77 @@
   "2012-08",
   "2012-09",
   "2012-10",
-  "2012-11"
+  "2012-11",
+  "2012-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: De overeenkomst mocht opgezegd worden met een opzegtermijn van 6 maanden (ECLI:NL:RBROT:2012:BY8333)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BY8333",
+   "date": "2012-12-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De overeenkomst mocht opgezegd worden met een opzegtermijn van 6 maanden.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Arnhem: Vordering tot betaling van een aantal facturen in verband met verrichte werkzaamheden (ECLI:NL:RBARN:2012:BY8439)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BY8439",
+   "date": "2012-12-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van een aantal facturen in verband met verrichte werkzaamheden.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "systeemcode"
+  },
+  {
+   "title": "Rechtbank Arnhem: Beroep op vernietigbaarheid wegens dwaling van overeenkomst tot levering van energie. Vernietiging op terechte gronden ingeroepen.… (ECLI:NL:RBARN:2012:BY9349)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BY9349",
+   "date": "2012-12-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep op vernietigbaarheid wegens dwaling van overeenkomst tot levering van energie. Vernietiging op terechte gronden ingeroepen. Vordering in conventie afgewezen, in reconventie alleen verklaring voor recht dat Plusenergy heeft gedwaald toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "meetcode"
+  },
+  {
+   "title": "Rechtbank Arnhem: Vraag of tijdig is geklaagd over gebreken aan windturbine nadat deze door gedaagde was gerenoveerd. Eiser moet bewijzen dat zijn… (ECLI:NL:RBARN:2012:BY7920)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BY7920",
+   "date": "2012-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag of tijdig is geklaagd over gebreken aan windturbine nadat deze door gedaagde was gerenoveerd. Eiser moet bewijzen dat zijn klachtbrief door gedaagde is ontvangen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "stimulering duurzame energie"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Overeenkomst tot levering van stroom tussen twee energiebedrijven. Totstandkoming van de overeenkomst en uitleg van de overeenkomst worden… (ECLI:NL:GHLEE:2012:BY6304)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2012:BY6304",
+   "date": "2012-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van stroom tussen twee energiebedrijven. Totstandkoming van de overeenkomst en uitleg van de overeenkomst worden beide in het licht van de wils-vertrouwensfeer geplaatst. Art. 3:35 BW.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Electrabel"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Beroep op bedrog bij totstandkoming overeenkomst slaagt (ECLI:NL:RBALK:2012:BZ6063)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BZ6063",
+   "date": "2012-12-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep op bedrog bij totstandkoming overeenkomst slaagt.",
+   "source": "civiel",
+   "first_seen": "2013-04-08T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
   {
    "title": "Rechtbank Amsterdam: Ook als ingevolge de WION onzorgvuldig is gegraven, wordt de vordering van Liander afgewezen. Er is namelijk sprake van eigen schuld, nu… (ECLI:NL:RBAMS:2012:BY7230)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2012:BY7230",
