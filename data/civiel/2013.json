@@ -9,10 +9,44 @@
   "2013-06",
   "2013-07",
   "2013-08",
-  "2013-09"
+  "2013-09",
+  "2013-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Amsterdam: Verzoek Van Westen met onmiddellijke ingang te ontheffen als bestuurder van Greenchoice, een ander te benoemen tot bestuurder van… (ECLI:NL:GHAMS:2013:3385)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:3385",
+   "date": "2013-10-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek Van Westen met onmiddellijke ingang te ontheffen als bestuurder van Greenchoice, een ander te benoemen tot bestuurder van Greenchoice en die nieuwe bestuurder de aanwijzing mee te geven om de overeenkomst tussen Greenchoice en Eneco van 31 januari 2013 zoveel als mogelijk ongedaan te maken, met veroordeling van Greenchoice in de kosten van het geding door Ondernemingskamer afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-10-18T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "greenchoice, eneco"
+  },
+  {
+   "title": "Rechtbank Gelderland: Zaak over kapotte hoofdas van windmolen; Vraag of gedaagde is tekortgeschoten in haar verplichtingen uit de \"Service en… (ECLI:NL:RBGEL:2013:6357)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2013:6357",
+   "date": "2013-10-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Zaak over kapotte hoofdas van windmolen; Vraag of gedaagde is tekortgeschoten in haar verplichtingen uit de \"Service en storingsonderhoudovereenkomst\". Vorderingen inzake 'blindstroom\" worden afgewezen Nadere aktewisseling.",
+   "source": "civiel",
+   "first_seen": "2014-01-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Proces-verbaal Ondernemingskamer d.d. 3 oktober 2013; ENERGIE CONCURRENT B.V. / GROENE ENERGIE ADMINISTRATIE B.V (ECLI:NL:GHAMS:2013:4752)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:4752",
+   "date": "2013-10-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Proces-verbaal Ondernemingskamer d.d. 3 oktober 2013; ENERGIE CONCURRENT B.V. / GROENE ENERGIE ADMINISTRATIE B.V.",
+   "source": "civiel",
+   "first_seen": "2013-12-23T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
   {
    "title": "Rechtbank Overijssel: Kanton. Kort geding. Huurovereenkomst met betrekking tot de woning is niet rechtsgeldig opgezegd. De opzegging waarmee de (potentiële)… (ECLI:NL:RBOVE:2013:2420)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2013:2420",
