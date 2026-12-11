@@ -1,46 +1,16 @@
-"""Tijdelijke controle: hoeveel civiele uitspraken komen erbij door de zoekwoorden van Wintervlam (december 2026)?"""
+"""Tijdelijke controle: waarom vallen deze uitspraken op een zoekwoord, en gaan ze over energie?"""
 import re, sys
 sys.path.insert(0, "scripts")
 import civiel
 
-NEW_COMPANIES = {"taqa", "ttep", "ebn"}
-
-
-def old(sig):
-    """De signalen zoals de selectie ze vóór deze wijziging zag."""
-    return {**sig,
-            "laws": [l for l in sig["laws"] if l != "drinkwaterwet"],
-            "search_terms": [],
-            "parties": [p for p in sig["parties"] if p.lower() not in NEW_COMPANIES],
-            "summary_terms": {k: v for k, v in sig["summary_terms"].items()
-                              if k != "subsidie" and k not in NEW_COMPANIES and k != "drinkwaterwet"}}
-
-
-def context(text, sig):
-    pats = [civiel.SEARCH_TERMS[t] for t in sig["search_terms"]] + [re.compile(r"drinkwaterwet|taqa|ttep|\bebn\b", re.I)]
-    for p in pats:
-        m = p.search(text)
-        if m:
-            return text[max(0, m.start() - 90):m.end() + 90]
-    return ""
-
-
-maand = sys.argv[1]
-y, m = map(int, maand.split("-"))
-van, tot = f"{maand}-01", f"{y + m // 12}-{m % 12 + 1:02d}-01"
-lijst = sorted({e["ecli"] for e in civiel.search(date=(van, tot))})
-print(f"== {maand}: {len(lijst)} civiele uitspraken", flush=True)
-nieuw = 0
-for ecli in lijst:
-    try:
-        r = civiel.fetch_ruling(ecli)
-    except Exception as ex:
-        print("  FOUT", ecli, ex)
-        continue
+for ecli in ["ECLI:NL:GHAMS:2025:2664", "ECLI:NL:RBMNE:2023:1043", "ECLI:NL:GHARL:2017:10443", "ECLI:NL:OGEAC:2017:220"]:
+    r = civiel.fetch_ruling(ecli)
     sig = civiel.signals(r)
-    met, zonder = civiel.relevance(sig), civiel.relevance(old(sig))
-    if met and not zonder:
-        nieuw += 1
-        print(f"  NIEUW {ecli} | {met[0]}: {met[1]} | {', '.join(sig['subject'])[:60]}\n"
-              f"     samenvatting: {r['summary'][:200]}\n     context: …{context(r['text'], sig)}…", flush=True)
-print(f"-- {maand}: {nieuw} uitspraken nieuw relevant", flush=True)
+    low = r["text"].lower()
+    print(f"== {ecli} | {', '.join(sig['subject'])}")
+    print(f"   energiewoorden: {sig['energy_words']} | text_terms: {sig['text_terms']} | subsidie: {low.count('subsidie')} | "
+          f"duurzame energie: {low.count('duurzame energie')} | lengte: {len(low)}")
+    for t in sig["search_terms"]:
+        for m in list(civiel.SEARCH_TERMS[t].finditer(r["text"]))[:6]:
+            print(f"   {t}: …{r['text'][max(0, m.start() - 70):m.end() + 50]}…")
+    print("   energie-context:", [m.group(0) for m in civiel.ENERGY_WORDS.finditer(low)][:15], flush=True)

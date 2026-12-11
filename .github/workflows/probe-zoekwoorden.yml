@@ -9,7 +9,7 @@ jobs:
       max-parallel: 1
       fail-fast: false
       matrix:
-        maand: ["2025-10", "2023-03", "2017-11"]
+        maand: ["x"]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
