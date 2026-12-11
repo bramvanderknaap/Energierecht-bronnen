@@ -190,6 +190,7 @@ h1{font-size:var(--h1);color:var(--teal);max-width:7em;margin-bottom:.32em}
 .foot-icon:hover{background:var(--white)}
 .foot-cols{display:grid;grid-template-columns:36fr 31fr 33fr;gap:32px;margin-top:clamp(40px,4vw,64px)}
 .foot-first{align-self:end}
+.foot .maker{margin:1.6em 0 0;font-size:.95rem;color:var(--teal)}
 .foot-col:last-child{margin-top:48px}
 .foot-col h2{font-family:var(--text);font-weight:700;font-size:1.1rem;letter-spacing:0;color:var(--white);margin:0 0 .9em}
 .foot p{margin:0 0 .8em}

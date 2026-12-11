@@ -1,6 +1,6 @@
 (async function () {
   "use strict";
-  const PAGE = 40;
+  const PAGE = 15;
   const TZ = "Europe/Amsterdam";
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
