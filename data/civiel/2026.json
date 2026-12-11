@@ -103,6 +103,17 @@
    "toelichting": "enexis"
   },
   {
+   "title": "Rechtbank Den Haag: Kort geding. Geschil over de vraag of een drinkwaterbedrijf een gekraakte woning moet aansluiten op het drinkwaternet (ECLI:NL:RBDHA:2026:33139)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:33139",
+   "date": "2026-11-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Geschil over de vraag of een drinkwaterbedrijf een gekraakte woning moet aansluiten op het drinkwaternet.",
+   "source": "civiel",
+   "first_seen": "2026-11-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Den Haag: Graafschade drinkwaterleiding. Boren met handbediende grondboor is mechanisch grondroeren (art. 1 WIBON). Geen graafmelding en geen… (ECLI:NL:RBDHA:2026:33455)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:33455",
    "date": "2026-11-06T00:00:00+00:00",
@@ -2181,6 +2192,7 @@
   "2026-07",
   "2026-08",
   "2026-09",
-  "2026-10"
+  "2026-10",
+  "2026-11"
  ]
 }
