@@ -864,6 +864,17 @@
    "toelichting": "energiecontract"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: art. 4 lid 1 Belemmeringenwet Privaatrecht-oud / verzoek vernietiging van de opgelegde gedoogplicht ten behoeve van de aanleg van een… (ECLI:NL:GHSHE:2024:2760)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2024:2760",
+   "date": "2024-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "art. 4 lid 1 Belemmeringenwet Privaatrecht-oud / verzoek vernietiging van de opgelegde gedoogplicht ten behoeve van de aanleg van een drinkwatertransportleiding / beperkt toetsingskader / geen sprake van meer belemmering dan redelijkerwijze voor de aanleg en instandhouding van de drinkwatertransportleiding nodig is / afwijzing van het verzoek.",
+   "source": "civiel",
+   "first_seen": "2024-08-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Limburg: Kort geding. Eiser is huurder van een bovenwoning. De gasaansluiting bevindt zich op de benedenverdieping. De eigenaar van de… (ECLI:NL:RBLIM:2024:5861)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2024:5861",
    "date": "2024-08-28T00:00:00+00:00",
@@ -895,6 +906,28 @@
    "first_seen": "2024-08-21T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "biogas"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: overeenkomst van opdracht, aanvragen subsidie, tekortkoming, schade (ECLI:NL:RBOBR:2024:3761)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2024:3761",
+   "date": "2024-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "overeenkomst van opdracht, aanvragen subsidie, tekortkoming, schade",
+   "source": "civiel",
+   "first_seen": "2024-08-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie (ECLI:NL:GHARL:2024:5162)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:5162",
+   "date": "2024-08-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie.",
+   "source": "civiel",
+   "first_seen": "2024-08-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Noord-Nederland: Koopovereenkomst voor een woning gesloten onder invloed van dwaling. Door de verkoper was medegedeeld dat nog geen melding is gedaan van… (ECLI:NL:RBNNE:2024:3072)",
@@ -2499,6 +2532,7 @@
   "2024-04",
   "2024-05",
   "2024-06",
-  "2024-07"
+  "2024-07",
+  "2024-08"
  ]
 }
