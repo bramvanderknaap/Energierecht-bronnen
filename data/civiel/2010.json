@@ -7,10 +7,33 @@
   "2010-04",
   "2010-05",
   "2010-06",
-  "2010-07"
+  "2010-07",
+  "2010-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank 's-Hertogenbosch: consument onredelijk beding (ECLI:NL:RBSHE:2010:BN4532)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2010:BN4532",
+   "date": "2010-08-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "consument onredelijk beding",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGIEDIRECT"
+  },
+  {
+   "title": "Rechtbank Arnhem: Vordering tot verklaring voor recht m.b.t. toepasselijkheid algemene voorwaarden is niet toewijsbaar, omdat de betrokkenen ten aanzien van… (ECLI:NL:RBARN:2010:BN3981)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BN3981",
+   "date": "2010-08-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot verklaring voor recht m.b.t. toepasselijkheid algemene voorwaarden is niet toewijsbaar, omdat de betrokkenen ten aanzien van wie die verklaring voor recht wordt gevraagd geen partij zijn bij de overeenkomst waarom het in deze zaak gaat. Ook indien wel de juiste feiten aan de vordering ten grondslag zouden zijn gelegd zou de vordering niet toewijsbaar zijn.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Roermond: Tussentijdse opzegging energiecontract door leverancier vanwege stijgende prijzen (ECLI:NL:RBROE:2010:BN1634)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROE:2010:BN1634",
