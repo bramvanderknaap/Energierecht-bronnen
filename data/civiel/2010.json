@@ -4,10 +4,33 @@
   "2010-01",
   "2010-02",
   "2010-03",
-  "2010-04"
+  "2010-04",
+  "2010-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: overmacht bij tekortkoming (ECLI:NL:RBROT:2010:BN2142)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BN2142",
+   "date": "2010-05-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "overmacht bij tekortkoming",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
+  {
+   "title": "Gerechtshof Arnhem: Overschrijding gecontracteerde transportvermogen. - Is verzoek om gedurende een nader aangegeven periode te kunnen beschikken over extra… (ECLI:NL:GHARN:2010:BM4497)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BM4497",
+   "date": "2010-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overschrijding gecontracteerde transportvermogen. - Is verzoek om gedurende een nader aangegeven periode te kunnen beschikken over extra inkoopvermogen (elektriciteit) een verzoek in de zin van artikel 3.7.7 van de TarievenCode? - Mocht na overschrijding van het gecontracteerde transportvermogen met terugwerkende kracht aanpassing van dit vermogen plaatsvinden, mede gelet op het karakter van de Ta",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
   {
    "title": "Rechtbank Arnhem: Sectorcompetentie. Van een vermindering van eis in de zin van artikel 82 Rv is echter geen sprake. De rechtbank zal de zaak dan ook aan… (ECLI:NL:RBARN:2010:BM6350)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BM6350",
