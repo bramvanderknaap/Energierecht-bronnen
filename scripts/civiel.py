@@ -42,6 +42,17 @@ LAWS = [
     "wet voortgang energietransitie", "besluit leveringszekerheid", "regeling inzake tariefstructuren",
     "stimulering duurzame energie", "wet opslag duurzame energie", "wet weerbaarheid kritieke entiteiten", "wwke",
 ]
+# Afkortingen van energiewetten. Ze tellen alleen direct na een artikelnummer ("art. 2 Wcw", "artikel 95a lid 1 E-wet"),
+# hoofdlettergevoelig, zodat bijvoorbeeld de Grondwet (Gw) of de Werkloosheidswet (WW) niet meetellen.
+CITE = (r"\b\d+[a-z]?(?:[.:]\d+[a-z]?)*(?:,?\s+(?:lid|leden)\s+\d+(?:\s*(?:en|,)\s*\d+)*)?"
+        r"(?:,?\s+(?:onder|sub|aanhef en onder)\s+[a-z0-9]+)?\s+")
+ABBREVIATIONS = {
+    "Wcw": re.compile(r"(?:" + CITE + r"|\bde\s+)Wcw\b"),  # Wet collectieve warmte
+    "Mbw": re.compile(r"(?:" + CITE + r"|\bde\s+)Mbw\b"),  # Mijnbouwwet
+    "E-wet": re.compile(r"\bE-wet\b"),         # Elektriciteitswet 1998
+    "Ew": re.compile(CITE + r"Ew\b"),          # Energiewet, soms ook de Elektriciteitswet 1998
+    "G-wet": re.compile(CITE + r"G-wet\b"),    # Gaswet (zelden afgekort; Gw is de Grondwet)
+}
 # Energiebedrijven die als partij herkenbaar zijn aan hun naam.
 COMPANIES = [
     "eneco", "essent", "vattenfall", "nuon", "greenchoice", "vandebron", "energiedirect", "budget energie",
@@ -171,6 +182,7 @@ def signals(r):
     laws = [law for law in LAWS if re.search(r"\b" + re.escape(law), low)]
     if "wet weerbaarheid kritieke entiteiten" in laws and "wwke" in laws:
         laws.remove("wwke")  # afkorting naast de volledige naam niet dubbel tellen
+    laws += [abbr for abbr, pattern in ABBREVIATIONS.items() if pattern.search(r["text"])]
     return {
         "subject": [x.lower() for x in r["subject"]],
         "laws": laws,
