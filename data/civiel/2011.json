@@ -1,10 +1,121 @@
 {
  "jaar": 2011,
  "maanden": [
-  "2011-01"
+  "2011-01",
+  "2011-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Utrecht: Krachtens overeenkomst tussen A en B is een procesvolmacht verleend; de gevolmachtigde B dient over de wijze waarop zij van de volmacht… (ECLI:NL:RBUTR:2011:BP5576)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBUTR:2011:BP5576",
+   "date": "2011-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Krachtens overeenkomst tussen A en B is een procesvolmacht verleend; de gevolmachtigde B dient over de wijze waarop zij van de volmacht gebruik maakt met de volmachtgever A te overleggen, maar van een goedkeuringsrecht aan de zijde van A is daarbij (aldus de overeenkomst) geen sprake: dat gebruik staat B ook ondanks bezwaren van A geheel vrij. In verband met bezwaren rond een bepaald gebruik van d",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "stimulering duurzame energie"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geliberaliseerde energiemarkt, Elektriciteitswet, Gaswet, Enexis, Greenchoice, Modelovereenkomst, leveranciersmodel, wilsovereenstemming (ECLI:NL:RBROT:2011:BP6534)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2011:BP6534",
+   "date": "2011-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geliberaliseerde energiemarkt, Elektriciteitswet, Gaswet, Enexis, Greenchoice, Modelovereenkomst, leveranciersmodel, wilsovereenstemming.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet, informatiecode"
+  },
+  {
+   "title": "Rechtbank Haarlem: Eiseres, EnergieDirect, vordert veroordeling van gedaagde tot betaling van het openstaande termijnbedrag van september 2009, vermeerderd… (ECLI:NL:RBHAA:2011:BP5219)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2011:BP5219",
+   "date": "2011-02-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiseres, EnergieDirect, vordert veroordeling van gedaagde tot betaling van het openstaande termijnbedrag van september 2009, vermeerderd met rente en buitengerechtelijke incassokosten. De kantonrechter wijst de vordering ter zake van het termijnbedrag met rente toe. De vordering tot betaling van incassokosten wordt afgewezen, nu eiseres op eigen initiatief en zonder gedaagde daarvan op de hoogte t",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energiedirect"
+  },
+  {
+   "title": "Rechtbank Assen: Ontbinding gestelde, telefonisch gesloten overeenkomst tot energielevering dat op band zou zijn opgenomen. Ook bij dergelijke… (ECLI:NL:RBASS:2011:BP4835)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBASS:2011:BP4835",
+   "date": "2011-02-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ontbinding gestelde, telefonisch gesloten overeenkomst tot energielevering dat op band zou zijn opgenomen. Ook bij dergelijke overeenkomsten bestaat de bevoegdheid tot ontbinding. Niet voor juist kan worden gehouden dat de klant daar op is gewezen. De klant is voorts nadat hem was gebleken dat een overstap naar de energieleverancier was uitgevoerd, direct in actie gekomen. Gelet daarop is sprake v",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energielevering"
+  },
+  {
+   "title": "Rechtbank Maastricht: Achtereenvolgende wisseling(en) van energieleverancier(s)? Uiteenlopende overgangsdata gas en elektriciteit ? Consument is het overzicht… (ECLI:NL:RBMAA:2011:BP5788)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BP5788",
+   "date": "2011-02-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Achtereenvolgende wisseling(en) van energieleverancier(s)? Uiteenlopende overgangsdata gas en elektriciteit ? Consument is het overzicht kwijt. Telefonisch tot stand gekomen overeenkomst betwist; inhoud onbekend, geen voicelog/transcriptie overgelegd; vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Leeuwarden: Koop of afstand; verlengde ontbindingstermijn van drie maanden ook van toepassing op de levering van gas en elektriciteit (ECLI:NL:RBLEE:2011:BP5786)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2011:BP5786",
+   "date": "2011-02-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Koop of afstand; verlengde ontbindingstermijn van drie maanden ook van toepassing op de levering van gas en elektriciteit",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Rechtbank Roermond: Eiseres heeft haar vorderingsrecht onvoldoende aangetoond; de vordering van eiseres wordt afgewezen en de ingestelde tegenvordering wordt… (ECLI:NL:RBROE:2011:BP4361)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROE:2011:BP4361",
+   "date": "2011-02-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Eiseres heeft haar vorderingsrecht onvoldoende aangetoond; de vordering van eiseres wordt afgewezen en de ingestelde tegenvordering wordt toegwezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Essent"
+  },
+  {
+   "title": "Rechtbank Haarlem: Telefonische benadering door energieleverancier Oxxio van gedaagde, die de Nederlandse taal niet goed beheerst. Geen wilsovereenstemming… (ECLI:NL:RBHAA:2011:BP5188)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2011:BP5188",
+   "date": "2011-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Telefonische benadering door energieleverancier Oxxio van gedaagde, die de Nederlandse taal niet goed beheerst. Geen wilsovereenstemming met betrekking tot de levering van gas en elektra. De kantonrechter is van oordeel dat, gelet op de woordenvloed waarin allerlei tarieven worden genoemd met als slot de vraag: “gaat u hiermee akkoord?”, het bevestigende antwoord van gedaagde geen bewijs vormt van",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, levering van gas, oxxio"
+  },
+  {
+   "title": "Rechtbank Maastricht: Nieuw verweer bij conclusie van dupliek als hoofdregel dat bij conclusie van antwoord aangevoerd had kunnen worden wordt voorbijgegaan.… (ECLI:NL:RBMAA:2011:BP3258)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BP3258",
+   "date": "2011-02-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nieuw verweer bij conclusie van dupliek als hoofdregel dat bij conclusie van antwoord aangevoerd had kunnen worden wordt voorbijgegaan. Strijd met de goede precesorde.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Onrechtmatige prioritering van de SEP-transporten in 2000 in de Netcode; schadebegrotingsuitgangspunten voor de (fictieve) situatie dat de… (ECLI:NL:GHSGR:2011:BP3088)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BP3088",
+   "date": "2011-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige prioritering van de SEP-transporten in 2000 in de Netcode; schadebegrotingsuitgangspunten voor de (fictieve) situatie dat de Europese Elektriciteitsrichtlijn liberalisatie van de elektriciteitsmarkten 96/92 EG non-discriminatoir was toegepast.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
   {
    "title": "Rechtbank Alkmaar: Essent laat het gevoerde verweer van gedaagde onbesproken, zodat het beroep van gedaagde op de vernietigbaarheid van de overeenkomst… (ECLI:NL:RBALK:2011:BP3447)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2011:BP3447",
