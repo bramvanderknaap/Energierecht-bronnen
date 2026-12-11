@@ -8,10 +8,55 @@
   "2010-05",
   "2010-06",
   "2010-07",
-  "2010-08"
+  "2010-08",
+  "2010-09"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof Leeuwarden: Uitleg vaststellingsovereenkomst m.b.t. project windmolens (ECLI:NL:GHLEE:2010:BN8243)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BN8243",
+   "date": "2010-09-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg vaststellingsovereenkomst m.b.t. project windmolens.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Rechtsverhouding tussen beheerder elektriciteitsnet en exploitant windmolenpark. Hoogte vergoeding van exploitant tussentijds te wijzigen? (ECLI:NL:GHSGR:2010:BN8720)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2010:BN8720",
+   "date": "2010-09-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Rechtsverhouding tussen beheerder elektriciteitsnet en exploitant windmolenpark. Hoogte vergoeding van exploitant tussentijds te wijzigen?",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "tarievencode"
+  },
+  {
+   "title": "Rechtbank Groningen: Tussen partijen is een energieleveringsovereenkomst voor de bepaalde tijd van drie jaar tegen een vast tarief tot stand gekomen. De… (ECLI:NL:RBGRO:2010:BN7295)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGRO:2010:BN7295",
+   "date": "2010-09-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussen partijen is een energieleveringsovereenkomst voor de bepaalde tijd van drie jaar tegen een vast tarief tot stand gekomen. De leverancier (Qwint BV) heeft de overeenkomst voortijdig opgezegd vanwege de explosief stijgende kosten van elektriciteit als gevolg van extreme marktomstandigheden. Zij beroept zich daarbij onder meer op onvoorziene omstandigheden. De klant vordert schadevergoeding op",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzekeringszaak. CAR-verzekering. Verzekerd werk. Dekking? (ECLI:NL:RBROT:2010:BO8129)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BO8129",
+   "date": "2010-09-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringszaak. CAR-verzekering. Verzekerd werk. Dekking?",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NUON"
+  },
   {
    "title": "Rechtbank 's-Hertogenbosch: consument onredelijk beding (ECLI:NL:RBSHE:2010:BN4532)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2010:BN4532",
