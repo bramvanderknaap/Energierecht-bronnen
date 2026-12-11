@@ -1,10 +1,165 @@
 {
  "jaar": 2012,
  "maanden": [
-  "2012-01"
+  "2012-01",
+  "2012-02"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Roermond: Manipulatie van de elektriciteitsmeter, contractant aansprakelijk voor schade (ECLI:NL:RBROE:2012:BV7443)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROE:2012:BV7443",
+   "date": "2012-02-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Manipulatie van de elektriciteitsmeter, contractant aansprakelijk voor schade.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Rechtbank Zutphen: Op grond van het bepaalde in artikel 1:85 lid 1 BW is de ene echtgenoot naast de andere voor het geheel aansprakelijk voor de door deze ten… (ECLI:NL:RBZUT:2012:BW6172)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2012:BW6172",
+   "date": "2012-02-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Op grond van het bepaalde in artikel 1:85 lid 1 BW is de ene echtgenoot naast de andere voor het geheel aansprakelijk voor de door deze ten behoeve van de gewone gang van de huishouding aangegane verbintenissen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "NEDERLANDSE ENERGIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: afsluiten gasaansluiting, machtiging ex art. 3:299 BW (ECLI:NL:GHSHE:2012:BV7733)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2012:BV7733",
+   "date": "2012-02-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "afsluiten gasaansluiting, machtiging ex art. 3:299 BW",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: perikelen rond faillissement energieleverancier; collectieve actie (ECLI:NL:GHSGR:2012:BW0265)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2012:BW0265",
+   "date": "2012-02-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "perikelen rond faillissement energieleverancier; collectieve actie",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Vervolg op LJN: BV7050. Eiseressen hebben eis en gronden na het tussenvonnis aangevuld. Op zich zou deze aanvulling van eis en gronden… (ECLI:NL:RBROT:2012:BV7307)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BV7307",
+   "date": "2012-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vervolg op LJN: BV7050. Eiseressen hebben eis en gronden na het tussenvonnis aangevuld. Op zich zou deze aanvulling van eis en gronden onder omstandigheden in strijd met de goede procesorde kunnen zijn. In het tussenvonnis was het geschil tussen partijen immers reeds afgebakend en de voorgezette mondelinge behandeling was enkel bepaald om een tijdens de eerste zitting gerezen -voor de beslissing v",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "warmtelevering (5x)"
+  },
+  {
+   "title": "Hoge Raad: Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 93; Gaswet, art. 2c, 85. In deze wetten opgenomen… (ECLI:NL:HR:2012:BQ9212)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2012:BQ9212",
+   "date": "2012-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 93; Gaswet, art. 2c, 85. In deze wetten opgenomen “groepsverbod” in strijd met in art. 63 VWEU neergelegde verbod op beperking kapitaalverkeer en derhalve onverbindend? Krachtens Besluit aandelen netbeheerders (Stb. 2008, 62), in verbinding met art. 93 Elektriciteitswet 1998 en art. 85 Gaswet, geldt een absoluut privat",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Hoge Raad: Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 17, 93; Gaswet, art. 2c, 10b, 85. In deze wetten opgenomen… (ECLI:NL:HR:2012:BQ9210)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2012:BQ9210",
+   "date": "2012-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 17, 93; Gaswet, art. 2c, 10b, 85. In deze wetten opgenomen “groepsverbod” en “verbod op nevenactiviteiten” in strijd met in art. 63 VWEU neergelegde verbod op beperking kapitaalverkeer en derhalve onverbindend? Krachtens Besluit aandelen netbeheerders (Stb. 2008, 62), in verbinding met art. 93 Elektriciteitswet 1998 en",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Hoge Raad: Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 93; Gaswet, art. 2c, 85. In deze wetten opgenomen… (ECLI:NL:HR:2012:BQ9214)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2012:BQ9214",
+   "date": "2012-02-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wet onafhankelijk netbeheer (Stb. 2006, 614); Elektriciteitswet 1998, art. 10b, 93; Gaswet, art. 2c, 85. In deze wetten opgenomen “groepsverbod” in strijd met in art. 63 VWEU neergelegde verbod op beperking kapitaalverkeer en derhalve onverbindend? Krachtens Besluit aandelen netbeheerders (Stb. 2008, 62), in verbinding met art. 93 Elektriciteitswet 1998 en art. 85 Gaswet, geldt een absoluut privat",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Uitleg vaststellingsovereenkomst. Beroep op vernietiging vaststellingsovereenkomst wegens bedreiging en misbruik van omstandigheden… (ECLI:NL:RBAMS:2012:BV9553)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2012:BV9553",
+   "date": "2012-02-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Uitleg vaststellingsovereenkomst. Beroep op vernietiging vaststellingsovereenkomst wegens bedreiging en misbruik van omstandigheden afgewezen. Vordering in reconventie tot vergoeding volledige proceskosten eveneens afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Rotterdam: Wanneer voor een woonadres geen energieleverancier (vergunninghouder) bekend is, is een netbeheerder wettelijk verplicht om de afnemer van… (ECLI:NL:RBROT:2012:BV7910)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BV7910",
+   "date": "2012-02-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Wanneer voor een woonadres geen energieleverancier (vergunninghouder) bekend is, is een netbeheerder wettelijk verplicht om de afnemer van energie af te sluiten. Op grond van de Regeling afsluitbeleid voor kleinverbruikers van elektriciteit en gas is, indien op de aansluiting van de kleinverbruiker bij de netbeheerder geen vergunninghouder bekend is, afsluiting ook in de periode van 1 oktober tot ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: ontvankelijkheid bij onvolledige memorie van grieven, overeenkomst levering energie (ECLI:NL:GHSHE:2012:BV5598)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2012:BV5598",
+   "date": "2012-02-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ontvankelijkheid bij onvolledige memorie van grieven, overeenkomst levering energie",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering energie"
+  },
+  {
+   "title": "Rechtbank Groningen: Samenvatting: Elektriciteitsnet; straatlantaarn; eigendom; natrekking; bestanddeel; aansluiting; onroerende zaak; gemeenschappelijke… (ECLI:NL:RBGRO:2012:BV3566)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGRO:2012:BV3566",
+   "date": "2012-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Samenvatting: Elektriciteitsnet; straatlantaarn; eigendom; natrekking; bestanddeel; aansluiting; onroerende zaak; gemeenschappelijke regeling; levering; notariële akte. De vraag of een straatlantaarn onderdeel uitmaakt van het elektriciteitsnetwerk wordt voorshands negatief beantwoord. De eigenaar van de grond waarmee de straatlantaarn duurzaam is verenigd is tevens eigenaar van de straatlantaarn.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Zutphen: Aansprakelijkheid van de grondroerder voor kabelbreuk. Omvang van de schade. Omkeringsregel niet van toepassing op de omvang van de schade.… (ECLI:NL:RBZUT:2012:BV3648)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2012:BV3648",
+   "date": "2012-02-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid van de grondroerder voor kabelbreuk. Omvang van de schade. Omkeringsregel niet van toepassing op de omvang van de schade. Causaal verband tussen langerdurend herstel en oorspronkelijke schade. Eigen schuld verweer.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ALLIANDER"
+  },
+  {
+   "title": "Rechtbank 's-Gravenhage: Incidentele vordering tot verwijzing naar de sector kanton (artikel 71 Rv). Subjectieve cumulatie van rechtsvorderingen (ECLI:NL:RBSGR:2012:BV7131)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2012:BV7131",
+   "date": "2012-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incidentele vordering tot verwijzing naar de sector kanton (artikel 71 Rv). Subjectieve cumulatie van rechtsvorderingen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "LIANDER"
+  },
   {
    "title": "Gerechtshof 's-Gravenhage: diverse samenhangende overeenkomsten in kader van strategisch samenwerkingsverband inkoop/levering duurzame energie, verbod opzegging… (ECLI:NL:GHSGR:2012:BX6461)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2012:BX6461",
