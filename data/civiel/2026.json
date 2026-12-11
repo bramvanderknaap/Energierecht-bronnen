@@ -862,6 +862,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Rotterdam: VvE-besluit, Tegemoetkoming Tijdelijke Blokverwarming, verzoek tot vernietiging besluit VvE over de verdeling van de subsidieregeling TTB… (ECLI:NL:RBROT:2026:6890)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:6890",
+   "date": "2026-06-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "VvE-besluit, Tegemoetkoming Tijdelijke Blokverwarming, verzoek tot vernietiging besluit VvE over de verdeling van de subsidieregeling TTB (voor huishoudens met een blokaansluiting ter compensatie voor de hoge energiekosten zoals die golden in 2023) op grond van artikel 2:15 lid 1 sub b BW in samenhang met artikel 5:130 BW. Kantonrechter geeft uitgebreide toelichting van de artikel 5 in de minister",
+   "source": "civiel",
+   "first_seen": "2026-06-15T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof Den Haag: Buitengerechtelijke incassokosten. Naar maatstaven van redelijkheid en bilijkheid onaanvaardbaar (ECLI:NL:GHDHA:2026:1833)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:1833",
    "date": "2026-06-09T00:00:00+00:00",
@@ -2110,6 +2121,7 @@
   "2026-02",
   "2026-03",
   "2026-04",
-  "2026-05"
+  "2026-05",
+  "2026-06"
  ]
 }
