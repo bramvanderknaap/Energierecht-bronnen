@@ -2195,6 +2195,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Gelderland: Recreatiepark, parkkosten en noodzakelijke werkzaamheden, kosten gas, water en elektra, inzage in kosten (ECLI:NL:RBGEL:2025:1352)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:1352",
+   "date": "2025-02-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Recreatiepark, parkkosten en noodzakelijke werkzaamheden, kosten gas, water en elektra, inzage in kosten",
+   "source": "civiel",
+   "first_seen": "2025-02-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Vervolg op ECLI:NL:GHARL:2024:3857. Het hof benoemt een deskundige (ECLI:NL:GHARL:2025:849)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:849",
    "date": "2025-02-18T00:00:00+00:00",
@@ -2559,6 +2570,7 @@
   }
  ],
  "herzocht": [
-  "2025-01"
+  "2025-01",
+  "2025-02"
  ]
 }
