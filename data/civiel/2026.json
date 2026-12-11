@@ -1225,6 +1225,28 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Amsterdam: Mondelinge uitspraak. Waterverbruik is terecht geschat. Factuur levering drinkwater moet worden betaald (ECLI:NL:RBAMS:2026:4195)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:4195",
+   "date": "2026-04-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mondelinge uitspraak. Waterverbruik is terecht geschat. Factuur levering drinkwater moet worden betaald.",
+   "source": "civiel",
+   "first_seen": "2026-04-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering gedeeltelijk toewijsbaar. Proceskosten… (ECLI:NL:RBAMS:2026:4612)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:4612",
+   "date": "2026-04-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering gedeeltelijk toewijsbaar. Proceskosten gecompenseerd door o.a. onduidelijkheid over openstaande facturen en onjuiste stelling over buitengerechtelijke kosten.",
+   "source": "civiel",
+   "first_seen": "2026-05-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Regeling afsluitbeleid voor kleinverbruikers. Gedaagde had gedurende aantal maanden geen overeenkomst tot levering van elektriciteit (ECLI:NL:RBMNE:2026:1897)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:1897",
    "date": "2026-04-15T00:00:00+00:00",
@@ -1410,6 +1432,17 @@
    "first_seen": "2026-05-22T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "energiewet"
+  },
+  {
+   "title": "Rechtbank Limburg: Overeenkomst tot levering van drinkwater. Betalingsachterstand. Ontbinding overeenkomst en afsluiting waterlevering (ECLI:NL:RBLIM:2026:3256)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2026:3256",
+   "date": "2026-04-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van drinkwater. Betalingsachterstand. Ontbinding overeenkomst en afsluiting waterlevering.",
+   "source": "civiel",
+   "first_seen": "2026-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Is contractant boete verschuldigd doordat geen uitvoering aan overeenkomst tot levering van zonnepanelen is gegeven? Is opzeggingsgrond… (ECLI:NL:GHARL:2026:2279)",
@@ -2064,6 +2097,7 @@
  "herzocht": [
   "2026-01",
   "2026-02",
-  "2026-03"
+  "2026-03",
+  "2026-04"
  ]
 }
