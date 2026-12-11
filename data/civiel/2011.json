@@ -4,10 +4,121 @@
   "2011-01",
   "2011-02",
   "2011-03",
-  "2011-04"
+  "2011-04",
+  "2011-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Gerechtshof 's-Gravenhage: Incasso energienota; tegenvorderingen verjaard en onvoldoende feitelijk onderbouwd (ECLI:NL:GHSGR:2011:BQ7254)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BQ7254",
+   "date": "2011-05-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incasso energienota; tegenvorderingen verjaard en onvoldoende feitelijk onderbouwd",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Rechtbank Breda: Overeenkomst op afstand. Consumentenkoop. Niet voldaan aan informatieplicht bij koop op afstand. Art 7:46c, lid 1 BW. Vordering tot… (ECLI:NL:RBBRE:2011:BQ6178)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBBRE:2011:BQ6178",
+   "date": "2011-05-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst op afstand. Consumentenkoop. Niet voldaan aan informatieplicht bij koop op afstand. Art 7:46c, lid 1 BW. Vordering tot betaling in verband met levering van energie afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van energie"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Verbintenissenrecht. Aansluit- en transportovereenkomst tussen netbeheerder en particulier met betrekking tot gas en elektriciteit (ECLI:NL:GHLEE:2011:BQ5859)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BQ5859",
+   "date": "2011-05-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Aansluit- en transportovereenkomst tussen netbeheerder en particulier met betrekking tot gas en elektriciteit.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder, aansluit- en transportovereenkomst"
+  },
+  {
+   "title": "Rechtbank Maastricht: - verbintenissenrecht - ontstaan contractuele relatie (ECLI:NL:RBMAA:2011:BQ7119)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BQ7119",
+   "date": "2011-05-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "- verbintenissenrecht - ontstaan contractuele relatie",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Rechtbank Leeuwarden: NEM-zaak. Overeenkomst tot energielevering. Substantiëringsplicht. Bestaan overeenkomst (ECLI:NL:RBLEE:2011:BQ5544)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2011:BQ5544",
+   "date": "2011-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "NEM-zaak. Overeenkomst tot energielevering. Substantiëringsplicht. Bestaan overeenkomst.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Gebruiker van bedrijfsruimte blijkt noch met gemeente, noch met netbeheerder een contract te hebben. Indeplaatsstelling als huurder door… (ECLI:NL:GHAMS:2011:BR6694)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2011:BR6694",
+   "date": "2011-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gebruiker van bedrijfsruimte blijkt noch met gemeente, noch met netbeheerder een contract te hebben. Indeplaatsstelling als huurder door andere bv van zelfde directeur. Stroomstoring binnen 24 uur, en ook overigens binnen bekwame tijd verholpen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Naar het oordeel van de kantonrechter bestaat er in deze zaak gerede twijfel over de juistheid van de meetinrichting en/of de meetgegevens… (ECLI:NL:RBALK:2011:BU6773)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2011:BU6773",
+   "date": "2011-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Naar het oordeel van de kantonrechter bestaat er in deze zaak gerede twijfel over de juistheid van de meetinrichting en/of de meetgegevens voor elektriciteit. Het is aan NEM om de hoeveelheid geleverde energie te bewijzen. NEM heeft vervolgens een verzoek om ijking van de meetinrichting bij de netbeheerder gedaan. Volgens NEM heeft de netbeheerder dat verzoek afgewezen omdat alleen gebruikers een ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Aansprakelijkheid voor schade door uitval gehuurde noodstroomvoorziening (ECLI:NL:GHSHE:2011:BQ5266)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2011:BQ5266",
+   "date": "2011-05-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid voor schade door uitval gehuurde noodstroomvoorziening.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
+  },
+  {
+   "title": "Rechtbank Arnhem: Nuon legt aan haar vorderingen ten grondslag dat gedaagde uit hoofde van vier verschillende overeenkomsten tekort is geschoten in de… (ECLI:NL:RBARN:2011:BQ5747)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2011:BQ5747",
+   "date": "2011-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nuon legt aan haar vorderingen ten grondslag dat gedaagde uit hoofde van vier verschillende overeenkomsten tekort is geschoten in de nakoming van zijn betalingsverplichtingen. Toepasselijkheid algemene voorwaarden.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "tarievencode"
+  },
+  {
+   "title": "Rechtbank Zutphen: Over de ontwikkeling van de KLIC-viewer, software waarmee te zien is waar ondergrondse kabels en leidingen liggen. Het Kadaster heeft… (ECLI:NL:RBZUT:2011:BV0451)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2011:BV0451",
+   "date": "2011-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Over de ontwikkeling van de KLIC-viewer, software waarmee te zien is waar ondergrondse kabels en leidingen liggen. Het Kadaster heeft onrechtmatig gehandeld jegens HLA gehandeld door de ontwikkeling van de KLIC-viewer met uitsluiting van HLA onderhands aan te besteden. HLA zal in de gelegenheid worden gesteld nader te onderbouwen of en, zo ja, welke schade zij hierdoor heeft geleden (eindvonnis LJ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (9x)"
+  },
   {
    "title": "Hoge Raad: Onrechtmatige daad. Kabelbeschadiging door graafwerkzaamheden. Door netbeheerder in verband met stroomstoring betaalde… (ECLI:NL:HR:2011:BQ2935)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2011:BQ2935",
