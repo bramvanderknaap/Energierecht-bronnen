@@ -609,6 +609,17 @@
    "toelichting": "STEDIN"
   },
   {
+   "title": "Rechtbank Limburg: Betalingsachterstand toegewezen. Onderbreking waterlevering toegewezen maar alleen voor het geval er geen minderjarigen staan ingeschreven (ECLI:NL:RBLIM:2026:6762)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2026:6762",
+   "date": "2026-07-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Betalingsachterstand toegewezen. Onderbreking waterlevering toegewezen maar alleen voor het geval er geen minderjarigen staan ingeschreven.",
+   "source": "civiel",
+   "first_seen": "2026-07-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gemeenschappelijk Hof van Justitie van Aruba, Curaçao, Sint Maarten en van Bonaire, Sint Eustatius en Saba: Aruba. Tussenvonnis. Dit geding heeft betrekking op de tariefstelling (het lagere tarief A of het hogere tarief DB) voor de levering van… (ECLI:NL:OGHACMB:2026:211)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:OGHACMB:2026:211",
    "date": "2026-07-28T00:00:00+00:00",
@@ -651,6 +662,17 @@
    "first_seen": "2026-08-24T00:00:00+00:00",
    "grond": "tekst",
    "toelichting": "netbeheerder (10x)"
+  },
+  {
+   "title": "Rechtbank Den Haag: Onrechtmatige overheidsdaad? Kort geding. Collectieve actie tbv omwonenden Tata Steel mbt (mogelijke) maatwerkafspraak (ECLI:NL:RBDHA:2026:20559)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:20559",
+   "date": "2026-07-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige overheidsdaad? Kort geding. Collectieve actie tbv omwonenden Tata Steel mbt (mogelijke) maatwerkafspraak.",
+   "source": "civiel",
+   "first_seen": "2026-07-23T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
   },
   {
    "title": "Rechtbank Midden-Nederland: Onbetaalde energiefactuur. Gedaagde betwist hoogte van de vordering. Onvoldoede gemotiveerd betwist. Toewijzing vordering (ECLI:NL:RBMNE:2026:5076)",
@@ -719,6 +741,17 @@
    "toelichting": "levering energie"
   },
   {
+   "title": "Rechtbank Amsterdam: Onvoorziene omstandigheden ex artikel 6:258 BW. Geen sprake van. Vordering afgewezen (ECLI:NL:RBAMS:2026:7486)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:7486",
+   "date": "2026-07-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onvoorziene omstandigheden ex artikel 6:258 BW. Geen sprake van. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2026-07-22T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "BESS, batterijopslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Algemeen verbintenissenrecht. Onbetaalde facturen voor levering van gas en elektriciteit moeten betaald worden. Uit omstandigheden blijkt… (ECLI:NL:RBAMS:2026:7115)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:7115",
    "date": "2026-07-10T00:00:00+00:00",
@@ -772,6 +805,17 @@
    "first_seen": "2026-08-04T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "windturbine"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Drinkwaterbedrijf vordert betaling van drinkwater. Consument verweert zich met beroep op onvoldoende waterkwaliteit (ECLI:NL:RBAMS:2026:6930)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:6930",
+   "date": "2026-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Drinkwaterbedrijf vordert betaling van drinkwater. Consument verweert zich met beroep op onvoldoende waterkwaliteit.",
+   "source": "civiel",
+   "first_seen": "2026-07-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Den Haag: Huurrecht. Vaststelling kale huurprijs. Vraag of installaties in het gehuurde die eigendom zijn van een derde, mogen worden betrokken bij… (ECLI:NL:RBDHA:2026:17756)",
@@ -2122,6 +2166,7 @@
   "2026-03",
   "2026-04",
   "2026-05",
-  "2026-06"
+  "2026-06",
+  "2026-07"
  ]
 }
