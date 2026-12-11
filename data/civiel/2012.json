@@ -7,10 +7,66 @@
   "2012-04",
   "2012-05",
   "2012-06",
-  "2012-07"
+  "2012-07",
+  "2012-08"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Rotterdam: Stadsverwarmingsnet-wanprestatie-is de oorzaak van de problemen afwijkende kwaliteit water of ondeugdelijke kleppen (ECLI:NL:RBROT:2012:8440)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:8440",
+   "date": "2012-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Stadsverwarmingsnet-wanprestatie-is de oorzaak van de problemen afwijkende kwaliteit water of ondeugdelijke kleppen.",
+   "source": "civiel",
+   "first_seen": "2013-06-12T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stadsverwarming"
+  },
+  {
+   "title": "Rechtbank Breda: Vordering Enexis voor toelating tot een woning toegewezen. In de algemene voorwaarden bij de inmiddels beëindigde overeenkomst met Nuon… (ECLI:NL:RBBRE:2012:BX7646)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBBRE:2012:BX7646",
+   "date": "2012-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering Enexis voor toelating tot een woning toegewezen. In de algemene voorwaarden bij de inmiddels beëindigde overeenkomst met Nuon staat een derdenbeding op grond waarvan Enexis toelating tot de woning kan vorderen om gas en elektra af te sluiten. Het afsluiten van gas en elektra bij gebreke van een leverancier geldt als een wettelijke verplichting. Verplichting Enexis toe te laten bestaat va",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Utrecht: Huurovereenkomst woonruimte waarbij een vast bedrag aan servicekosten is overeengekomen, waaronder ook vallen de kosten van… (ECLI:NL:RBUTR:2012:BX6618)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBUTR:2012:BX6618",
+   "date": "2012-08-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurovereenkomst woonruimte waarbij een vast bedrag aan servicekosten is overeengekomen, waaronder ook vallen de kosten van energielevering. Huurster is, in de wetenschap dat een vast bedrag aan servicekosten is overeengekomen, dermate onverschillig en o",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Plaatsing van de molens buiten bouwblok. Gemeente zegt bestuursdwang aan(onherroepelijk). Tijdens civiel kort geding zitting over inning… (ECLI:NL:GHLEE:2012:BX4518)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2012:BX4518",
+   "date": "2012-08-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Plaatsing van de molens buiten bouwblok. Gemeente zegt bestuursdwang aan(onherroepelijk). Tijdens civiel kort geding zitting over inning van verbeurde dwangsommen wordt ook gesproken over onderzoek of verplaatsing van de windmolens mogelijk is. Vraag of deze overeenkomst - waarop bij Raad van State geen beroep is gedaan- nu reden moet zijn voor verbod tot handhaving. Hof: neen. Dit had bij de best",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: arbeid; geeft de inhoud van de arbeidsovereenkomst recht op toepassing van inmiddels afgeschafte wachtgeldregeling? (ECLI:NL:GHSGR:2012:BX4371)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2012:BX4371",
+   "date": "2012-08-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "arbeid; geeft de inhoud van de arbeidsovereenkomst recht op toepassing van inmiddels afgeschafte wachtgeldregeling?",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Stedin"
+  },
   {
    "title": "Rechtbank Haarlem: Vordering uit hoofde van een overeenkomst tot energielevering. Wilsgebrek bij het sluiten van de overeenkomst? Gedaagde voert aan door NEM… (ECLI:NL:RBHAA:2012:BX3025)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2012:BX3025",
