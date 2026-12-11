@@ -1150,6 +1150,17 @@
    "toelichting": "e-Energy Europe B.V."
   },
   {
+   "title": "Rechtbank Den Haag: Taqa is de beheerder van een gasopslag. Gunvor c.s. is een gashandelaar die gebruik heeft gemaakt van de opslag. Tussen partijen is een… (ECLI:NL:RBDHA:2025:11525)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2025:11525",
+   "date": "2025-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Taqa is de beheerder van een gasopslag. Gunvor c.s. is een gashandelaar die gebruik heeft gemaakt van de opslag. Tussen partijen is een geschil ontstaan over de wijze waarop de vergoeding / winstdelingsregeling moet worden berekend. De rechtbank legt contractuele bepalingen uit en die uitleg leidt tot een afwijzing van de vorderingen in conventie. Na het ontstaan van het geschil heeft Taqa Gunvor ",
+   "source": "civiel",
+   "first_seen": "2025-07-01T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "taqa"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Uitleg van een via een aanbestedingsprocedure tot stand gekomen overeenkomst. Uitleg garantiebepaling. Mediation en verjaring (ECLI:NL:RBNNE:2025:2671)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2025:2671",
    "date": "2025-07-07T00:00:00+00:00",
@@ -2619,6 +2630,7 @@
   "2025-03",
   "2025-04",
   "2025-05",
-  "2025-06"
+  "2025-06",
+  "2025-07"
  ]
 }
