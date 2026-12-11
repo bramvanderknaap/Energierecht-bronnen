@@ -9,10 +9,99 @@
   "2010-06",
   "2010-07",
   "2010-08",
-  "2010-09"
+  "2010-09",
+  "2010-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Leeuwarden: De vordering ontbeert een duidelijke en consistente onderbouwing. Eisende partij neemt een akte die is opgesteld in onbegrijpelijk… (ECLI:NL:RBLEE:2010:BO2570)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2010:BO2570",
+   "date": "2010-10-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De vordering ontbeert een duidelijke en consistente onderbouwing. Eisende partij neemt een akte die is opgesteld in onbegrijpelijk Nederlands en die voorzien is van de nodige taal- en stijlfouten.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Energiedirect"
+  },
+  {
+   "title": "Rechtbank Middelburg: Nutsbedrijf heeft levering van gas wegens wanbetaling stopgezet. Eiser vordert levering. Nutsbedrijf handelt niet in strijd met de Regeling… (ECLI:NL:RBMID:2010:BQ5825)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2010:BQ5825",
+   "date": "2010-10-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nutsbedrijf heeft levering van gas wegens wanbetaling stopgezet. Eiser vordert levering. Nutsbedrijf handelt niet in strijd met de Regeling afsluiten elektriciteit en gas van kleinverbruikers.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas"
+  },
+  {
+   "title": "Rechtbank Maastricht: Kort geding. Door particuliere verhuurder tot tweemaal toe afgesloten gasdoorvoer naar het verhuurde valt te kwalificeren als een… (ECLI:NL:RBMAA:2010:BO2486)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BO2486",
+   "date": "2010-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Door particuliere verhuurder tot tweemaal toe afgesloten gasdoorvoer naar het verhuurde valt te kwalificeren als een toerekenbare tekortkoming. De toezegging van verhuurder dat hij in de toekomst de gasdoorvoer niet meer zal afsluiten en het feit dat er geen huurachterstand is, biedt mede gelet op de “koude” periode die voor de deur staat onvoldoende zekerheid. Limitering duur afsluit",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van elektriciteit"
+  },
+  {
+   "title": "Hoge Raad: Surseance van betaling. Faillissement. Uitvoering PV-overeenkomst. Vordering beheerder landelijk hoogspanningsnet uit hoofde van onbalans… (ECLI:NL:HR:2010:BN6123)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2010:BN6123",
+   "date": "2010-10-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Surseance van betaling. Faillissement. Uitvoering PV-overeenkomst. Vordering beheerder landelijk hoogspanningsnet uit hoofde van onbalans boedelschuld? De medewerking, machtiging of bijstand in de zin van art. 288 lid 2 F. kan, afhankelijk van de omstandigheden van het geval, op verschillende wijzen blijken, waarbij niet is uitgesloten dat deze ligt besloten in een stilzwijgende toestemming van de",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, systeemcode"
+  },
+  {
+   "title": "Rechtbank Groningen: Telefonische acquisitie. Oordeel over bewijs van opgenomen telefoongesprek. Bewijs niet geleverd. Ten slotte oordeel over… (ECLI:NL:RBGRO:2010:BO2631)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGRO:2010:BO2631",
+   "date": "2010-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Telefonische acquisitie. Oordeel over bewijs van opgenomen telefoongesprek. Bewijs niet geleverd. Ten slotte oordeel over ongerechtvaardigde verrijking.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Risico-aansprakelijkheid opstallen artikel 6: 174 BW. Aansprakelijkheid als leidingbeheerder. Schade door lekkende gasleidingen aan bomen (ECLI:NL:RBROT:2010:BO8132)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BO8132",
+   "date": "2010-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Risico-aansprakelijkheid opstallen artikel 6: 174 BW. Aansprakelijkheid als leidingbeheerder. Schade door lekkende gasleidingen aan bomen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Gerechtshof Arnhem: Geschil over hoogte elektriciteitsrekening. Consument dagvaardt verkeerde rechtspersoon. Ambtshalve toetsing van beding in algemene… (ECLI:NL:GHARN:2010:BO7892)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BO7892",
+   "date": "2010-10-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over hoogte elektriciteitsrekening. Consument dagvaardt verkeerde rechtspersoon. Ambtshalve toetsing van beding in algemene voorwaarden elektriciteitsleverancier.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "tekst",
+   "toelichting": "netbeheerder (4x), energieleverancier (1x), levering van elektriciteit (1x)"
+  },
+  {
+   "title": "Rechtbank Arnhem: Liander heeft na tussenvonnis een nadere toelichting gegeven op de door haar gehanteerde tarieven. Gedaagde heeft op deze nadere stellingen… (ECLI:NL:RBARN:2010:BN9756)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BN9756",
+   "date": "2010-10-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Liander heeft na tussenvonnis een nadere toelichting gegeven op de door haar gehanteerde tarieven. Gedaagde heeft op deze nadere stellingen niet meer gereageerd, zodat deze onweersproken zijn gebleven. De hoofdsom in de vorm van netverlies, de kosten voor het onderzoek aan de meetinrichting, de voorrijkosten en de administratiekosten zijn dan ook toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "liander"
+  },
   {
    "title": "Gerechtshof Leeuwarden: Uitleg vaststellingsovereenkomst m.b.t. project windmolens (ECLI:NL:GHLEE:2010:BN8243)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BN8243",
