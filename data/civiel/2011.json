@@ -3,10 +3,66 @@
  "maanden": [
   "2011-01",
   "2011-02",
-  "2011-03"
+  "2011-03",
+  "2011-04"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Hoge Raad: Onrechtmatige daad. Kabelbeschadiging door graafwerkzaamheden. Door netbeheerder in verband met stroomstoring betaalde… (ECLI:NL:HR:2011:BQ2935)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2011:BQ2935",
+   "date": "2011-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige daad. Kabelbeschadiging door graafwerkzaamheden. Door netbeheerder in verband met stroomstoring betaalde compensatievergoedingen verhaalbaar op degene die de graafwerkzaamheden heeft verricht? Uit art. 16 lid 1 en art. 31 lid 1, aanhef en onder f, Elektriciteitswet 1998 en art. 6.3.1 en 6.3.2 Netcode kan niet worden afgeleid dat op netbeheerder ten opzichte van afnemer de verplichtin",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Almelo: telefonische verkoop van gas- en electriciteitsaansluiting, niet gebleken van wilsovereenstemming aan de kant van koper, geen overeenkomst… (ECLI:NL:RBALM:2011:BQ4009)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALM:2011:BQ4009",
+   "date": "2011-04-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "telefonische verkoop van gas- en electriciteitsaansluiting, niet gebleken van wilsovereenstemming aan de kant van koper, geen overeenkomst tot stand gekomen",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: wijze van berekenen verbruik gas, water en elektriciteit (ECLI:NL:GHSGR:2011:BQ4970)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BQ4970",
+   "date": "2011-04-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "wijze van berekenen verbruik gas, water en elektriciteit",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Eneco"
+  },
+  {
+   "title": "Rechtbank Maastricht: Is een consument btw verschuldigd over in rekening gebrachte energiebelasting (ECLI:NL:RBMAA:2011:BQ6544)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BQ6544",
+   "date": "2011-04-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is een consument btw verschuldigd over in rekening gebrachte energiebelasting.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ESSENT"
+  },
+  {
+   "title": "Rechtbank Haarlem: Schade door stroomonderbreking als gevolg grondwerkzaamheden; Klick-melding; talmen bij het instellen van een vordering in kort geding.… (ECLI:NL:RBHAA:2011:BQ4146)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2011:BQ4146",
+   "date": "2011-04-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schade door stroomonderbreking als gevolg grondwerkzaamheden; Klick-melding; talmen bij het instellen van een vordering in kort geding. Gedupeerde vordert in kort geding schadevergoeding van de aannemer van die werkzaamheden. Dat geruime tijd is besteed aan onderhandelingen kan eiseres niet worden tegengeworpen. De aannemer - die betwist tegenover de gedupeerde onrechtmatig te hebben gehandeld - s",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "netbeheerder"
+  },
   {
    "title": "Rechtbank Maastricht: Energieleverancier breekt in deze procedure op dat zij onvoldoende (en/of te laat) inzicht verschaft in verbruik en kosten energieafnemer,… (ECLI:NL:RBMAA:2011:BQ0590)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BQ0590",
