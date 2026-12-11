@@ -4,10 +4,88 @@
   "2012-01",
   "2012-02",
   "2012-03",
-  "2012-04"
+  "2012-04",
+  "2012-05"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Arnhem: Incidentele vordering tot afgave van/inzage in documenten (artikel 843a Rv.). Voldoende aannemelijk dat niet méér stukken voorhanden zijn… (ECLI:NL:RBARN:2012:BW7444)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW7444",
+   "date": "2012-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incidentele vordering tot afgave van/inzage in documenten (artikel 843a Rv.). Voldoende aannemelijk dat niet méér stukken voorhanden zijn dan al in het geding zijn gebracht. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Vonnis in gevoegde zaken met zaaknummer / rolnumer: 418657 / HA ZA 09-372 en met zaaknummer / rolnummer: 492786 / HA ZA 11-1916.… (ECLI:NL:RBAMS:2012:2429)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2012:2429",
+   "date": "2012-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vonnis in gevoegde zaken met zaaknummer / rolnumer: 418657 / HA ZA 09-372 en met zaaknummer / rolnummer: 492786 / HA ZA 11-1916. Verbintenissenrecht. Gevoegde zaken. Ondernemer vordert schadevergoeding / dekking onder verzekering. Vordering is gebaseerd op overeenkomsten die niet bestaan / waaraan nooit uitvoering is gegeven. Geen dekking onder polis. Instellen vordering op die gronden is misbruik",
+   "source": "civiel",
+   "first_seen": "2013-04-30T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGIE B.V."
+  },
+  {
+   "title": "Rechtbank Arnhem: Incidentele vordering tot afgave van/inzage in documenten (artikel 843a Rv.). Voldoende aannemelijk dat niet méér stukken voorhanden zijn… (ECLI:NL:RBARN:2012:BW7445)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BW7445",
+   "date": "2012-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incidentele vordering tot afgave van/inzage in documenten (artikel 843a Rv.). Voldoende aannemelijk dat niet méér stukken voorhanden zijn dan al in het geding zijn gebracht. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Zutphen: Geslaagd beroep op het toestemmingsvereiste van artikel 1:88 lid 1 sub c BW. Uitleg overeenkomst. Gedaagde sub 2 is met eiseres geen… (ECLI:NL:RBZUT:2012:BW5761)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZUT:2012:BW5761",
+   "date": "2012-05-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geslaagd beroep op het toestemmingsvereiste van artikel 1:88 lid 1 sub c BW. Uitleg overeenkomst. Gedaagde sub 2 is met eiseres geen overeenkomst van geldlening aangegaan maar heeft zich als hoofdelijk medeschuldenaar dan wel als borg verbonden voor de nakoming van een overeenkomst van geldlening door gedaagde sub1. Rechtshandeling niet verricht ten behoeve van normale bedrijfsuitoefening vennoots",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "SOLAR GLOBAL INVEST B.V."
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Gedeeltelijke ontbinding door energieleverancier van overeenkomst met (vehikel van) bekende Nederlander op grond waarvan de laatste zou… (ECLI:NL:GHAMS:2012:BX2156)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2012:BX2156",
+   "date": "2012-05-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedeeltelijke ontbinding door energieleverancier van overeenkomst met (vehikel van) bekende Nederlander op grond waarvan de laatste zou meewerken aan reclamecampagnes van de eerste. Mededeling als bedoeld in art. 6:83 aanhef en sub c BW, althans geval waarin verzuim zonder ingebrekestelling is ingetreden. Ongedaanmakingsverplichting. Deelarrest. Mogelijkheid van bewijslevering in verband met schad",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Het beroep van eiseres op artikel 6 lid 2 van de algemene voorwaarden, dat geen ander doel dient dan het alsnog bereiken van het op… (ECLI:NL:RBROT:2012:BW7208)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW7208",
+   "date": "2012-05-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het beroep van eiseres op artikel 6 lid 2 van de algemene voorwaarden, dat geen ander doel dient dan het alsnog bereiken van het op voorhand door Gedaagde niet acceptabel geachte resultaat van een verplichting die eisers pas hoeft na te komen als de subsidieaanvraag was toegewezen, dient tegen voornoemde achtergrond te worden gezien als misbruik van recht.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "gaswet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: De onderzoeker van het beleid en de gang van zaken van de vennootschap en een bij wijze van onmiddellijke voorziening benoemde bestuurder… (ECLI:NL:GHAMS:2012:BW6186)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2012:BW6186",
+   "date": "2012-05-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De onderzoeker van het beleid en de gang van zaken van de vennootschap en een bij wijze van onmiddellijke voorziening benoemde bestuurder en beheerder van aandelen worden aangewezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENECO"
+  },
   {
    "title": "Gerechtshof Amsterdam: De bevindingen van de Nederlandse Mededingingsautoriteit (NMa) houden in dat de vennootschap jarenlang een beleid heeft gevoerd dat erop… (ECLI:NL:GHAMS:2012:BW6048)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2012:BW6048",
