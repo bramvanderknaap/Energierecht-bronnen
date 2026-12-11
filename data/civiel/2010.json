@@ -2,10 +2,88 @@
  "jaar": 2010,
  "maanden": [
   "2010-01",
-  "2010-02"
+  "2010-02",
+  "2010-03"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Middelburg: Samenvatting: Terugbetaling van ten onrechte ingehouden energiebelasting of eco-tax. Ontvanger Delta droeg deze belasting niet zelf af aan… (ECLI:NL:RBMID:2010:BM8658)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2010:BM8658",
+   "date": "2010-03-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Samenvatting: Terugbetaling van ten onrechte ingehouden energiebelasting of eco-tax. Ontvanger Delta droeg deze belasting niet zelf af aan overheid.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Rotterdam: verzekeringsrecht; uitleg polisvoorwaarden (ECLI:NL:RBROT:2010:BL9462)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BL9462",
+   "date": "2010-03-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verzekeringsrecht; uitleg polisvoorwaarden",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "FRI-ENERGY B.V."
+  },
+  {
+   "title": "Rechtbank Arnhem: Op 17 maart 2010 heeft de rechtbank Arnhem een vonnis gewezen in de zaak tussen Delta Energy B.V. en Delta N.V. Enerzijds en Essent N.V. en… (ECLI:NL:RBARN:2010:BL8053)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BL8053",
+   "date": "2010-03-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Op 17 maart 2010 heeft de rechtbank Arnhem een vonnis gewezen in de zaak tussen Delta Energy B.V. en Delta N.V. Enerzijds en Essent N.V. en 139 medegedaagden anderzijds. Publiek Belang Electriciteitsproductie B.V. en RWE Benelux Holding B.V. hebben gevorderd in de hoofdzaak te mogen tussenkomen en zich in de hoofdzaak aan de zijde van de gedaagden te mogen voegen. In het vonnis van 17 maart 2010 h",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "essent, rwe"
+  },
+  {
+   "title": "Gerechtshof Arnhem: Aansprakelijkheid grondroerder voor door netbeheerder als gevolg van een stroomstoring aan derden verschuldigde compensatievergoedingen? BW… (ECLI:NL:GHARN:2010:BL8028)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BL8028",
+   "date": "2010-03-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid grondroerder voor door netbeheerder als gevolg van een stroomstoring aan derden verschuldigde compensatievergoedingen? BW 6:95, 98; 162; Electricitietswet 1998, art. 31",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
+  {
+   "title": "Rechtbank Leeuwarden: Geschil tussen Essent en één van haar klanten over de hoogte van de eindfactuur van Essent. De rechtbank wijst de vordering van Essent tot… (ECLI:NL:RBLEE:2010:BL7111)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2010:BL7111",
+   "date": "2010-03-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil tussen Essent en één van haar klanten over de hoogte van de eindfactuur van Essent. De rechtbank wijst de vordering van Essent tot betaling van deze eindfactuur af, omdat niet is vast komen te staan dat haar klant de electriciteit heeft verbruikt, zoals aangegeven op de eindfactuur. Een bewijsvoorschrift in de algemene voorwaarden van Essent, die van toepassing zijn op de overeenkomst tuss",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "essent"
+  },
+  {
+   "title": "Rechtbank Middelburg: Levering van gas en electriciteit is consumentenkoop. Rechtsvordering koopprijs verjaart na 2 jaar (ECLI:NL:RBMID:2010:BM8742)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2010:BM8742",
+   "date": "2010-03-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Levering van gas en electriciteit is consumentenkoop. Rechtsvordering koopprijs verjaart na 2 jaar.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Arnhem: Statutaire kwaliteitseis; aandeel van Essent in kerncentrale Borssele kan niet naar RWE omdat de aandelen van de joint venture met Delta… (ECLI:NL:GHARN:2010:BL6045)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BL6045",
+   "date": "2010-03-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Statutaire kwaliteitseis; aandeel van Essent in kerncentrale Borssele kan niet naar RWE omdat de aandelen van de joint venture met Delta waarin de eigendom van de kerncentrale is ondergebracht slechts gehouden kunnen worden door vennootschappen waarvan de aandelen uitsluitend (rechtstreeks of middellijk) door publiekrechtelijke lichamen worden gehouden.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "essent, rwe"
+  },
   {
    "title": "Rechtbank Maastricht: Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg (ECLI:NL:RBMAA:2010:BL7687)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL7687",
