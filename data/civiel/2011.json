@@ -9,10 +9,132 @@
   "2011-06",
   "2011-07",
   "2011-08",
-  "2011-09"
+  "2011-09",
+  "2011-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Hoge Raad: Verbintenissenrecht. Rechtsgeldige opzegging door gemeente van duurovereenkomsten met elektriciteitsbedrijf ter zake van kabels en… (ECLI:NL:HR:2011:BQ9854)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2011:BQ9854",
+   "date": "2011-10-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Rechtsgeldige opzegging door gemeente van duurovereenkomsten met elektriciteitsbedrijf ter zake van kabels en leidingen in gemeentegrond. Gewijzigde rolverdeling overheid en nutsbedrijven door liberalisering energiemarkt. Eisen redelijkheid en billijkheid brengen niet mee dat gemeente zwaarwegende grond voor opzegging dient te hebben. Hoge Raad vernietigt bestreden arrest en b",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Assen: Ondeugdelijke elektriciteitsmeter. Beroep op falende elektriciteitsmeter faalt, als er een gerechtvaardigd vermoeden bestaat dat met de… (ECLI:NL:RBASS:2011:BU6555)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBASS:2011:BU6555",
+   "date": "2011-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ondeugdelijke elektriciteitsmeter. Beroep op falende elektriciteitsmeter faalt, als er een gerechtvaardigd vermoeden bestaat dat met de meter is gefraudeerd",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Electrabel"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Elektriciteitswet 1998 (ECLI:NL:GHSGR:2011:BU4535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BU4535",
+   "date": "2011-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Elektriciteitswet 1998",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Elektriciteitswet 1998 (ECLI:NL:GHSGR:2011:BU4536)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BU4536",
+   "date": "2011-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Elektriciteitswet 1998",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank 's-Hertogenbosch: Contradictoir ovk/av electriciteitsleveranties. Is electriciteitsleverancier gehouden tot correctie in rekening gebrachte leveranties… (ECLI:NL:RBSHE:2011:BT8535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2011:BT8535",
+   "date": "2011-10-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contradictoir ovk/av electriciteitsleveranties. Is electriciteitsleverancier gehouden tot correctie in rekening gebrachte leveranties indien uit \"harde meterstanden\" blijkt dat hetgeen in rekening is gebracht onjuist is?",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "informatiecode"
+  },
+  {
+   "title": "Rechtbank Zwolle-Lelystad: Geschil over windmolens. Gedaagden hebben op goede gronden beroep kunnen doen op terugtredingsregeling (ECLI:NL:RBZLY:2011:BV7958)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZLY:2011:BV7958",
+   "date": "2011-10-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over windmolens. Gedaagden hebben op goede gronden beroep kunnen doen op terugtredingsregeling.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Geldvordering afgewezen; onvoldoende aannemelijk (ECLI:NL:RBROT:2011:BU1565)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2011:BU1565",
+   "date": "2011-10-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geldvordering afgewezen; onvoldoende aannemelijk.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Rechtbank Haarlem: Leveranties van gas en electra. Leverancier draagt zelf het risico van de leveranties nu zij ermee bekend moet zijn geweest dat gedaagde… (ECLI:NL:RBHAA:2011:BU3733)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2011:BU3733",
+   "date": "2011-10-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leveranties van gas en electra. Leverancier draagt zelf het risico van de leveranties nu zij ermee bekend moet zijn geweest dat gedaagde geen contract wenste af te sluiten.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Energiedirect"
+  },
+  {
+   "title": "Rechtbank Dordrecht: Ttotstandkoming overeenkomst (ECLI:NL:RBDOR:2011:BT7147)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDOR:2011:BT7147",
+   "date": "2011-10-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ttotstandkoming overeenkomst",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "STEDIN"
+  },
+  {
+   "title": "Rechtbank 's-Gravenhage: Vraag is of telefonisch een overeenkomst tot energielevering tot stand is gekomen. De rechtbank is van oordeel dat een dergelijke… (ECLI:NL:RBSGR:2011:BU3707)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2011:BU3707",
+   "date": "2011-10-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vraag is of telefonisch een overeenkomst tot energielevering tot stand is gekomen. De rechtbank is van oordeel dat een dergelijke overeenkomst niet tot stand is gekomen, gelet op de inhoud van de opname van een gedeelte van het telefoongesprek, het tempo van het gesprek alsmede hetgeen gedaagde onweersproken heeft gesteld omtrent de inhoud van het gesprek voordat de opname werd gestart. Het bestaa",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Overeenkomst tot levering van elektriciteit en gas van voor 14 juli 2004; bepalingen consumentenkoop van toepassing?; overgangsrecht;… (ECLI:NL:GHSGR:2011:BT6989)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2011:BT6989",
+   "date": "2011-10-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van elektriciteit en gas van voor 14 juli 2004; bepalingen consumentenkoop van toepassing?; overgangsrecht; verjaring.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van elektriciteit"
+  },
   {
    "title": "Rechtbank Assen: Het geschil betreft de op een geschat verbruik gebaseerde eindafrekening gas en elektra, na het overstappen van energieleverancier. De… (ECLI:NL:RBASS:2011:BT6873)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBASS:2011:BT6873",
