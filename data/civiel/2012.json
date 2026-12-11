@@ -6,10 +6,55 @@
   "2012-03",
   "2012-04",
   "2012-05",
-  "2012-06"
+  "2012-06",
+  "2012-07"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Haarlem: Vordering uit hoofde van een overeenkomst tot energielevering. Wilsgebrek bij het sluiten van de overeenkomst? Gedaagde voert aan door NEM… (ECLI:NL:RBHAA:2012:BX3025)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2012:BX3025",
+   "date": "2012-07-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering uit hoofde van een overeenkomst tot energielevering. Wilsgebrek bij het sluiten van de overeenkomst? Gedaagde voert aan door NEM te zijn misleid bij het sluiten van de overeenkomst, omdat haar bewering goedkoper te zijn dan andere energieleveranciers, niet op waarheid bleek te berusten. Het verweer van gedaagde wordt verworpen, nu de - overigens door NEM betwiste - enkele mededeling goed",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier, energielevering"
+  },
+  {
+   "title": "Hoge Raad: Onrechtmatige daad. Schade aan pand door gasexplosie. Onderzoek naar oorzaak. Waardering deskundigenrapporten. Passeren bewijsaanbod (ECLI:NL:HR:2012:BW3265)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2012:BW3265",
+   "date": "2012-07-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige daad. Schade aan pand door gasexplosie. Onderzoek naar oorzaak. Waardering deskundigenrapporten. Passeren bewijsaanbod.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "ALLIANDER"
+  },
+  {
+   "title": "Rechtbank Middelburg: Gedaagde weigert windmolenpark ten onrechte aansluiting op het dichtsbijzijnde aansluitstation. Gedaagde is netbeheerder. Het CBP heeft dit… (ECLI:NL:RBMID:2012:BY4069)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMID:2012:BY4069",
+   "date": "2012-07-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde weigert windmolenpark ten onrechte aansluiting op het dichtsbijzijnde aansluitstation. Gedaagde is netbeheerder. Het CBP heeft dit vastgesteld aan de hand van de Elektriciteitswet 1998. Gedaagde heeft daarmee onrechtmatig gehandeld en is aansprakelijk voor de schade die het windmolenpark heeft geleden. Volgt veroordeling tot betaling.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, tarievencode"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Geschil over energierekening; klacht over warrige nota's stuit af op eigen (grillige) betalingsgedrag (ECLI:NL:GHLEE:2012:BX0384)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2012:BX0384",
+   "date": "2012-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over energierekening; klacht over warrige nota's stuit af op eigen (grillige) betalingsgedrag.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energierekening"
+  },
   {
    "title": "Rechtbank Rotterdam: Uitleg algemene voorwaarden; contractuele verplichting tot stellen van zekerheid in leveringsvoorwaarden; ontbinding; schadevergoeding (ECLI:NL:RBROT:2012:BX1273)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BX1273",
