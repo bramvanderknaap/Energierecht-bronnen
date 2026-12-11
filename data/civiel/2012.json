@@ -9,10 +9,55 @@
   "2012-06",
   "2012-07",
   "2012-08",
-  "2012-09"
+  "2012-09",
+  "2012-10"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Alkmaar: Overeenkomst tot stand gekomen door aanvaarding aanbod (ECLI:NL:RBALK:2012:BY5735)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BY5735",
+   "date": "2012-10-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot stand gekomen door aanvaarding aanbod.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "partij",
+   "toelichting": "Liander"
+  },
+  {
+   "title": "Rechtbank 's-Hertogenbosch: Vordering tot betaling van eindafrekening voor energieleverantie die is opgemaakt in verband met de overstap van gedaagde naar een nieuwe… (ECLI:NL:RBSHE:2012:BX9744)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2012:BX9744",
+   "date": "2012-10-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van eindafrekening voor energieleverantie die is opgemaakt in verband met de overstap van gedaagde naar een nieuwe energieleverancier. De omvang van het in rekening gebrachte verbruik is gebaseerd op een berekende eindstand naar het moment van de overstap naar de nieuwe leverancier. Gedaagde heeft de opgenomen meterstand, die lager is dan de berekende meterstand bij overstap",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Afsluiting van gas en licht. Vordering in eerste aanleg (bij verstek) afgewezen, omdat geen verwijzing naar de schuldhulpverlening had… (ECLI:NL:GHLEE:2012:BX9214)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2012:BX9214",
+   "date": "2012-10-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting van gas en licht. Vordering in eerste aanleg (bij verstek) afgewezen, omdat geen verwijzing naar de schuldhulpverlening had plaatsgevonden. Hof wijst de vordering van Enexis alsnog toe, omdat zich hier een uitzondering voordoet op de wettelijke regeling die een dergelijke verwijzing voorschrijft.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Nakoming overeenkomst. IPR: bevoegdheid, artikel 5 aanhef en lid 1 Vo 44/2001, en toepasselijk recht: anticipatieregels Balenpers-arrest,… (ECLI:NL:RBROT:2012:BX9629)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BX9629",
+   "date": "2012-10-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nakoming overeenkomst. IPR: bevoegdheid, artikel 5 aanhef en lid 1 Vo 44/2001, en toepasselijk recht: anticipatieregels Balenpers-arrest, EVO v.t., artikel 4 leden 1 en 2. Materiële geschil. Duurovereenkomst voor onbepaalde tijd. Opzegbaarheid/zwaarwegende grond vereist. Arrest Gemeente De Ronde Venen/Stedin c.s., HR 28/10/2011 (t.o.v. Latour/De Bruijn, HR 3/12/1999): in beginsel opzegbaarheid en ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "stedin"
+  },
   {
    "title": "Rechtbank Arnhem: Conclusie na deskundigenbericht. In verband met een aantal opmerkingen van de deskundige heeft ASR opdracht gegeven aan CIJ Borculo B.V.… (ECLI:NL:RBARN:2012:BX8895)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2012:BX8895",
