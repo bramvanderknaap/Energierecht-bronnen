@@ -329,7 +329,7 @@
     "full_name": "Civiele rechtspraak: rechtbanken, gerechtshoven en Hoge Raad",
     "region": "NL",
     "soort": "Rechtspraak",
-    "description": "Civiele uitspraken over energie sinds 2019: geschillen met energieleveranciers en netbeheerders, over aansluiting en transportcapaciteit, warmtelevering, zonne- en windparken en schade door gaswinning. Geselecteerd op de volledige tekst. Zaken over hennepteelt staan er niet in.",
+    "description": "Civiele uitspraken over energie sinds 2010: geschillen met energieleveranciers en netbeheerders, over aansluiting en transportcapaciteit, warmtelevering, zonne- en windparken en schade door gaswinning. Geselecteerd op de volledige tekst. Zaken over hennepteelt staan er niet in.",
     "website": "https://uitspraken.rechtspraak.nl/",
     "max_items": 20000,
     "feeds": [

@@ -2,7 +2,8 @@
 
 De zoekfunctie van rechtspraak.nl geeft alleen het ECLI-nummer en de samenvatting (inhoudsindicatie).
 Daarom wordt van elke civiele uitspraak de volledige tekst opgehaald en daarin gezocht naar:
-- verwijzingen naar energiewetgeving (Elektriciteitswet 1998, Gaswet, Energiewet, Warmtewet, ...),
+- verwijzingen naar energiewetgeving (Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet,
+  Wet collectieve warmte, Wet weerbaarheid kritieke entiteiten, ...),
 - energiebedrijven als procespartij (leveranciers, netbeheerders, producenten),
 - energiebegrippen in de samenvatting of herhaaldelijk in de tekst.
 Zaken over hennepteelt vallen af."""
@@ -19,8 +20,11 @@ from urllib.parse import urlencode
 
 ARCHIVE = Path(__file__).resolve().parent.parent / "data" / "civiel"
 STATE = ARCHIVE / "stand.json"
-START_YEAR = 2019
-MAX_PER_RUN = 4000  # dagelijkse run: maximaal zoveel gewijzigde uitspraken controleren
+LEDGER = ARCHIVE / "gecontroleerd.json"  # recent gecontroleerde uitspraken: {ecli: [gewijzigd, gecontroleerd op]}
+START_YEAR = 2019  # eerste jaar van het archief; verder terug gaat met de workflow (zie README)
+MAX_PER_RUN = 4000  # dagelijkse run: maximaal zoveel uitspraken controleren
+OVERLAP = timedelta(days=2)  # gewijzigde uitspraken: zoveel terugkijken, voor uitspraken die later in de zoekfunctie verschijnen
+SWEEP_DAYS = 60  # en elke dag alle uitspraken van de laatste zoveel dagen (op uitspraakdatum) nalopen
 
 SEARCH = ("https://data.rechtspraak.nl/uitspraken/zoeken?subject=http://psi.rechtspraak.nl/rechtsgebied%23civielRecht"
           "&type=Uitspraak&return=DOC")
@@ -36,7 +40,7 @@ LAWS = [
     "besluit factuur, verbruiks- en indicatief kostenoverzicht", "warmtebesluit", "warmteregeling",
     "mijnbouwbesluit", "tijdelijke wet groningen", "besluit aanleg energie-infrastructuur",
     "wet voortgang energietransitie", "besluit leveringszekerheid", "regeling inzake tariefstructuren",
-    "stimulering duurzame energie", "wet opslag duurzame energie",
+    "stimulering duurzame energie", "wet opslag duurzame energie", "wet weerbaarheid kritieke entiteiten", "wwke",
 ]
 # Energiebedrijven die als partij herkenbaar zijn aan hun naam.
 COMPANIES = [
@@ -164,9 +168,12 @@ def signals(r):
     low = r["text"].lower()
     summary = r["summary"].lower()
     head = header(r["text"])
+    laws = [law for law in LAWS if re.search(r"\b" + re.escape(law), low)]
+    if "wet weerbaarheid kritieke entiteiten" in laws and "wwke" in laws:
+        laws.remove("wwke")  # afkorting naast de volledige naam niet dubbel tellen
     return {
         "subject": [x.lower() for x in r["subject"]],
-        "laws": [law for law in LAWS if re.search(r"\b" + re.escape(law), low)],
+        "laws": laws,
         "parties": sorted({m.group(0).strip() for m in KNOWN_COMPANIES.finditer(head)}),
         "other_parties": sorted({m.group(0).strip() for m in OTHER_COMPANIES.finditer(head)}),
         "summary_terms": {**count_terms(summary, TERMS + LAWS),
@@ -329,22 +336,42 @@ def reassess(year):
 
 def update(now=None):
     """Dagelijks: controleert de civiele uitspraken die sinds de vorige keer zijn gepubliceerd of gewijzigd.
-    Er wordt een paar uur overlap genomen; een uitspraak die al in het archief staat, wordt alleen bijgewerkt."""
+    Twee zoekopdrachten vullen elkaar aan, zodat geen nieuwe uitspraak wordt gemist:
+    - op wijzigingsdatum, vanaf de vorige run met twee dagen overlap;
+    - op uitspraakdatum, alle uitspraken van de laatste 60 dagen.
+    Wat al gecontroleerd is (zelfde wijzigingsdatum), wordt overgeslagen; zie gecontroleerd.json.
+    Een uitspraak die al in het archief staat, wordt alleen bijgewerkt."""
     now = now or datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+    today = now[:10]
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    ledger = json.loads(LEDGER.read_text(encoding="utf-8")) if LEDGER.exists() else {}
     since = state.get("gewijzigd_sinds") or (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%S")
-    query_from = (datetime.fromisoformat(since) - timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%S")
-    entries = sorted(search(modified=(query_from,)), key=lambda e: e["updated"])[:MAX_PER_RUN]
-    years, added, removed = {}, 0, 0
+    query_from = (datetime.fromisoformat(since) - OVERLAP).strftime("%Y-%m-%dT%H:%M:%S")
+    sweep_from = (date.fromisoformat(today) - timedelta(days=SWEEP_DAYS)).isoformat()
+    found = search(modified=(query_from,)) + search(date=(sweep_from, today))
+    found += [{"ecli": e, "updated": ""} for e in state.get("mislukt", [])]
+    todo = {}
+    for e in found:
+        if e["updated"] and e["ecli"] in ledger and ledger[e["ecli"]][0] >= e["updated"]:
+            continue  # deze versie is al gecontroleerd
+        if e["ecli"] not in todo or e["updated"] > todo[e["ecli"]]["updated"]:
+            todo[e["ecli"]] = e
+    entries = sorted(todo.values(), key=lambda e: e["updated"])[:MAX_PER_RUN]
+    years, added, removed, failed = {}, 0, 0, []
     last = since
+    first_year = min([START_YEAR] + [int(p.stem) for p in ARCHIVE.glob("[0-9][0-9][0-9][0-9].json")])
     for e in entries:
         try:
             item, year = check(e["ecli"], now)
         except Exception as ex:
             print(f"  FOUT {e['ecli']}: {type(ex).__name__}: {ex}")
-            break  # later opnieuw vanaf deze uitspraak
+            if not (isinstance(ex, urllib.error.HTTPError) and ex.code == 404):  # 404: uitspraak bestaat niet meer
+                failed.append(e["ecli"])  # de volgende run opnieuw
+                continue
+            item, year = None, None
+        ledger[e["ecli"]] = [e["updated"] or today, today]
         last = max(last, e["updated"][:19])
-        if year is None or year < START_YEAR:
+        if year is None or year < first_year:
             continue
         data = years.setdefault(year, load_year(year))
         url = DETAILS.format(e["ecli"])
@@ -360,9 +387,17 @@ def update(now=None):
             added += not old
     for data in years.values():
         save_year(data)
+    # Alleen recente controles bewaren: oudere uitspraken komen niet meer in de zoekvensters.
+    keep_from = (date.fromisoformat(today) - timedelta(days=SWEEP_DAYS + 10)).isoformat()
+    ledger = {k: v for k, v in sorted(ledger.items()) if v[1] >= keep_from}
     ARCHIVE.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps({"gewijzigd_sinds": last}, indent=1) + "\n", encoding="utf-8")
-    return f"  {len(entries)} gewijzigde civiele uitspraken gecontroleerd, {added} nieuw relevant, {removed} vervallen"
+    LEDGER.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in ledger.items()) + "\n}\n",
+                      encoding="utf-8")
+    STATE.write_text(json.dumps({"gewijzigd_sinds": last, "mislukt": sorted(set(failed))[:500]}, indent=1) + "\n",
+                     encoding="utf-8")
+    rest = len(todo) - len(entries)
+    return (f"  {len(entries)} civiele uitspraken gecontroleerd ({len(found)} gevonden, {rest} voor de volgende run), "
+            f"{added} nieuw relevant, {removed} vervallen, {len(failed)} mislukt")
 
 
 if __name__ == "__main__":
