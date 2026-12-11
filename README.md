@@ -25,10 +25,12 @@ De bron `civiel` zoekt in alle civiele uitspraken op rechtspraak.nl sinds 2010 (
 Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een uitspraak telt als relevant als:
 
 - de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet, Wet collectieve warmte,
-  Wet weerbaarheid kritieke entiteiten of de netcodes (`LAWS`). Eén vermelding is genoeg. Afkortingen (Wcw, Mbw, E-wet, Ew) tellen mee
-  als ze direct na een artikelnummer staan, zoals "art. 2 Wcw" (`ABBREVIATIONS`);
+  Wet weerbaarheid kritieke entiteiten, Drinkwaterwet of de netcodes (`LAWS`). Eén vermelding is genoeg. Afkortingen (Wcw, Mbw, E-wet, Ew)
+  tellen mee als ze direct na een artikelnummer staan, zoals "art. 2 Wcw" (`ABBREVIATIONS`);
+- de tekst een zoekwoord van Wintervlam noemt: BESS, batterijopslag, CCS, CCUS, CO2-opslag, gasopslag, SDE(++) of maatwerksubsidie
+  (`SEARCH_TERMS`). Eén vermelding is genoeg; afkortingen tellen alleen in hoofdletters;
 - een energiebedrijf procespartij is, zoals een energieleverancier, netbeheerder of exploitant van een zonne- of windpark (`COMPANIES`);
-- de samenvatting een energiebegrip noemt, of de tekst er meerdere keren een noemt (`TERMS`).
+- de samenvatting een energiebegrip noemt (ook "subsidie", als het over energie gaat), of de tekst er meerdere keren een noemt (`TERMS`).
 
 Zaken over hennepteelt (`EXCLUDE`) vallen af. De relevante uitspraken staan per jaar in `data/civiel/`, met in `grond` en `toelichting` waarom ze erin staan (welke wet, partij of welk begrip).
 Een energiebedrijf als partij telt alleen als de zaak ook over energie gaat, en niet in schuldsanerings-, arbeids- en familiezaken.
