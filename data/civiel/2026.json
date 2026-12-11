@@ -1456,6 +1456,17 @@
    "toelichting": "gaswet"
   },
   {
+   "title": "Rechtbank Amsterdam: Waternet heeft geen verklaring kunnen geven waarom de hoogte van twee facturen afwijken van de bedragen die gevorderd worden. Ten aanzien… (ECLI:NL:RBAMS:2026:2965)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:2965",
+   "date": "2026-03-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waternet heeft geen verklaring kunnen geven waarom de hoogte van twee facturen afwijken van de bedragen die gevorderd worden. Ten aanzien van deze facturen roept dat vragen op over de juistheid van de vordering. Dat de gevorderde bedragen lager zijn dan de factuur maakt dat, bij gebreke van een toelichting van Waternet over bijvoorbeeld ontvangen betalingen, niet anders. Betaling van deze facturen",
+   "source": "civiel",
+   "first_seen": "2026-03-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: Handelszaak. Geen wanprestatie netbeheerder door te late aansluiting. De 18 weken termijn van artikel 23 lid 4 Elektriciteitswet 1998 moet… (ECLI:NL:RBOBR:2026:1773)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2026:1773",
    "date": "2026-03-18T00:00:00+00:00",
@@ -1575,6 +1586,17 @@
    "first_seen": "2026-04-10T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Stedin"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: ambtshalve toetsing oneerlijke bedingen (ECLI:NL:RBNHO:2026:8683)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:8683",
+   "date": "2026-03-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ambtshalve toetsing oneerlijke bedingen",
+   "source": "civiel",
+   "first_seen": "2026-07-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Midden-Nederland: Netbeheerder leverde energie aan een pand, zonder energiecontract. Schadevordering ogv ongerechtvaardigde verrijking (art. 6:212 BW)… (ECLI:NL:RBMNE:2026:988)",
@@ -2041,6 +2063,7 @@
  ],
  "herzocht": [
   "2026-01",
-  "2026-02"
+  "2026-02",
+  "2026-03"
  ]
 }
