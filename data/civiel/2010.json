@@ -11,10 +11,77 @@
   "2010-08",
   "2010-09",
   "2010-10",
-  "2010-11"
+  "2010-11",
+  "2010-12"
  ],
  "mislukt": [],
  "items": [
+  {
+   "title": "Rechtbank Amsterdam: vordering tegen Nuon om gebruik van handelsnaam te staken Geen sprake van strijd met een oudere handelsnaam. De handelsnaam is niet… (ECLI:NL:RBAMS:2010:BP3490)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2010:BP3490",
+   "date": "2010-12-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "vordering tegen Nuon om gebruik van handelsnaam te staken Geen sprake van strijd met een oudere handelsnaam. De handelsnaam is niet gevoerd, al zou de handelsnaam zijn gevoerd dan is deze twee jaar na het faillissement vervallen. De handelsnaam wordt door gedaagde pas na die tijd gebruikt. Eiser zelf heeft nooit enig handelsnaamrecht met betrekking tot de naam gehad. Geen volledige vergoeding van ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "nuon"
+  },
+  {
+   "title": "Rechtbank Alkmaar: Energiedirect heeft geen recht op betaling voor levering van gas en elektriciteit op grond van een overeenkomst, wel op grond van… (ECLI:NL:RBALK:2010:BO8943)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2010:BO8943",
+   "date": "2010-12-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energiedirect heeft geen recht op betaling voor levering van gas en elektriciteit op grond van een overeenkomst, wel op grond van onverschuldigde betaling.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "levering van gas, energiedirect"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: uitspraak Ondernemingskamer d.d. 7 december 2010 Envitec Biogas A.G./P. Theunissen Holding B.V (ECLI:NL:GHAMS:2010:BO6897)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2010:BO6897",
+   "date": "2010-12-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "uitspraak Ondernemingskamer d.d. 7 december 2010 Envitec Biogas A.G./P. Theunissen Holding B.V.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "biogas"
+  },
+  {
+   "title": "Rechtbank Assen: Ontbinding van een gestelde, gesloten overeenkomst tot energielevering. Overeenkomst zou tot stand zijn gekomen na ongevraagd telefonisch… (ECLI:NL:RBASS:2010:BO8188)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBASS:2010:BO8188",
+   "date": "2010-12-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ontbinding van een gestelde, gesloten overeenkomst tot energielevering. Overeenkomst zou tot stand zijn gekomen na ongevraagd telefonisch te zijn benaderd. In de bevestigingsbrief is niet gemeld dat de overeenkomst kan worden ontbonden. Sprake van ongerechtvaardigde verrijking wat betreft de geleverde energie.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Haarlem: Landelijk netbeheerder Tennet is monopolist op het gebied van elektriciteitstransport over het hoogspanningsnet. Haar tarieven worden door… (ECLI:NL:RBHAA:2010:BO6968)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBHAA:2010:BO6968",
+   "date": "2010-12-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Landelijk netbeheerder Tennet is monopolist op het gebied van elektriciteitstransport over het hoogspanningsnet. Haar tarieven worden door de NMa vastgesteld. Volgens de Elektriciteitswet 1998 zijn dat maximumtarieven. Staalproducent Corus, afnemer van elektriciteit claimt bijzondere positie, op grond waarvan Tennet gehouden zou zijn aan Corus lagere tarieven te rekenen. Rechtbank oordeelt dat de ",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Arnhem: Geschillencommissie Energie en Water heeft in een bindend advies geoordeeld dat een exoneratie in de algemene voorwaarden van de… (ECLI:NL:RBARN:2010:BO7148)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2010:BO7148",
+   "date": "2010-12-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschillencommissie Energie en Water heeft in een bindend advies geoordeeld dat een exoneratie in de algemene voorwaarden van de energieleverancier ten opzichte van de betrokken consument onredelijk bezwarend is. Vordering tot vernietiging van dit bindend advies afgewezen, nu gebondenheid van de energieleverancier aan dat oordeel niet naar maatsstaven van redelijkheid en billijkheid onaanvaardbaar",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "energieleverancier"
+  },
   {
    "title": "Rechtbank Alkmaar: NEM vordert betaling van de voorschotnota’s en de (eind)afrekening. Gedaagde betwist de overeenkomst. De kantonrechter laat in het midden… (ECLI:NL:RBALK:2010:BO7916)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2010:BO7916",
