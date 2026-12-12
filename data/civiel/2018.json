@@ -622,6 +622,28 @@
    "toelichting": "LIANDER"
   },
   {
+   "title": "Gerechtshof Amsterdam: Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking?… (ECLI:NL:GHAMS:2018:1251)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:1251",
+   "date": "2018-04-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking? Ongevraagde levering? Art. 7:7.2 BW.",
+   "source": "civiel",
+   "first_seen": "2018-04-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking?… (ECLI:NL:GHAMS:2018:1252)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:1252",
+   "date": "2018-04-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking? Ongevraagde levering? Art. 7:7.2 BW.",
+   "source": "civiel",
+   "first_seen": "2018-04-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Limburg: Vordering ter incasso van twee energierekeningen tegen de juiste persoon ingesteld ? Lichtvaardig en onzorgvuldig (buiten)processueel… (ECLI:NL:RBLIM:2018:3092)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:3092",
    "date": "2018-04-04T00:00:00+00:00",
@@ -966,6 +988,7 @@
  "herzocht": [
   "2018-01",
   "2018-02",
-  "2018-03"
+  "2018-03",
+  "2018-04"
  ]
 }
