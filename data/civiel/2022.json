@@ -1502,6 +1502,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Midden-Nederland: Geschil n.a.v. samenwerking in zonnepanelen. Vordering tot betaling van facturen vs reconventionele vordering tot nakoming (ECLI:NL:RBMNE:2022:6617)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2022:6617",
+   "date": "2022-03-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil n.a.v. samenwerking in zonnepanelen. Vordering tot betaling van facturen vs reconventionele vordering tot nakoming.",
+   "source": "civiel",
+   "first_seen": "2024-04-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Overijssel: Eiseres vordert een opzegvergoeding van gedaagden voor het voortijdig beëindigen van de overeenkomst tot levering van energie. Zij baseert… (ECLI:NL:RBOVE:2022:929)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:929",
    "date": "2022-03-22T00:00:00+00:00",
@@ -1889,6 +1900,7 @@
  ],
  "herzocht": [
   "2022-01",
-  "2022-02"
+  "2022-02",
+  "2022-03"
  ]
 }
