@@ -28,6 +28,28 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Hoge Raad: Art. 81 lid 1 RO. Drinkwaterwet. Geoorloofde wijziging systematiek van heffing vastrecht voor levering van drinkwater door monopolist die… (ECLI:NL:HR:2021:1951)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1951",
+   "date": "2021-12-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art. 81 lid 1 RO. Drinkwaterwet. Geoorloofde wijziging systematiek van heffing vastrecht voor levering van drinkwater door monopolist die vastrecht bij recreatieparken niet langer heft per centrale aansluiting, maar per verbruiksadres? Eis dat voorwaarden en tarieven 'niet discriminerend' zijn.",
+   "source": "civiel",
+   "first_seen": "2021-12-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht. Uitspraak na prejudiciële beslissing HvJEU 3 februari 2021, ECLI:EU:C:2021:91. Vervolg op HR 13 december 2019,… (ECLI:NL:HR:2021:1889)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1889",
+   "date": "2021-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht. Uitspraak na prejudiciële beslissing HvJEU 3 februari 2021, ECLI:EU:C:2021:91. Vervolg op HR 13 december 2019, ECLI:NL:HR:2019:1972. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen? is sprake van ongevraagde levering van drinkwater (art. 7:7 lid 2 BW en art. 7:7 lid 2 (oud) BW)? Valt het krachtens de Drinkwaterwet leveren van drinkwater binnen de werkin",
+   "source": "civiel",
+   "first_seen": "2021-12-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: afsluiting van energieaansluiting, tijdelijke ontruiming (ECLI:NL:RBROT:2021:12424)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2021:12424",
    "date": "2021-12-15T00:00:00+00:00",
@@ -1744,6 +1766,7 @@
   "2021-08",
   "2021-09",
   "2021-10",
-  "2021-11"
+  "2021-11",
+  "2021-12"
  ]
 }
