@@ -589,6 +589,17 @@
    "toelichting": "windturbine, windmolen"
   },
   {
+   "title": "Gerechtshof Amsterdam: Verzekeringsrecht. Dekkingsgeschil. Beschadiging van zonnepanelen door hagelstenen? Voorwaarde voor dekking is dat door hagelstenen… (ECLI:NL:GHAMS:2020:1835)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:1835",
+   "date": "2020-06-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringsrecht. Dekkingsgeschil. Beschadiging van zonnepanelen door hagelstenen? Voorwaarde voor dekking is dat door hagelstenen materiële schade is ontstaan aan de zonnepanelen. Onder een materiële beschadiging dient te worden verstaan een objectieve aantasting van de stoffelijke structuur die naar verkeersopvattingen de stoffelijke gaafheid van de zaak kenmerkt. Voor het bestaan van dekking b",
+   "source": "civiel",
+   "first_seen": "2020-07-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Amsterdam: Een grote horeca-exploitant krijgt geen toestemming om haar door de gemeente eerder gedoogde uitbreiding van horeca-activiteiten onder de… (ECLI:NL:RBAMS:2020:3115)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2020:3115",
    "date": "2020-06-24T00:00:00+00:00",
@@ -1397,6 +1408,7 @@
   "2020-02",
   "2020-03",
   "2020-04",
-  "2020-05"
+  "2020-05",
+  "2020-06"
  ]
 }
