@@ -633,6 +633,17 @@
    "toelichting": "netbeheerder (5x)"
   },
   {
+   "title": "Rechtbank Den Haag: Leidingschade, waterleiding, oorzaak, causaal verband. zie ook ECLI:NL:RBDHA:2020:4165 (ECLI:NL:RBDHA:2019:14822)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:14822",
+   "date": "2019-07-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leidingschade, waterleiding, oorzaak, causaal verband. zie ook ECLI:NL:RBDHA:2020:4165",
+   "source": "civiel",
+   "first_seen": "2020-06-17T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Kort geding, vordering tot nakoming overeenkomst strekkende tot medewerking aan benoeming bindend adviseur afgewezen, aangezien aannemelijk… (ECLI:NL:RBROT:2019:6041)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:6041",
    "date": "2019-07-25T00:00:00+00:00",
@@ -664,6 +675,17 @@
    "first_seen": "2019-07-18T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Gemeente heeft aan eiser grond verkocht met de bestemming “bedrijfsdoeleinden”, terwijl daar dus geen sprake van was . Ernstige… (ECLI:NL:RBOVE:2019:2451)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2019:2451",
+   "date": "2019-07-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gemeente heeft aan eiser grond verkocht met de bestemming “bedrijfsdoeleinden”, terwijl daar dus geen sprake van was . Ernstige toerekenbare tekortkoming aan de zijde van de gemeente. Schadevaststelling na deskundigenbericht.",
+   "source": "civiel",
+   "first_seen": "2019-07-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Geschil tussen eigenaar hobbyboerderij en NAM over de kosten van renovatie/herbouw van de in het aardbevingsgebied gelegen boerderij.… (ECLI:NL:GHARL:2019:5849)",
@@ -730,6 +752,17 @@
    "first_seen": "2019-08-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "levering van elektriciteit"
+  },
+  {
+   "title": "Rechtbank Den Haag: Infraschade, schade toegewezen, beroep op oud voor nieuw/voordeelstoerekening afgewezen (ECLI:NL:RBDHA:2019:7816)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:7816",
+   "date": "2019-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Infraschade, schade toegewezen, beroep op oud voor nieuw/voordeelstoerekening afgewezen",
+   "source": "civiel",
+   "first_seen": "2019-07-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Verklaringsprocedure. Stelplicht en bewijslast. De derde-beslagene heeft zijn verklaring onvoldoende gestaafd met gegevens en bescheiden en… (ECLI:NL:GHARL:2019:5454)",
@@ -1332,6 +1365,7 @@
   "2019-03",
   "2019-04",
   "2019-05",
-  "2019-06"
+  "2019-06",
+  "2019-07"
  ]
 }
