@@ -765,6 +765,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Den Haag: Taakuitvoering CBS; Wet CBS; Regeling en Beleidsregels niet in strijd met Wet CBS (ECLI:NL:RBDHA:2022:8623)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:8623",
+   "date": "2022-08-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Taakuitvoering CBS; Wet CBS; Regeling en Beleidsregels niet in strijd met Wet CBS.",
+   "source": "civiel",
+   "first_seen": "2022-08-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Bemoeienis van deskundige bij aantonen verband tussen schade aan woning en aardbevingen. Is tussen gedupeerde en deskundige een… (ECLI:NL:GHARL:2022:7452)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2022:7452",
    "date": "2022-08-30T00:00:00+00:00",
@@ -1960,6 +1971,7 @@
   "2022-04",
   "2022-05",
   "2022-06",
-  "2022-07"
+  "2022-07",
+  "2022-08"
  ]
 }
