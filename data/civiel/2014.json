@@ -534,6 +534,17 @@
    "toelichting": "ESSENT"
   },
   {
+   "title": "Rechtbank Den Haag: Schadeclaim voor niet uitkomen verwachtingen energielabel-markt afgewezen De Staat hoeft geen geld uit te keren aan ondernemingen die… (ECLI:NL:RBDHA:2014:5878)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2014:5878",
+   "date": "2014-05-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadeclaim voor niet uitkomen verwachtingen energielabel-markt afgewezen De Staat hoeft geen geld uit te keren aan ondernemingen die financiële schade zouden hebben geleden omdat de markt voor energielabels zich onvoldoende heeft ontwikkeld. Ook kan Nederland niet door deze bedrijven worden gedwongen om de Europese richtlijn voor energiebesparing voor gebouwen na te komen. De rechtbank Den Haag h",
+   "source": "civiel",
+   "first_seen": "2014-05-14T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof 's-Hertogenbosch: Incasso door energie-leverancier. Na verweer door afnemer wijst kantonrechter de vordering wegens onvoldoende onderbouwing af, zonder een… (ECLI:NL:GHSHE:2014:1356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:1356",
    "date": "2014-05-13T00:00:00+00:00",
@@ -791,6 +802,7 @@
   "2014-01",
   "2014-02",
   "2014-03",
-  "2014-04"
+  "2014-04",
+  "2014-05"
  ]
 }
