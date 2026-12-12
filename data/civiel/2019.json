@@ -226,6 +226,28 @@
    "toelichting": "ENECO"
   },
   {
+   "title": "Rechtbank Rotterdam: Baggerschip vaart tegen aansluitleiding van Evides aan. Schadevaring als bedoeld in artt. 8:1003 e.v. BW. Schuld van het schip. Verder zijn… (ECLI:NL:RBROT:2019:9368)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:9368",
+   "date": "2019-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Baggerschip vaart tegen aansluitleiding van Evides aan. Schadevaring als bedoeld in artt. 8:1003 e.v. BW. Schuld van het schip. Verder zijn van belang de tot 31 maart 2018 geldende Wet informatie-uitwisseling ondergrondse netten (hierna WION), het Besluit informatie-uitwisseling ondergrondse netten (BION) en de Richtlijn Zorgvuldig Grondroeren (hierna ook CROW 500). Omvang zorgplicht/informatiepli",
+   "source": "civiel",
+   "first_seen": "2019-11-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht; consumentenrecht. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde… (ECLI:NL:HR:2019:1730)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:1730",
+   "date": "2019-11-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht; consumentenrecht. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde levering van drinkwater? Art. 7:7 lid 2 BW (oud en nieuw). Uitleg van Richtlijn 97/7/EG (koop op afstand), Richtlijn 2005/29/EG (oneerlijke handelspraktijken) en Richtlijn 2011/83/EU (consumentenrechten). Hoge Raad stelt prejudiciële vragen aan HvJEU.",
+   "source": "civiel",
+   "first_seen": "2019-11-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Erfdienstbaarheid. Retributievergoeding (ECLI:NL:GHARL:2019:9513)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2019:9513",
    "date": "2019-11-05T00:00:00+00:00",
@@ -257,6 +279,28 @@
    "first_seen": "2019-11-06T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "engie"
+  },
+  {
+   "title": "Rechtbank Amsterdam: verstek ambtshalve toetsen. Onvoldoende onderbouwd dat er in onderhavig geval een betalingsverplichting kan zijn ontstaan voor levering… (ECLI:NL:RBAMS:2019:8116)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:8116",
+   "date": "2019-11-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verstek ambtshalve toetsen. Onvoldoende onderbouwd dat er in onderhavig geval een betalingsverplichting kan zijn ontstaan voor levering water.",
+   "source": "civiel",
+   "first_seen": "2019-10-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: verstek ambtshalve toetsen, levering water dagvaarding voldoet niet aan de eisen art111Rv en 21Rv. Akte na tussenvonnis niets gesteld met… (ECLI:NL:RBAMS:2019:8239)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:8239",
+   "date": "2019-11-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verstek ambtshalve toetsen, levering water dagvaarding voldoet niet aan de eisen art111Rv en 21Rv. Akte na tussenvonnis niets gesteld met betrekking tot het bestaan van een overeenkomst. Enkel overleggen producties zonder nadere toelichting volstaat niet.",
+   "source": "civiel",
+   "first_seen": "2019-11-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Noord-Holland: Luchtvaartclaim. Stroomstoring Schiphol. De kantonrechter oordeelt dat de luchtvaartmaatschappij voldoende heeft aangetoond dat de… (ECLI:NL:RBNHO:2019:9129)",
@@ -1391,6 +1435,7 @@
   "2019-07",
   "2019-08",
   "2019-09",
-  "2019-10"
+  "2019-10",
+  "2019-11"
  ]
 }
