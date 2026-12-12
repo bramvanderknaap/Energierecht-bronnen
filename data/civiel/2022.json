@@ -930,6 +930,17 @@
    "toelichting": "aardbevingsschade"
   },
   {
+   "title": "Gerechtshof Den Haag: Vernietigingsprocedure. Arbitrale uitspraken gedaan naar aanleiding van gebeurtenissen op de Krim in 2014 op grond van een bilateraal… (ECLI:NL:GHDHA:2022:1295)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2022:1295",
+   "date": "2022-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vernietigingsprocedure. Arbitrale uitspraken gedaan naar aanleiding van gebeurtenissen op de Krim in 2014 op grond van een bilateraal investeringsverdrag gesloten tussen Oekraïne en de Russische Federatie.",
+   "source": "civiel",
+   "first_seen": "2022-07-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsen. Gesteld zakelijke overeenkomst vanwege eenmanszaak. Niet kan worden uitgesloten dat gedaagde als consument… (ECLI:NL:RBAMS:2022:4007)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:4007",
    "date": "2022-07-18T00:00:00+00:00",
@@ -983,6 +994,17 @@
    "first_seen": "2022-07-12T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Den Haag: Gevoegde Kort geding-zaken. Octrooien geautomatiseerde inrichtingen voor draagbare containers voor anaerobe vertering van afval. Incidenten… (ECLI:NL:RBDHA:2022:6786)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:6786",
+   "date": "2022-07-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gevoegde Kort geding-zaken. Octrooien geautomatiseerde inrichtingen voor draagbare containers voor anaerobe vertering van afval. Incidenten zekerheidstelling proceskosten beide zaken. Afgewezen: na Brexit wordt teruggevallen op verdrag uit 1967. Hoofdzaken inzage ex artikel 843a Rv. Afgewezen: rechtsbetrekking (inbreuk op octrooien) onvoldoende aannemelijk gemaakt.",
+   "source": "civiel",
+   "first_seen": "2022-07-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Amsterdam: De printscreens van het bestelproces en de algemene voorwaarden zijn van veel latere datum dan de overeenkomst zodat niet gecontroleerd kan… (ECLI:NL:RBAMS:2022:4094)",
@@ -1937,6 +1959,7 @@
   "2022-03",
   "2022-04",
   "2022-05",
-  "2022-06"
+  "2022-06",
+  "2022-07"
  ]
 }
