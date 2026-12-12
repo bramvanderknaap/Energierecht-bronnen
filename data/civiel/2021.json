@@ -1095,6 +1095,28 @@
    "toelichting": "elektriciteitswet, netcode elektriciteit, tarievencode"
   },
   {
+   "title": "Rechtbank Den Haag: The Hague District Court has ordered Royal Dutch Shell (RDS) to reduce the CO2 emissions of the Shell group by net 45% in 2030, compared to… (ECLI:NL:RBDHA:2021:5339)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2021:5339",
+   "date": "2021-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "The Hague District Court has ordered Royal Dutch Shell (RDS) to reduce the CO2 emissions of the Shell group by net 45% in 2030, compared to 2019 levels, through the Shell group's corporate policy. ECLI nummer: ECLI:NL:RBDHA:2021:5337 (Dutch version)",
+   "source": "civiel",
+   "first_seen": "2021-05-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CCUS, CO2-opslag"
+  },
+  {
+   "title": "Rechtbank Den Haag: zie ECLI nummer: ECLI:NL:RBDHA:2021:5339 (Engelse versie): Klimaatzaak tegen Royal Dutch Shell Ontvankelijkheid vorderingen. Toepasselijk… (ECLI:NL:RBDHA:2021:5337)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2021:5337",
+   "date": "2021-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "zie ECLI nummer: ECLI:NL:RBDHA:2021:5339 (Engelse versie): Klimaatzaak tegen Royal Dutch Shell Ontvankelijkheid vorderingen. Toepasselijk recht. RDS is verplicht om via het concernbeleid van de Shell-groep te zorgen voor CO2-reductie van de Shell-groep, haar toeleveranciers en afnemers. Dat volgt uit de voor RDS geldende ongeschreven zorgvuldigheidsnorm, die de rechtbank heeft ingevuld aan de hand",
+   "source": "civiel",
+   "first_seen": "2021-05-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CCUS, CO2-opslag"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Problemen bij de afronding van installatiewerkzaamheden die een nevenaannemer heeft uitgevoerd. Het hof heeft behoefte aan deskundige… (ECLI:NL:GHARL:2021:5023)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2021:5023",
    "date": "2021-05-25T00:00:00+00:00",
@@ -1638,6 +1660,7 @@
   "2021-01",
   "2021-02",
   "2021-03",
-  "2021-04"
+  "2021-04",
+  "2021-05"
  ]
 }
