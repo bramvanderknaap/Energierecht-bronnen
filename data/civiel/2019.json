@@ -512,6 +512,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: Schade aan waterleiding na graafwerkzaamheden; invulling van de zorgplicht van de grondroerder mede aan de hand van de Richtlijn Zorgvuldig… (ECLI:NL:RBDHA:2019:9974)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:9974",
+   "date": "2019-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schade aan waterleiding na graafwerkzaamheden; invulling van de zorgplicht van de grondroerder mede aan de hand van de Richtlijn Zorgvuldig Graafproces (CROW250)",
+   "source": "civiel",
+   "first_seen": "2019-09-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: schadeloosstelling; art. 40d Ow; omvang complex; windturbines een apart complex binnen het complex?; complexwaarde (ECLI:NL:RBROT:2019:6963)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:6963",
    "date": "2019-08-28T00:00:00+00:00",
@@ -1366,6 +1377,7 @@
   "2019-04",
   "2019-05",
   "2019-06",
-  "2019-07"
+  "2019-07",
+  "2019-08"
  ]
 }
