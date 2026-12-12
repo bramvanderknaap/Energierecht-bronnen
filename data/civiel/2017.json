@@ -897,6 +897,17 @@
    "toelichting": "Energy Sales B.V."
   },
   {
+   "title": "Rechtbank Amsterdam: Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst,… (ECLI:NL:RBAMS:2017:2067)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:2067",
+   "date": "2017-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst, afsluiting van wateraansluiting afgewezen, nu consument wel overeenkomst wil aangaan met Waternet.",
+   "source": "civiel",
+   "first_seen": "2017-03-31T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Den Haag: Merkenrecht;:oppositie. geen verwarringsgevaar, nu de elementen van de merken \"Nederlandse\" en \"Maatschappij\" niet als herkomstaanduiding… (ECLI:NL:GHDHA:2017:3096)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:3096",
    "date": "2017-03-21T00:00:00+00:00",
@@ -1097,6 +1108,7 @@
  ],
  "herzocht": [
   "2017-01",
-  "2017-02"
+  "2017-02",
+  "2017-03"
  ]
 }
