@@ -534,6 +534,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Overijssel: 2:8 BW, belangenverstrengeling, AVA (ECLI:NL:RBOVE:2016:2558)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:2558",
+   "date": "2016-07-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "2:8 BW, belangenverstrengeling, AVA",
+   "source": "civiel",
+   "first_seen": "2016-07-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Rotterdam: Energieleverancier mag niet zonder meer afrekenen op basis van geschatte meterstanden indien particuliere afnemer verzuimt standen door te… (ECLI:NL:RBROT:2016:4739)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:4739",
    "date": "2016-07-01T00:00:00+00:00",
@@ -1068,6 +1079,7 @@
   "2016-03",
   "2016-04",
   "2016-05",
-  "2016-06"
+  "2016-06",
+  "2016-07"
  ]
 }
