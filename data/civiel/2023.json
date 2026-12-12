@@ -633,6 +633,17 @@
    "toelichting": "INNOVA ENERGIE"
   },
   {
+   "title": "Rechtbank Gelderland: Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald… (ECLI:NL:RBGEL:2023:5115)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:5115",
+   "date": "2023-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald project een projectbegeleidingsovereenkomst tot stand is gekomen. Eiseres heeft bewijsopdracht gekregen. De rechtbank acht na verhoor van getuigen mede gelet op grond van de omstandigheden van geval het bewijs geleverd. Gedaagde wordt veroordeeld om de gebruikelijke",
+   "source": "civiel",
+   "first_seen": "2023-09-09T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Samenwerkingsovereenkomst energieleverancier en intermediair. Intermediair krijgt tijdens de samenwerking ook zelf de hoedanigheid van… (ECLI:NL:GHAMS:2023:2454)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2023:2454",
    "date": "2023-09-05T00:00:00+00:00",
@@ -2060,6 +2071,7 @@
   "2023-05",
   "2023-06",
   "2023-07",
-  "2023-08"
+  "2023-08",
+  "2023-09"
  ]
 }
