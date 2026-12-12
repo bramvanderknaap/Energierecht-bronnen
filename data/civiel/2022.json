@@ -1678,6 +1678,17 @@
    "toelichting": "Energie B.V."
   },
   {
+   "title": "Rechtbank Den Haag: kort geding, aansluitvoorwaarden waterleidingbedrijf. Hoewel de eis van individuele afsluitbaarheid aan de openbare zijde veel vragen… (ECLI:NL:RBDHA:2022:1059)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:1059",
+   "date": "2022-02-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding, aansluitvoorwaarden waterleidingbedrijf. Hoewel de eis van individuele afsluitbaarheid aan de openbare zijde veel vragen oproept, bestaat er in dit kort geding onvoldoende grond om het waterleidingbedrijf te gebieden hierop ten behoeve van eiseres reeds nu definitief een uitzondering te maken.",
+   "source": "civiel",
+   "first_seen": "2022-02-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: overeenkomst energielevering, telefonisch aangegaan op initiatief DGB, kantonrechter vernietigt uitspraak Geschillencommissie Energie… (ECLI:NL:RBAMS:2022:605)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:605",
    "date": "2022-02-14T00:00:00+00:00",
@@ -1687,6 +1698,17 @@
    "first_seen": "2022-02-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Rotterdam: termijnbedragen; afwijzen eindafrekening, niet onderbouwd door Evides waarom nieuwe beginstand wordt gehanteerd na vervangen meter waardoor… (ECLI:NL:RBROT:2022:1074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:1074",
+   "date": "2022-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "termijnbedragen; afwijzen eindafrekening, niet onderbouwd door Evides waarom nieuwe beginstand wordt gehanteerd na vervangen meter waardoor verbruik buiten proportie toeneemt; afwijzen opschorting leveringsrecht",
+   "source": "civiel",
+   "first_seen": "2022-02-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Gelderland: Afwijzing vordering jaarnota energieleverancier. Schending waarheidsplicht (art. 21 Rv) voor wat betreft meterstanden die door de klant… (ECLI:NL:RBGEL:2022:449)",
@@ -1866,6 +1888,7 @@
   }
  ],
  "herzocht": [
-  "2022-01"
+  "2022-01",
+  "2022-02"
  ]
 }
