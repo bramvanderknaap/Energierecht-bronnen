@@ -908,6 +908,17 @@
    "toelichting": "windturbine"
   },
   {
+   "title": "Rechtbank Overijssel: Overeenkomst van opdracht voor het afmelden van energielabels i.v.m. een STEP-subsidie. Geen contractovername en geen wanprestatie en… (ECLI:NL:RBOVE:2021:2598)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2021:2598",
+   "date": "2021-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht voor het afmelden van energielabels i.v.m. een STEP-subsidie. Geen contractovername en geen wanprestatie en schending zorgplicht door gedaagden.",
+   "source": "civiel",
+   "first_seen": "2021-06-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Aansprakelijkheid bewindvoerder. Ook immateriële schade toegewezen. Schadevergoeding wegens slecht bewind (ECLI:NL:RBNHO:2021:5026)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2021:5026",
    "date": "2021-06-22T00:00:00+00:00",
@@ -1027,6 +1038,28 @@
    "first_seen": "2021-06-14T00:00:00+00:00",
    "grond": "tekst",
    "toelichting": "energieleverancier (6x), levering van energie (1x)"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Artikel 6:174 BW. Schade aan waterleiding. Veroorzaakt door gebrekkige opstal (gat in huisriool)? Causaal verband tussen gebrek en schade… (ECLI:NL:GHDHA:2021:997)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:997",
+   "date": "2021-06-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 6:174 BW. Schade aan waterleiding. Veroorzaakt door gebrekkige opstal (gat in huisriool)? Causaal verband tussen gebrek en schade onvoldoende toegelicht.",
+   "source": "civiel",
+   "first_seen": "2021-06-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: na verwijzing door de HR; vervalbeding in consumentenovereenkomst; geen oneerlijk beding; niet onredelijk bezwarend (vermoeden weerlegd);… (ECLI:NL:GHDHA:2021:1657)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:1657",
+   "date": "2021-06-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "na verwijzing door de HR; vervalbeding in consumentenovereenkomst; geen oneerlijk beding; niet onredelijk bezwarend (vermoeden weerlegd); niet naar maatstaven van redelijkheid en billijkheid onaanvaardbaar",
+   "source": "civiel",
+   "first_seen": "2021-09-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Rotterdam: Stedin; kosten verwijderen gasaansluiting; gefixeerde schadevergoeding; art 12a Gaswet; tarievencode Gas; netbeheerder in stand houden… (ECLI:NL:RBROT:2021:5096)",
@@ -1661,6 +1694,7 @@
   "2021-02",
   "2021-03",
   "2021-04",
-  "2021-05"
+  "2021-05",
+  "2021-06"
  ]
 }
