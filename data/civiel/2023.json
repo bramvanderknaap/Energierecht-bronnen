@@ -424,6 +424,17 @@
    "toelichting": "biogas"
   },
   {
+   "title": "Rechtbank Amsterdam: Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen (ECLI:NL:RBAMS:2023:6522)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:6522",
+   "date": "2023-10-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-10-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Uitleg overeenkomst bij bouw windmolens; molenaarswoningen. De molenaars claimen het recht de molens bij hun woningen ’s nachts stil te… (ECLI:NL:GHARL:2023:8722)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:8722",
    "date": "2023-10-17T00:00:00+00:00",
@@ -2072,6 +2083,7 @@
   "2023-06",
   "2023-07",
   "2023-08",
-  "2023-09"
+  "2023-09",
+  "2023-10"
  ]
 }
