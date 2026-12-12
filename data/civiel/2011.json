@@ -1073,6 +1073,17 @@
    "toelichting": "energieleverancier, levering van gas, oxxio"
   },
   {
+   "title": "Rechtbank 's-Hertogenbosch: Aanbesteding van verwerking van groenafval en GFT door vijf gemeenten. De inschrijving van de partij aan wie voorlopig is gegund wordt… (ECLI:NL:RBSHE:2011:BP2974)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2011:BP2974",
+   "date": "2011-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding van verwerking van groenafval en GFT door vijf gemeenten. De inschrijving van de partij aan wie voorlopig is gegund wordt ongeldig geacht omdat inschrijving niet strookt met het bestek. De opdracht behoort alsnog aan de tweede inschrijver, die wel een geldige inschrijving heeft gedaan, worden gegund. Voorstel van de gemeenten, gedaan ter zitting, om tot heraanbesteding in te gaan word",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Maastricht: Nieuw verweer bij conclusie van dupliek als hoofdregel dat bij conclusie van antwoord aangevoerd had kunnen worden wordt voorbijgegaan.… (ECLI:NL:RBMAA:2011:BP3258)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BP3258",
    "date": "2011-02-02T00:00:00+00:00",
@@ -1151,6 +1162,7 @@
   }
  ],
  "herzocht": [
-  "2011-01"
+  "2011-01",
+  "2011-02"
  ]
 }
