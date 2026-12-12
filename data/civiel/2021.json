@@ -732,6 +732,17 @@
    "toelichting": "energiecontract"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opzegging duurovereenkomst (ECLI:NL:GHARL:2021:7379)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2021:7379",
+   "date": "2021-08-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging duurovereenkomst.",
+   "source": "civiel",
+   "first_seen": "2021-08-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Energieleverancier, ambtshalve toetsing, precontractuele informatieplicht (ECLI:NL:RBROT:2021:12954)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2021:12954",
    "date": "2021-07-30T00:00:00+00:00",
@@ -1696,6 +1707,7 @@
   "2021-04",
   "2021-05",
   "2021-06",
-  "2021-07"
+  "2021-07",
+  "2021-08"
  ]
 }
