@@ -556,6 +556,17 @@
    "toelichting": "Enexis"
   },
   {
+   "title": "Rechtbank Amsterdam: Verzoek ex art. 1046 Rv. Primair verzoek tot samenvoeging van drie arbitrale gedingen afgewezen, subsidiair verzoek tot samenvoeging van 2… (ECLI:NL:RBAMS:2020:5834)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2020:5834",
+   "date": "2020-07-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek ex art. 1046 Rv. Primair verzoek tot samenvoeging van drie arbitrale gedingen afgewezen, subsidiair verzoek tot samenvoeging van 2 arbitrale gedingen toegewezen.",
+   "source": "civiel",
+   "first_seen": "2020-11-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Uitlating over concurrerende onderneming (bemiddelaar bij zakelijke energiecontracten) niet onrechtmatig. Voldoende feitelijke onderbouwing… (ECLI:NL:RBMNE:2020:2703)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2020:2703",
    "date": "2020-07-03T00:00:00+00:00",
@@ -1409,6 +1420,7 @@
   "2020-03",
   "2020-04",
   "2020-05",
-  "2020-06"
+  "2020-06",
+  "2020-07"
  ]
 }
