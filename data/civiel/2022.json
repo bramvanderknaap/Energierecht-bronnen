@@ -732,6 +732,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: Het niet kunnen voldoen van de koopprijs van een tuinbouwbedijf omdat de financiering niet tijdig ter beschikking wordt gesteld, is een… (ECLI:NL:GHSHE:2022:3149)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2022:3149",
+   "date": "2022-09-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het niet kunnen voldoen van de koopprijs van een tuinbouwbedijf omdat de financiering niet tijdig ter beschikking wordt gesteld, is een toerekenbare tekortkoming. Het niet tijdig doorgaan van de financiering levert geen onvoorziene omstandigheden op die een wijziging van de overeenkomst rechtvaardigt. Geen reden om de gebruikelijke boete van 10% van de koopsom te matigen.",
+   "source": "civiel",
+   "first_seen": "2022-09-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Een op afstand gesloten overeenkomst tussen handelaar en consument over levering van energie. Ambtshalve toetsing (pre)contractuele… (ECLI:NL:RBNHO:2022:7749)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2022:7749",
    "date": "2022-09-07T00:00:00+00:00",
@@ -1972,6 +1983,7 @@
   "2022-05",
   "2022-06",
   "2022-07",
-  "2022-08"
+  "2022-08",
+  "2022-09"
  ]
 }
