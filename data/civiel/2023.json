@@ -1898,6 +1898,17 @@
    "toelichting": "warmtelevering"
   },
   {
+   "title": "Rechtbank Zeeland-West-Brabant: Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in… (ECLI:NL:RBZWB:2023:305)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2023:305",
+   "date": "2023-01-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in reconventie afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-01-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Zoutwinning, einde overeenkomst verbonden aan winningsvergunning of winningsplan, uitleg overeenkomst, negatieve en positieve verklaring… (ECLI:NL:GHARL:2023:459)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:459",
    "date": "2023-01-17T00:00:00+00:00",
@@ -1985,5 +1996,8 @@
    "grond": "samenvatting",
    "toelichting": "oxxio"
   }
+ ],
+ "herzocht": [
+  "2023-01"
  ]
 }
