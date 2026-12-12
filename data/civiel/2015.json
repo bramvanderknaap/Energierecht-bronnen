@@ -545,6 +545,17 @@
    "toelichting": "warmtelevering (5x)"
   },
   {
+   "title": "Gerechtshof Den Haag: CAR-verzekering; uitleg uitsluitingsclausule (ECLI:NL:GHDHA:2015:1205)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1205",
+   "date": "2015-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "CAR-verzekering; uitleg uitsluitingsclausule.",
+   "source": "civiel",
+   "first_seen": "2015-05-19T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Rotterdam: afsluiten gas en/of warmtemeters, Warmteregeling (ECLI:NL:RBROT:2015:3655)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2015:3655",
    "date": "2015-05-22T00:00:00+00:00",
@@ -769,6 +780,7 @@
   "2015-01",
   "2015-02",
   "2015-03",
-  "2015-04"
+  "2015-04",
+  "2015-05"
  ]
 }
