@@ -1304,6 +1304,28 @@
    "toelichting": "eneco"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Het hof bekrachtigt de vonnissen van de voorzieningenrechter. Appellant kan tegenover Swifterwint c.s. geen rechten ontlenen aan de… (ECLI:NL:GHARL:2022:3916)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2022:3916",
+   "date": "2022-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het hof bekrachtigt de vonnissen van de voorzieningenrechter. Appellant kan tegenover Swifterwint c.s. geen rechten ontlenen aan de SMD-richtlijn. De verleende vergunningen zijn op basis van de leer van formele rechtskracht in beginsel onherroepelijk en onaantastbaar. Het gebruik van die vergunningen is tegenover appellante daarom niet onrechtmatig. Het hof ziet geen aanleiding om prejudiciële vra",
+   "source": "civiel",
+   "first_seen": "2022-05-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Overeenkomst van opdracht, project zonnepanelen, financieringsvoorbehoud, inspanningsverplichting financiering te verkrijgen, opstalrecht,… (ECLI:NL:RBNHO:2022:4126)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2022:4126",
+   "date": "2022-05-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht, project zonnepanelen, financieringsvoorbehoud, inspanningsverplichting financiering te verkrijgen, opstalrecht, niet gebleken van inspanningen, opdrachtnemer mag uren toelichten",
+   "source": "civiel",
+   "first_seen": "2022-05-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Rotterdam: Incident. Absolute bevoegdheid. Artikel 42 RO. ACM. De Elektriciteitsrichtlijn en de Aardgasrichtlijn. Afwijzing (ECLI:NL:RBROT:2022:3356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:3356",
    "date": "2022-05-04T00:00:00+00:00",
@@ -1913,6 +1935,7 @@
   "2022-01",
   "2022-02",
   "2022-03",
-  "2022-04"
+  "2022-04",
+  "2022-05"
  ]
 }
