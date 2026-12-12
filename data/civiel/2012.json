@@ -292,6 +292,17 @@
    "toelichting": "energieleverancier, energielevering"
   },
   {
+   "title": "Rechtbank Utrecht: Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering… (ECLI:NL:RBUTR:2012:BY2921)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBUTR:2012:BY2921",
+   "date": "2012-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering drinkwaterleverancier in conventie en toewijzing van reconventionele vordering tot herstel drinkwatertoevoer en verklaring",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Hoge Raad: Onrechtmatige daad. Schade aan pand door gasexplosie. Onderzoek naar oorzaak. Waardering deskundigenrapporten. Passeren bewijsaanbod (ECLI:NL:HR:2012:BW3265)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2012:BW3265",
    "date": "2012-07-13T00:00:00+00:00",
@@ -815,6 +826,7 @@
   "2012-03",
   "2012-04",
   "2012-05",
-  "2012-06"
+  "2012-06",
+  "2012-07"
  ]
 }
