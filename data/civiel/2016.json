@@ -699,6 +699,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: WWZ-zaak. Rechtskeuzebeding. Tweemaal gegeven ontslag op staande voet vernietigd. De eerste o.g.v. onvoldoende specifiek omschreven grond.… (ECLI:NL:RBDHA:2016:5102)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2016:5102",
+   "date": "2016-05-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "WWZ-zaak. Rechtskeuzebeding. Tweemaal gegeven ontslag op staande voet vernietigd. De eerste o.g.v. onvoldoende specifiek omschreven grond. De tweede o.g.v. het feit dat deze los van het eerste ontslag onvoldoende grond oplevert. Voorwaardelijke ontbinding",
+   "source": "civiel",
+   "first_seen": "2016-05-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: Contradictoir. Opzegging duurovereenkomst mbt gasleidingen. Door Gemeenten genoemde redenen voldoende zwaarwegend om opzegging te… (ECLI:NL:RBOBR:2016:2348)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2016:2348",
    "date": "2016-05-04T00:00:00+00:00",
@@ -708,6 +719,17 @@
    "first_seen": "2016-05-10T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Opzegging duurovereenkomst door gemeente in verband met mogelijkheid precarioheffing. Geen zwaarwegende grond vereist. Redelijke… (ECLI:NL:RBMNE:2016:2501)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2016:2501",
+   "date": "2016-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging duurovereenkomst door gemeente in verband met mogelijkheid precarioheffing. Geen zwaarwegende grond vereist. Redelijke opzegtermijn. Geen verplichting tot aanbieden vergoeding.",
+   "source": "civiel",
+   "first_seen": "2016-05-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Amsterdam: Belemmeringenwet Privaatrecht. Beschikking Minster in stand gelaten (ECLI:NL:GHAMS:2016:1624)",
@@ -1044,6 +1066,7 @@
   "2016-01",
   "2016-02",
   "2016-03",
-  "2016-04"
+  "2016-04",
+  "2016-05"
  ]
 }
