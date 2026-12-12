@@ -1425,6 +1425,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: Huishoudens met kinderen kunnen worden afgesloten van drinkwater bij wanbetaling De rechtbank in Den Haag heeft vandaag uitspraak gedaan in… (ECLI:NL:RBDHA:2022:3043)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:3043",
+   "date": "2022-04-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huishoudens met kinderen kunnen worden afgesloten van drinkwater bij wanbetaling De rechtbank in Den Haag heeft vandaag uitspraak gedaan in een zaak van Defence for Children en het Nederlands Juristen Comité voor de Mensenrechten (NJCM) tegen de Staat en drinkwaterbedrijven Dunea en PWN. Deze zaak gaat kort gezegd om de vraag of huishoudens met minderjarige kinderen mogen worden afgesloten van dri",
+   "source": "civiel",
+   "first_seen": "2022-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Den Haag: Schade bij ontgraven waterleiding. Beoordelingsmaatstaf voor aansprakelijkheid. CROW 500 Richtlijn. Beheersmaatregelen in de onderzoeks- en… (ECLI:NL:GHDHA:2022:422)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2022:422",
    "date": "2022-04-05T00:00:00+00:00",
@@ -1901,6 +1912,7 @@
  "herzocht": [
   "2022-01",
   "2022-02",
-  "2022-03"
+  "2022-03",
+  "2022-04"
  ]
 }
