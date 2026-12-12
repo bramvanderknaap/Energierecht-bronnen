@@ -1040,6 +1040,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Rotterdam: Evides. Opschorting afgewezen. Achterstand is minder dan 6 maanden, ook wanneer eerder behaald vonnis wordt betrokken (ECLI:NL:RBROT:2020:2683)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:2683",
+   "date": "2020-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Evides. Opschorting afgewezen. Achterstand is minder dan 6 maanden, ook wanneer eerder behaald vonnis wordt betrokken.",
+   "source": "civiel",
+   "first_seen": "2020-03-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Opzegging duurovereenkomsten door Gemeente met aangewezen netwerkbeheerder met betrekking tot elektriciteits- en gasleidingnet,… (ECLI:NL:RBZWB:2020:1823)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2020:1823",
    "date": "2020-03-25T00:00:00+00:00",
@@ -1137,6 +1148,17 @@
    "first_seen": "2020-03-10T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "eneco"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Drinkwaterbedrijf maakt zich schuldig aan discriminatie door recreatieparken te behandelen als kleinverbruikers en te factureren op basis… (ECLI:NL:GHDHA:2020:366)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2020:366",
+   "date": "2020-03-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Drinkwaterbedrijf maakt zich schuldig aan discriminatie door recreatieparken te behandelen als kleinverbruikers en te factureren op basis van het aantal verbruiksadressen op het recreatieterrein.",
+   "source": "civiel",
+   "first_seen": "2020-03-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Amsterdam: OK; enquête; afwijzing verzoek, toewijzing tegenverzoek (ECLI:NL:GHAMS:2020:610)",
@@ -1350,6 +1372,7 @@
  ],
  "herzocht": [
   "2020-01",
-  "2020-02"
+  "2020-02",
+  "2020-03"
  ]
 }
