@@ -237,6 +237,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Overijssel: Vordering uit onrechtmatige daad (artikel 6:162 BW). Het waterleidingbedrijf (gedaagde) heeft in 2007 op verzoek van een particulier de… (ECLI:NL:RBOVE:2021:4370)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2021:4370",
+   "date": "2021-11-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering uit onrechtmatige daad (artikel 6:162 BW). Het waterleidingbedrijf (gedaagde) heeft in 2007 op verzoek van een particulier de watermeteropstelling in een bijgebouw op diens perceel verwijderd. In 2017 blijkt dat er water uit de loze aansluitleiding is gestroomd onder het perceel van de particulier. Aan het bijgebouw en het woonhuis op diens perceel is waterschade ontstaan (verzakkingen, ",
+   "source": "civiel",
+   "first_seen": "2021-11-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: schorsing non concurrentiebeding, vordering wordt afgewezen (ECLI:NL:RBOBR:2021:6093)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2021:6093",
    "date": "2021-11-15T00:00:00+00:00",
@@ -290,6 +301,17 @@
    "first_seen": "2021-11-05T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Rechtbank Noord-Nederland: Nakoming vaststellingsovereenkomst, beroep op dwaling en misbruik van omstandigheden gaat niet op (ECLI:NL:RBNNE:2021:5664)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2021:5664",
+   "date": "2021-11-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nakoming vaststellingsovereenkomst, beroep op dwaling en misbruik van omstandigheden gaat niet op.",
+   "source": "civiel",
+   "first_seen": "2022-03-25T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Noord-Nederland: Artikel 6:230v lid 6 BW. Telefonisch gesloten overeenkomst tot het leveren van energie op initiatief van de energieleverancier.… (ECLI:NL:RBNNE:2021:5103)",
@@ -1721,6 +1743,7 @@
   "2021-07",
   "2021-08",
   "2021-09",
-  "2021-10"
+  "2021-10",
+  "2021-11"
  ]
 }
