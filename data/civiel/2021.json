@@ -1579,6 +1579,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Gerechtshof Den Haag: leidingschade, onrechtmatige daad, betwisting van de schade, stelplicht en bewijslast, berekening van de schade, (ECLI:NL:GHDHA:2021:12)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:12",
+   "date": "2021-01-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "leidingschade, onrechtmatige daad, betwisting van de schade, stelplicht en bewijslast, berekening van de schade,",
+   "source": "civiel",
+   "first_seen": "2021-01-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst tot levering van gas en elektriciteit, vordering tot betaling van de eindnota. Onvoldoende gemotiveerd dat de in rekening… (ECLI:NL:GHARL:2021:210)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2021:210",
    "date": "2021-01-12T00:00:00+00:00",
@@ -1611,5 +1622,8 @@
    "grond": "samenvatting",
    "toelichting": "laadpa"
   }
+ ],
+ "herzocht": [
+  "2021-01"
  ]
 }
