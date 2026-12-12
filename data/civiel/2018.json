@@ -842,6 +842,17 @@
    "toelichting": "netcode elektriciteit"
   },
   {
+   "title": "Rechtbank Rotterdam: Op zichzelf heeft Evides de wettelijke bevoegdheid om de door haar gehanteerde voorwaarden te wijzigen. In concreto worden de gewijzigde… (ECLI:NL:RBROT:2018:534)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:534",
+   "date": "2018-01-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Op zichzelf heeft Evides de wettelijke bevoegdheid om de door haar gehanteerde voorwaarden te wijzigen. In concreto worden de gewijzigde Tarievenvoorwaarden als discriminerend voor (grotere) recreatiebedrijven beoordeeld.",
+   "source": "civiel",
+   "first_seen": "2018-01-25T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Gaswinning in Groningen. Abstracte schadebegroting. In deze procedure staat de vraag centraal of particuliere woningeigenaren en… (ECLI:NL:GHARL:2018:618)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2018:618",
    "date": "2018-01-23T00:00:00+00:00",
@@ -951,5 +962,8 @@
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
   }
+ ],
+ "herzocht": [
+  "2018-01"
  ]
 }
