@@ -325,6 +325,17 @@
    "toelichting": "biogas"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Schadestaatprocedure (ECLI:NL:GHARL:2017:8292)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8292",
+   "date": "2017-09-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadestaatprocedure.",
+   "source": "civiel",
+   "first_seen": "2017-09-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing… (ECLI:NL:GHARL:2017:8029)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8029",
    "date": "2017-09-12T00:00:00+00:00",
@@ -1114,6 +1125,7 @@
   "2017-05",
   "2017-06",
   "2017-07",
-  "2017-08"
+  "2017-08",
+  "2017-09"
  ]
 }
