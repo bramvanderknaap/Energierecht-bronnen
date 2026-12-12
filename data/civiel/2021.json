@@ -1491,6 +1491,17 @@
    "toelichting": "elektriciteitswet, gaswet, tarievencode"
   },
   {
+   "title": "Rechtbank Noord-Holland: mislukte incasso factuur (ECLI:NL:RBNHO:2021:1032)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2021:1032",
+   "date": "2021-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "mislukte incasso factuur",
+   "source": "civiel",
+   "first_seen": "2021-02-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Gelderland: art. 6:162 BW; beschadiging ondergrondse kabel door grondroerder onrechtmatig handelen?; aan zorgvuldigheidsnorm voldaan; grondroerder niet… (ECLI:NL:RBGEL:2021:783)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2021:783",
    "date": "2021-02-05T00:00:00+00:00",
@@ -1624,6 +1635,7 @@
   }
  ],
  "herzocht": [
-  "2021-01"
+  "2021-01",
+  "2021-02"
  ]
 }
