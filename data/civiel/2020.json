@@ -402,6 +402,28 @@
    "toelichting": "elektriciteitswet, gaswet, meetcode"
   },
   {
+   "title": "Rechtbank Noord-Holland: Arbeidsrecht. Ontbinding arbeidsovereenkomst statutair bestuurder (ECLI:NL:RBNHO:2020:6962)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2020:6962",
+   "date": "2020-08-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Arbeidsrecht. Ontbinding arbeidsovereenkomst statutair bestuurder.",
+   "source": "civiel",
+   "first_seen": "2020-09-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Den Haag: In deze zaak is vast komen te staan dat gedaagde bij het uitvoeren van graafwerkzaamheden onrechtmatig heeft gehandeld jegens eiseres omdat… (ECLI:NL:RBDHA:2020:9261)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:9261",
+   "date": "2020-08-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In deze zaak is vast komen te staan dat gedaagde bij het uitvoeren van graafwerkzaamheden onrechtmatig heeft gehandeld jegens eiseres omdat gedaagde de op haar rustende zorgplicht heeft geschonden. Daarom is gedaagde jegens eiseres schadeplichtig. Ten aanzien van de schadeomvang is geoordeeld dat geen sprake is van een verbetering, maar van een noodzakelijke reparatie, hetgeen ertoe heeft geleid d",
+   "source": "civiel",
+   "first_seen": "2020-09-24T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Spoed kort geding. Plaatsing windturbine waardoor overdraai boven perceel eiser. Voorzieningenrechter wijst door eiser gevorderd verbod om… (ECLI:NL:GHAMS:2020:2252)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:2252",
    "date": "2020-08-11T00:00:00+00:00",
@@ -1421,6 +1443,7 @@
   "2020-04",
   "2020-05",
   "2020-06",
-  "2020-07"
+  "2020-07",
+  "2020-08"
  ]
 }
