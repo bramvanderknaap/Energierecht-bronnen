@@ -160,6 +160,17 @@
    "toelichting": "vattenfall"
   },
   {
+   "title": "Gerechtshof Den Haag: Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk (ECLI:NL:GHDHA:2023:2688)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2023:2688",
+   "date": "2023-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk.",
+   "source": "civiel",
+   "first_seen": "2024-01-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Gelderland: Kort geding. Art. 23 en 24 Elektriciteitswet 1998. Elektriciteitsaansluitingen kleinverbruik. Verzoek om aansluiting onder dwangsom… (ECLI:NL:RBGEL:2023:6637)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:6637",
    "date": "2023-12-06T00:00:00+00:00",
@@ -2085,6 +2096,7 @@
   "2023-08",
   "2023-09",
   "2023-10",
-  "2023-11"
+  "2023-11",
+  "2023-12"
  ]
 }
