@@ -72,6 +72,17 @@
    "toelichting": "gasunie"
   },
   {
+   "title": "Rechtbank Amsterdam: Verzoek tot het houden van een voorlopig deskundigenonderzoek. Rechtbank verklaart zich onbevoegd om kennis te nemen van het verzoek in… (ECLI:NL:RBAMS:2018:8507)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:8507",
+   "date": "2018-11-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek tot het houden van een voorlopig deskundigenonderzoek. Rechtbank verklaart zich onbevoegd om kennis te nemen van het verzoek in verband met een arbitrage procedure.",
+   "source": "civiel",
+   "first_seen": "2018-11-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Rechtbank Limburg: Opzegvergoeding tussentijdse beëindiging energiecontract. Die opzegging is niet verschuldigd ingeval de leverancier het contract… (ECLI:NL:RBLIM:2018:11036)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:11036",
    "date": "2018-11-21T00:00:00+00:00",
@@ -1039,6 +1050,7 @@
   "2018-07",
   "2018-08",
   "2018-09",
-  "2018-10"
+  "2018-10",
+  "2018-11"
  ]
 }
