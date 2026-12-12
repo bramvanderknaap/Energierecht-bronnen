@@ -127,6 +127,17 @@
    "toelichting": "warmteregeling"
   },
   {
+   "title": "Rechtbank Midden-Nederland: Onrechtmatige perspublicaties, rectificatie, delisting, herhalingsverbod (ECLI:NL:RBMNE:2024:6930)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2024:6930",
+   "date": "2024-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige perspublicaties, rectificatie, delisting, herhalingsverbod.",
+   "source": "civiel",
+   "first_seen": "2024-12-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Molenzaak. Verdeling van vergoedingen die partijen gezamenlijk ontvangen als deelnemers aan een windmolenproject. Voor de onderlinge… (ECLI:NL:GHARL:2024:7633)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:7633",
    "date": "2024-12-10T00:00:00+00:00",
@@ -169,6 +180,17 @@
    "first_seen": "2025-03-27T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "GULF GAS"
+  },
+  {
+   "title": "Hoge Raad: Procesrecht. Internationale arbitrage. Vernietigingsprocedure, art. 1065 Rv. Bilateraal investeringsverdrag Russische Federatie – Oekraïne… (ECLI:NL:HR:2024:1810)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2024:1810",
+   "date": "2024-12-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Procesrecht. Internationale arbitrage. Vernietigingsprocedure, art. 1065 Rv. Bilateraal investeringsverdrag Russische Federatie – Oekraïne (BIT 1998). Onteigening bezittingen op de Krim, schadevergoeding. Bevoegdheidsverweren, vraag of partij is verschenen in arbitrale procedure, art. 1052 Rv. Uitleg begrip ‘territory’ in BIT 1998, Weens Verdragenverdrag. Splitsing arbitrale procedure, vraag of in",
+   "source": "civiel",
+   "first_seen": "2024-12-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Oost-Brabant: Budget Energie heeft de terugleververgoeding voor elektriciteit teruggebracht van 100% naar 50%. Klant vindt dit geen redelijk percentage.… (ECLI:NL:RBOBR:2024:6255)",
@@ -2569,6 +2591,7 @@
   "2024-08",
   "2024-09",
   "2024-10",
-  "2024-11"
+  "2024-11",
+  "2024-12"
  ]
 }
