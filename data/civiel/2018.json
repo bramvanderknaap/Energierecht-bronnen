@@ -182,6 +182,17 @@
    "toelichting": "mijnbouwwet"
   },
   {
+   "title": "Gerechtshof Amsterdam: Vordering tot betaling uit hoofde van overeenkomst van opdracht tot doen van onderzoek naar verkrijging subsidies voor bepaald project op… (ECLI:NL:GHAMS:2018:3529)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:3529",
+   "date": "2018-10-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling uit hoofde van overeenkomst van opdracht tot doen van onderzoek naar verkrijging subsidies voor bepaald project op basis van ‘no cure, no pay’. Tussen welke partijen was overeenkomst gesloten en wat was inhoud overeenkomst? Voldoende werkzaamheden verricht voor recht op (succes)fee.",
+   "source": "civiel",
+   "first_seen": "2018-10-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Geschil over eindafrekening na beëindiging van een samenwerking op het gebied van zonne-energie. Bewijsopdracht (ECLI:NL:RBMNE:2018:4725)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:4725",
    "date": "2018-09-21T00:00:00+00:00",
@@ -1027,6 +1038,7 @@
   "2018-06",
   "2018-07",
   "2018-08",
-  "2018-09"
+  "2018-09",
+  "2018-10"
  ]
 }
