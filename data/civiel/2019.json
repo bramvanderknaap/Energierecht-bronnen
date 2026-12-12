@@ -138,6 +138,28 @@
    "toelichting": "mijnbouwwet"
   },
   {
+   "title": "Gerechtshof Den Haag: Toedrachtsonderzoek na graaf-/leidingschade. Kosten van door storingsdienst van gelaedeerde ingeschakelde expert vergoedbaar (artikel 6:69… (ECLI:NL:GHDHA:2019:3360)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2019:3360",
+   "date": "2019-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Toedrachtsonderzoek na graaf-/leidingschade. Kosten van door storingsdienst van gelaedeerde ingeschakelde expert vergoedbaar (artikel 6:69 lid 2, onder b, BW).",
+   "source": "civiel",
+   "first_seen": "2019-12-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht; consumentenrecht. Vervolg van HR 8 november 2019, ECLI:NL:HR:2019:1730. Is tussen consument en drinkwaterbedrijf een… (ECLI:NL:HR:2019:1972)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:1972",
+   "date": "2019-12-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht; consumentenrecht. Vervolg van HR 8 november 2019, ECLI:NL:HR:2019:1730. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde levering van drinkwater? Art. 7:7 lid 2 BW (oud en nieuw). Uitleg van Richtlijn 97/7/EG (koop op afstand), Richtlijn 2005/29/EG (oneerlijke handelspraktijken) en Richtlijn 2011/83/EU (consumentenrechten). H",
+   "source": "civiel",
+   "first_seen": "2019-12-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: verstek ambtshalve toetsen dagvaarding voldoet niet aan de eisen van art 111Rv en 21Rv. Akte na tussenvonnis. Energieovereenkomst,… (ECLI:NL:RBAMS:2019:9049)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:9049",
    "date": "2019-12-09T00:00:00+00:00",
@@ -1436,6 +1458,7 @@
   "2019-08",
   "2019-09",
   "2019-10",
-  "2019-11"
+  "2019-11",
+  "2019-12"
  ]
 }
