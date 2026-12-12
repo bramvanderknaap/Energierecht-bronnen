@@ -754,6 +754,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Rotterdam: Infraschade. Onzorgvuldig gehandeld bij ondergraven waterleiding? (ECLI:NL:RBROT:2020:4736)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:4736",
+   "date": "2020-05-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Infraschade. Onzorgvuldig gehandeld bij ondergraven waterleiding?",
+   "source": "civiel",
+   "first_seen": "2020-06-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek ambtshalve toetsen. Energie overeenkomst buiten verkoopruimte (deur tot deur actie). onvoldoende gesteld dat eiser de overeenkomst… (ECLI:NL:RBAMS:2020:2605)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2020:2605",
    "date": "2020-05-28T00:00:00+00:00",
@@ -1385,6 +1396,7 @@
   "2020-01",
   "2020-02",
   "2020-03",
-  "2020-04"
+  "2020-04",
+  "2020-05"
  ]
 }
