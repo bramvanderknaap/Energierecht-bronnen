@@ -204,6 +204,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Gelderland: Tussen de gemeente en de rechtsvoorganger van Vitens is in 1959 een overeenkomst gesloten voor onbepaalde tijd inzake de aanleg en… (ECLI:NL:RBGEL:2015:6155)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:6155",
+   "date": "2015-09-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussen de gemeente en de rechtsvoorganger van Vitens is in 1959 een overeenkomst gesloten voor onbepaalde tijd inzake de aanleg en exploitatie van een waterleidingnet door bedoelde rechtsvoorganger. Overeengekomen is dat voor het hebben van leidingen in de grond van de gemeente geen precariorechten behoefden te worden betaald. De gemeente zegt deze overeenkomst in 2014 op, waarmee voor de gemeente",
+   "source": "civiel",
+   "first_seen": "2015-10-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Energieleverancier vordert betaling van geleverde energie. De afnemer is een grootverbruiker, die voor het opnemen van de meterstanden een… (ECLI:NL:RBNHO:2015:10002)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2015:10002",
    "date": "2015-09-16T00:00:00+00:00",
@@ -828,6 +839,7 @@
   "2015-05",
   "2015-06",
   "2015-07",
-  "2015-08"
+  "2015-08",
+  "2015-09"
  ]
 }
