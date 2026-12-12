@@ -1007,6 +1007,28 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Amsterdam: Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te… (ECLI:NL:RBAMS:2023:8898)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:8898",
+   "date": "2023-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te krijgen in de cijfers en het gevoerde beleid.",
+   "source": "civiel",
+   "first_seen": "2024-07-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Hoge Raad: Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW (ECLI:NL:HR:2023:956)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2023:956",
+   "date": "2023-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW.",
+   "source": "civiel",
+   "first_seen": "2023-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen. Niet gebleken dat Nuon heeft voldaan aan precontractuele informatieplichten door overlegging huidig bestelproces… (ECLI:NL:RBROT:2023:4910)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:4910",
    "date": "2023-06-22T00:00:00+00:00",
@@ -1049,6 +1071,17 @@
    "first_seen": "2023-06-21T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn… (ECLI:NL:RBROT:2023:5011)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:5011",
+   "date": "2023-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn schade (misgelopen subsidies) niet nader onderbouwd. Niet voldaan aan stelplicht. Afwijzing vorderingen.",
+   "source": "civiel",
+   "first_seen": "2023-06-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Contract energielevering voldoet niet aan het vereiste zoals gesteld in art. 6:230v lid 3 BW (ECLI:NL:GHAMS:2023:1371)",
@@ -2024,6 +2057,7 @@
   "2023-02",
   "2023-03",
   "2023-04",
-  "2023-05"
+  "2023-05",
+  "2023-06"
  ]
 }
