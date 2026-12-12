@@ -314,6 +314,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Gerechtshof Den Haag: Vervoerrecht. Aanvaring waterleiding. Schadebegroting (zaakschade). Voordeeltoerekening (ECLI:NL:GHDHA:2021:2852)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:2852",
+   "date": "2021-10-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vervoerrecht. Aanvaring waterleiding. Schadebegroting (zaakschade). Voordeeltoerekening.",
+   "source": "civiel",
+   "first_seen": "2022-05-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Liander heeft een capaciteitsprobleem voor het transport van energie. Een van haar afnemers overschrijdt maandelijks de contractueel… (ECLI:NL:RBAMS:2021:6073)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2021:6073",
    "date": "2021-10-25T00:00:00+00:00",
@@ -1709,6 +1720,7 @@
   "2021-06",
   "2021-07",
   "2021-08",
-  "2021-09"
+  "2021-09",
+  "2021-10"
  ]
 }
