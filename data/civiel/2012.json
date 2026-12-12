@@ -138,6 +138,17 @@
    "toelichting": "aardbevingsschade"
   },
   {
+   "title": "Rechtbank Almelo: Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De… (ECLI:NL:RBALM:2012:BY2268)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALM:2012:BY2268",
+   "date": "2012-10-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De vordering wordt afgewezen omdat de leverancier niet heeft gesteld dat is voldaan aan de Regeling afsluitbeleid voor kleinverbruikers van drinkwater.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Alkmaar: Overeenkomst tot stand gekomen door aanvaarding aanbod (ECLI:NL:RBALK:2012:BY5735)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BY5735",
    "date": "2012-10-15T00:00:00+00:00",
@@ -829,6 +840,7 @@
   "2012-06",
   "2012-07",
   "2012-08",
-  "2012-09"
+  "2012-09",
+  "2012-10"
  ]
 }
