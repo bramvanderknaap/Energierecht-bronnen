@@ -710,6 +710,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Gerechtshof Leeuwarden: Aansprakelijkheid gemeente voor uitlating havenmeester? Hof oordeelt dat appellant niet zonder meer af mocht gaan op deze mededeling… (ECLI:NL:GHLEE:2011:BQ5760)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BQ5760",
+   "date": "2011-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid gemeente voor uitlating havenmeester? Hof oordeelt dat appellant niet zonder meer af mocht gaan op deze mededeling terwijl voorts niet is komen vast te staan dat de beweerderlijke schade in causaal verband staat tot de mededeling van de havenmeester.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Alkmaar: Naar het oordeel van de kantonrechter bestaat er in deze zaak gerede twijfel over de juistheid van de meetinrichting en/of de meetgegevens… (ECLI:NL:RBALK:2011:BU6773)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2011:BU6773",
    "date": "2011-05-16T00:00:00+00:00",
@@ -1165,6 +1176,7 @@
   "2011-01",
   "2011-02",
   "2011-03",
-  "2011-04"
+  "2011-04",
+  "2011-05"
  ]
 }
