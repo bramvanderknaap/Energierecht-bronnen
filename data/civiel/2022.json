@@ -1755,6 +1755,17 @@
    "toelichting": "eneco"
   },
   {
+   "title": "Rechtbank Den Haag: Collectieve actie. Tussenvonnis met beslissingen over de ontvankelijkheid en het aanwijzen van een Exclusieve Belangenbehartiger (ECLI:NL:RBDHA:2022:535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:535",
+   "date": "2022-01-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Collectieve actie. Tussenvonnis met beslissingen over de ontvankelijkheid en het aanwijzen van een Exclusieve Belangenbehartiger.",
+   "source": "civiel",
+   "first_seen": "2022-01-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: De kantonrechter heeft nadere informatie nodig over de overgang van de energieovereenkomst van een consument van het failliete Flexenergie… (ECLI:NL:RBAMS:2022:263)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:263",
    "date": "2022-01-24T00:00:00+00:00",
@@ -1853,5 +1864,8 @@
    "grond": "samenvatting",
    "toelichting": "windpark"
   }
+ ],
+ "herzocht": [
+  "2022-01"
  ]
 }
