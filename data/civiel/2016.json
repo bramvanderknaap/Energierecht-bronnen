@@ -809,6 +809,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Amsterdam: Overeenkomst tot levering van water niet vast komen te staan. Ongevraagde levering doet geen betalingsverplichting voor de gebruiker van… (ECLI:NL:RBAMS:2016:2118)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:2118",
+   "date": "2016-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van water niet vast komen te staan. Ongevraagde levering doet geen betalingsverplichting voor de gebruiker van water ontstaan. Artikel 7:7 lid 2 BW.",
+   "source": "civiel",
+   "first_seen": "2016-04-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Geschil over transformatorinstallatie die hele woonwijk blijkt te bedienen in te slopen pand. Recht van opstal? Bewijsopdracht (ECLI:NL:RBROT:2016:2463)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:2463",
    "date": "2016-03-30T00:00:00+00:00",
@@ -1032,6 +1043,7 @@
  "herzocht": [
   "2016-01",
   "2016-02",
-  "2016-03"
+  "2016-03",
+  "2016-04"
  ]
 }
