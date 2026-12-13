@@ -765,6 +765,17 @@
    "toelichting": "essent, rwe"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water (ECLI:NL:GHSHE:2010:BL6583)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2010:BL6583",
+   "date": "2010-03-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Maastricht: Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg (ECLI:NL:RBMAA:2010:BL7687)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL7687",
    "date": "2010-02-24T00:00:00+00:00",
@@ -954,6 +965,7 @@
  ],
  "herzocht": [
   "2010-01",
-  "2010-02"
+  "2010-02",
+  "2010-03"
  ]
 }
