@@ -387,6 +387,8 @@ def eurlex_proposals(feed):
         if not date:
             continue
         title = sentence_case((r.get("title_nl") or r.get("title_en") or {}).get("value", "").strip())
+        if feed.get("exclude_title") and re.search(feed["exclude_title"], title, re.I):
+            continue
         if len(title) > 300:
             title = title[:300].rsplit(" ", 1)[0] + "…"
         items.append({

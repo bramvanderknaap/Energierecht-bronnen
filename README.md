@@ -1,7 +1,7 @@
 # Energierecht Bronnen
 
 Een website die publicaties en rechtsbronnen over energierecht op één plek verzamelt:
-ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitspraken van het CBb en de civiele rechter (sinds 2010), en arresten van het Hof van Justitie van de EU.
+ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitspraken van het CBb en de civiele rechter (sinds 2010), arresten van het Hof van Justitie van de EU en wetsvoorstellen van de Europese Commissie (EUR-Lex).
 
 ## Hoe werkt het?
 
@@ -10,6 +10,14 @@ ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitsprake
 - `.github/workflows/update.yml` – laat GitHub dit script elke ochtend automatisch draaien.
 - `index.html`, `style.css`, `app.js` – de website zelf, gepubliceerd via GitHub Pages.
 - `assets/` – het logo, de lettertypen (Bricolage Grotesque en Inter, zelf gehost in `assets/fonts/`) en de foto's (`assets/foto/`, met makers en licenties in `assets/foto/LICENTIES.txt`). De stijl volgt wintervlam.eu.
+
+## Wetsvoorstellen (EUR-Lex)
+
+De bron `eurlex` haalt wetsvoorstellen van de Europese Commissie (COM-documenten, CELEX `5....PC....`) sinds 2019 op uit dezelfde
+databank van het Publicatiebureau als de arresten (Cellar, feed type `eurlex` in `scripts/fetch.py`). Een voorstel telt als het
+onder het onderwerp Energie is ingedeeld of door het directoraat-generaal Energie is opgesteld; dat laatste staat er bij een nieuw
+voorstel meteen bij. Zolang er geen Nederlandse vertaling is, staat de Engelse titel erbij. Machtigingen aan lidstaten voor een
+verlaagd belastingtarief op energie (Richtlijn 2003/96) vallen af (`exclude_title`).
 
 ## Arresten van het Hof van Justitie
 
