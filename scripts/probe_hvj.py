@@ -1,12 +1,16 @@
-"""Tijdelijke controle: werkt de opgesplitste zoekvraag naar arresten van het Hof van Justitie?"""
-import json, sys, time
+"""Tijdelijke controle: welke datumvelden heeft een arrest in Cellar, en welke klopt met de uitspraakdatum?"""
+import json, sys
 sys.path.insert(0, "scripts")
 import fetch
 
-src = next(s for s in json.load(open("sources.json")) if s["id"] == "hvjeu")
-feed = next(f for f in src["feeds"] if f["type"] == "hvj")
-t0 = time.time()
-items = fetch.hvj_judgments(feed)
-print(f"== {len(items)} arresten in {time.time() - t0:.0f}s; nieuwste: {[i['date'][:10] + ' ' + i['title'][:60] for i in items[:5]]}")
-have = {i["url"] for i in json.load(open("data/items.json"))["items"] if i.get("source") == "hvjeu"} if isinstance(json.load(open("data/items.json")), dict) else set()
-print(f"== waarvan nieuw t.o.v. data/items.json: {len([i for i in items if i['url'] not in have])} (databank heeft {len(have)})")
+EP = "https://publications.europa.eu/webapi/rdf/sparql"
+# Stadtwerke Leipzig T-313/20 (arrest 17-5-2023), Veejaam C-470/20 (15-12-2022), EDP C-331/21 (26-10-2023), Eneco Wind C-325/25 (26-11-2026)
+for celex in ["62020TJ0313", "62020CJ0470", "62021CJ0331", "62025CJ0325"]:
+    q = f"""PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?p ?o WHERE {{ ?w cdm:resource_legal_id_celex ?c . FILTER(STR(?c) = "{celex}")
+  ?w ?p ?o . FILTER(isLiteral(?o) && (datatype(?o) = xsd:date || datatype(?o) = xsd:dateTime)) }}"""
+    rows = fetch.sparql(EP, q, timeout=120, attempts=1)
+    print(f"== {celex}")
+    for r in rows:
+        print(f"   {r['p']['value'].rsplit('#', 1)[-1]:55s} {r['o']['value']}")
