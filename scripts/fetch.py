@@ -213,9 +213,9 @@ def collect(source, first_run=False):
             found.extend(items)
             continue
         try:
-            if feed["type"] == "hvj":
+            if feed["type"] in ("hvj", "eurlex"):
                 time.sleep(3)  # vriendelijk blijven voor de websites
-                items = hvj_judgments(feed)
+                items = hvj_judgments(feed) if feed["type"] == "hvj" else eurlex_proposals(feed)
                 report.append(f"  OK   {len(items):4d}  {feed['url']}")
                 found.extend(items)
                 continue
@@ -338,6 +338,64 @@ def hvj_item(row):
         "date": f"{date}T00:00:00+00:00",
         "summary": " ".join(rest)[:600],
     }
+
+
+EURLEX_QUERY = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?celex (MIN(?d) AS ?date) (MIN(?s) AS ?sent) (SAMPLE(?nl) AS ?title_nl) (SAMPLE(?en) AS ?title_en) WHERE {{
+  ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?d .
+  FILTER(REGEX(STR(?celex), "^5[0-9]{{4}}PC[0-9]{{4}}$") && ?d >= "{since}"^^xsd:date)
+  {{ ?w cdm:resource_legal_is_about_subject-matter <http://publications.europa.eu/resource/authority/subject-matter/ENER> }}
+  UNION {{ ?w cdm:work_created_by_agent <http://publications.europa.eu/resource/authority/corporate-body/ENER> }}
+  OPTIONAL {{ ?w cdm:resource_legal_date_dispatch ?s }}
+  OPTIONAL {{ ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/NLD> ; cdm:expression_title ?nl }}
+  OPTIONAL {{ ?f cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?en }}
+}} GROUP BY ?celex ORDER BY DESC(?date) LIMIT {limit}"""
+
+# Hoofdletters in titels van voorstellen ("Voorstel voor een VERORDENING VAN HET EUROPEES PARLEMENT EN DE RAAD")
+CAPS = {"EUROPEES PARLEMENT": "Europees Parlement", "EUROPEAN PARLIAMENT": "European Parliament", "RAAD": "Raad",
+        "COUNCIL": "Council", "COMMISSIE": "Commissie", "COMMISSION": "Commission", "EUROPESE UNIE": "Europese Unie",
+        "EUROPEAN UNION": "European Union", "EURATOM": "Euratom"}
+
+
+KEEP_CAPS = {"EU", "EG", "EER", "EEA", "ETS", "ECT", "LNG", "ACER", "REMIT", "ENTSO", "TSO", "DSO", "CCS", "CCUS", "TEN"}
+
+
+def sentence_case(title):
+    for caps, nice in CAPS.items():
+        title = re.sub(r"\b" + caps + r"\b", nice, title)
+    low = lambda m: " ".join(w if w in KEEP_CAPS else w.lower() for w in m.group(0).split(" "))
+    title = re.sub(r"\b[A-ZÀ-Ý]{2,}(?: [A-ZÀ-Ý]{2,})+\b", low, title)  # reeksen als "VAN HET", "AND OF THE"
+    return re.sub(r"\b[A-ZÀ-Ý]{4,}\b", low, title)  # losse woorden als "VERORDENING"
+
+
+def eurlex_proposals(feed):
+    """Wetsvoorstellen van de Europese Commissie (COM-documenten, CELEX 5....PC....) over energie, uit dezelfde databank
+    als de arresten (Cellar). Relevant is een voorstel als het Publicatiebureau het onder het onderwerp Energie indeelt,
+    of als het door het directoraat-generaal Energie is opgesteld (dat is er bij een nieuw voorstel meteen)."""
+    query = EURLEX_QUERY.format(since=feed["since"], limit=feed.get("limit", 300))
+    rows = sparql(feed["url"], query)
+    print(f"    EUR-Lex: {len(rows)} wetsvoorstellen")
+    today = datetime.now(timezone.utc).date().isoformat()
+    items = []
+    for r in rows:
+        celex = r["celex"]["value"]
+        year, number = celex[1:5], int(celex[7:11])
+        # De datum moet in het jaar van het COM-nummer liggen en niet in de toekomst (zie de datums bij het Hof)
+        date = next((d for d in (r.get("date", {}).get("value", "")[:10], r.get("sent", {}).get("value", "")[:10])
+                     if d[:4] == year and d <= today), None)
+        if not date:
+            continue
+        title = sentence_case((r.get("title_nl") or r.get("title_en") or {}).get("value", "").strip())
+        if len(title) > 300:
+            title = title[:300].rsplit(" ", 1)[0] + "…"
+        items.append({
+            "title": f"{title or 'Wetsvoorstel'} (COM({year}) {number})",
+            "url": f"https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:{celex}",
+            "date": f"{date}T00:00:00+00:00",
+            "summary": "" if r.get("title_nl") else "Nog geen Nederlandse vertaling beschikbaar.",
+        })
+    return items
 
 
 MONTHS = {
