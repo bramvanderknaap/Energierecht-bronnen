@@ -292,6 +292,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank 's-Gravenhage: Vordering uitkering verzekeringspenningen na brand wordt toegewezen. De verzekeraar weigert uitkering. Zij heeft o.b.v. van het technisch… (ECLI:NL:RBSGR:2010:BN9393)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2010:BN9393",
+   "date": "2010-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering uitkering verzekeringspenningen na brand wordt toegewezen. De verzekeraar weigert uitkering. Zij heeft o.b.v. van het technisch en tactisch rapportage van de door haar ingeschakelde expert aangenomen dat er sprake is geweest van merkelijke schuld aan de zijde van de verzekerde. Uit het technisch onderzoek uitgevoerd door de (gerenommeerde) expert ingeschakeld door de verzekerde volgt dat",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Rechtbank Rotterdam: Verzekeringszaak. CAR-verzekering. Verzekerd werk. Dekking? (ECLI:NL:RBROT:2010:BO8129)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BO8129",
    "date": "2010-09-01T00:00:00+00:00",
@@ -534,6 +545,17 @@
    "toelichting": "ENECO"
   },
   {
+   "title": "Gerechtshof Leeuwarden: Verbintenissenrecht. Terugbetaling subsidies voor Energie Prestatie Adviezen (ECLI:NL:GHLEE:2010:BN0750)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BN0750",
+   "date": "2010-05-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Terugbetaling subsidies voor Energie Prestatie Adviezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof Arnhem: Overschrijding gecontracteerde transportvermogen. - Is verzoek om gedurende een nader aangegeven periode te kunnen beschikken over extra… (ECLI:NL:GHARN:2010:BM4497)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BM4497",
    "date": "2010-05-04T00:00:00+00:00",
@@ -765,6 +787,17 @@
    "toelichting": "essent, rwe"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water (ECLI:NL:GHSHE:2010:BL6583)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2010:BL6583",
+   "date": "2010-03-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Maastricht: Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg (ECLI:NL:RBMAA:2010:BL7687)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL7687",
    "date": "2010-02-24T00:00:00+00:00",
@@ -886,6 +919,17 @@
    "toelichting": "Main Energie"
   },
   {
+   "title": "Gerechtshof 's-Gravenhage: Beroep tegen weigering merkinschrijving door BBIE op absolute gronden afgewezen; gedeponeerde teken THE POWER PIONEERS heeft geen… (ECLI:NL:GHSGR:2010:BL1934)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2010:BL1934",
+   "date": "2010-01-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep tegen weigering merkinschrijving door BBIE op absolute gronden afgewezen; gedeponeerde teken THE POWER PIONEERS heeft geen onderscheidend vermogen omdat het beschrijvend is; zal bovendien worden opgevat als algemene aanprijzing of verkoopbevorderend.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Leeuwarden: Bouw van afvaloven te Harlingen. Vordering van stichting Afvaloven Nee en omwonenden tot het opleggen van een bouwstop afgewezen (ECLI:NL:RBLEE:2010:BL0396)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLEE:2010:BL0396",
    "date": "2010-01-25T00:00:00+00:00",
@@ -940,5 +984,19 @@
    "grond": "wet",
    "toelichting": "meetcode"
   }
+ ],
+ "herzocht": [
+  "2010-01",
+  "2010-02",
+  "2010-03",
+  "2010-04",
+  "2010-05",
+  "2010-06",
+  "2010-07",
+  "2010-08",
+  "2010-09",
+  "2010-10",
+  "2010-11",
+  "2010-12"
  ]
 }

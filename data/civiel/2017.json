@@ -138,6 +138,17 @@
    "toelichting": "warmteregeling"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Incident ex art. 843a Rv. In essentie komt het standpunt van appellante erop neer dat zij belang heeft bij inzage in dan wel afgifte van de… (ECLI:NL:GHARL:2017:10443)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:10443",
+   "date": "2017-11-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incident ex art. 843a Rv. In essentie komt het standpunt van appellante erop neer dat zij belang heeft bij inzage in dan wel afgifte van de gehele projectadministratie, omdat dit relevant zou zijn voor het (verder) concretiseren van haar schadevergoedingsvorderingen. Appellante heeft haar vorderingen in eerste aanleg in een akte van twintig pagina's met acht - soms lijvige - producties reeds gedet",
+   "source": "civiel",
+   "first_seen": "2017-11-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Eiseres beroept zich op non conformiteit van aan haar geleverde RM6 installaties omdat de voor levering aangegeven verwachte levensduur… (ECLI:NL:RBNHO:2017:9774)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:9774",
    "date": "2017-11-22T00:00:00+00:00",
@@ -323,6 +334,17 @@
    "first_seen": "2017-09-20T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "biogas"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Schadestaatprocedure (ECLI:NL:GHARL:2017:8292)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8292",
+   "date": "2017-09-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadestaatprocedure.",
+   "source": "civiel",
+   "first_seen": "2017-09-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing… (ECLI:NL:GHARL:2017:8029)",
@@ -897,6 +919,17 @@
    "toelichting": "Energy Sales B.V."
   },
   {
+   "title": "Rechtbank Amsterdam: Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst,… (ECLI:NL:RBAMS:2017:2067)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:2067",
+   "date": "2017-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst, afsluiting van wateraansluiting afgewezen, nu consument wel overeenkomst wil aangaan met Waternet.",
+   "source": "civiel",
+   "first_seen": "2017-03-31T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Den Haag: Merkenrecht;:oppositie. geen verwarringsgevaar, nu de elementen van de merken \"Nederlandse\" en \"Maatschappij\" niet als herkomstaanduiding… (ECLI:NL:GHDHA:2017:3096)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2017:3096",
    "date": "2017-03-21T00:00:00+00:00",
@@ -1094,5 +1127,19 @@
    "grond": "wet",
    "toelichting": "meetcode"
   }
+ ],
+ "herzocht": [
+  "2017-01",
+  "2017-02",
+  "2017-03",
+  "2017-04",
+  "2017-05",
+  "2017-06",
+  "2017-07",
+  "2017-08",
+  "2017-09",
+  "2017-10",
+  "2017-11",
+  "2017-12"
  ]
 }

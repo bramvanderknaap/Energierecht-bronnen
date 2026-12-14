@@ -160,6 +160,17 @@
    "toelichting": "vattenfall"
   },
   {
+   "title": "Gerechtshof Den Haag: Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk (ECLI:NL:GHDHA:2023:2688)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2023:2688",
+   "date": "2023-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk.",
+   "source": "civiel",
+   "first_seen": "2024-01-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Gelderland: Kort geding. Art. 23 en 24 Elektriciteitswet 1998. Elektriciteitsaansluitingen kleinverbruik. Verzoek om aansluiting onder dwangsom… (ECLI:NL:RBGEL:2023:6637)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:6637",
    "date": "2023-12-06T00:00:00+00:00",
@@ -424,6 +435,17 @@
    "toelichting": "biogas"
   },
   {
+   "title": "Rechtbank Amsterdam: Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen (ECLI:NL:RBAMS:2023:6522)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:6522",
+   "date": "2023-10-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-10-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Uitleg overeenkomst bij bouw windmolens; molenaarswoningen. De molenaars claimen het recht de molens bij hun woningen ’s nachts stil te… (ECLI:NL:GHARL:2023:8722)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:8722",
    "date": "2023-10-17T00:00:00+00:00",
@@ -631,6 +653,17 @@
    "first_seen": "2023-12-15T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Gelderland: Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald… (ECLI:NL:RBGEL:2023:5115)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:5115",
+   "date": "2023-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald project een projectbegeleidingsovereenkomst tot stand is gekomen. Eiseres heeft bewijsopdracht gekregen. De rechtbank acht na verhoor van getuigen mede gelet op grond van de omstandigheden van geval het bewijs geleverd. Gedaagde wordt veroordeeld om de gebruikelijke",
+   "source": "civiel",
+   "first_seen": "2023-09-09T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Samenwerkingsovereenkomst energieleverancier en intermediair. Intermediair krijgt tijdens de samenwerking ook zelf de hoedanigheid van… (ECLI:NL:GHAMS:2023:2454)",
@@ -1007,6 +1040,28 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Amsterdam: Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te… (ECLI:NL:RBAMS:2023:8898)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:8898",
+   "date": "2023-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te krijgen in de cijfers en het gevoerde beleid.",
+   "source": "civiel",
+   "first_seen": "2024-07-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Hoge Raad: Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW (ECLI:NL:HR:2023:956)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2023:956",
+   "date": "2023-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW.",
+   "source": "civiel",
+   "first_seen": "2023-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen. Niet gebleken dat Nuon heeft voldaan aan precontractuele informatieplichten door overlegging huidig bestelproces… (ECLI:NL:RBROT:2023:4910)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:4910",
    "date": "2023-06-22T00:00:00+00:00",
@@ -1049,6 +1104,17 @@
    "first_seen": "2023-06-21T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn… (ECLI:NL:RBROT:2023:5011)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:5011",
+   "date": "2023-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn schade (misgelopen subsidies) niet nader onderbouwd. Niet voldaan aan stelplicht. Afwijzing vorderingen.",
+   "source": "civiel",
+   "first_seen": "2023-06-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Contract energielevering voldoet niet aan het vereiste zoals gesteld in art. 6:230v lid 3 BW (ECLI:NL:GHAMS:2023:1371)",
@@ -1744,6 +1810,17 @@
    "toelichting": "eneco"
   },
   {
+   "title": "Rechtbank Gelderland: Beëindiging overeenkomst voor advisering zonne-installatie. Geen sprake van tekortkomingen. Beroep op ontbinding slaagt niet. Door… (ECLI:NL:RBGEL:2023:624)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:624",
+   "date": "2023-02-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beëindiging overeenkomst voor advisering zonne-installatie. Geen sprake van tekortkomingen. Beroep op ontbinding slaagt niet. Door opzegging heeft wederpartij zich neergelegd bij beëindiging. G4/Hanzevast. Geen vergoeding schade of loon.",
+   "source": "civiel",
+   "first_seen": "2023-02-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Overijssel: Ambtshalve toetsing bestelknop energieovereenkomst via website. Gedaagde niet ter zitting verschenen en niet gereageerd op voorlopig… (ECLI:NL:RBOVE:2023:1614)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2023:1614",
    "date": "2023-02-07T00:00:00+00:00",
@@ -1786,6 +1863,17 @@
    "first_seen": "2023-02-01T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Mondeling vonnis. Haviltex maatstaf. Uitleg van bepaling in overeenkomst over te betalen vergoeding indien het project voor het plaatsen… (ECLI:NL:RBGEL:2023:587)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:587",
+   "date": "2023-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mondeling vonnis. Haviltex maatstaf. Uitleg van bepaling in overeenkomst over te betalen vergoeding indien het project voor het plaatsen van zonnepanelen geen doorgang vindt. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-02-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Huur niet-geliberaliseerde woonruimte. Energielevering door verhuurder overgedragen aan gelieerde vennootschap, afrekening servicekosten ex… (ECLI:NL:GHAMS:2023:132)",
@@ -1898,6 +1986,17 @@
    "toelichting": "warmtelevering"
   },
   {
+   "title": "Rechtbank Zeeland-West-Brabant: Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in… (ECLI:NL:RBZWB:2023:305)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2023:305",
+   "date": "2023-01-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in reconventie afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-01-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Zoutwinning, einde overeenkomst verbonden aan winningsvergunning of winningsplan, uitleg overeenkomst, negatieve en positieve verklaring… (ECLI:NL:GHARL:2023:459)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:459",
    "date": "2023-01-17T00:00:00+00:00",
@@ -1985,5 +2084,19 @@
    "grond": "samenvatting",
    "toelichting": "oxxio"
   }
+ ],
+ "herzocht": [
+  "2023-01",
+  "2023-02",
+  "2023-03",
+  "2023-04",
+  "2023-05",
+  "2023-06",
+  "2023-07",
+  "2023-08",
+  "2023-09",
+  "2023-10",
+  "2023-11",
+  "2023-12"
  ]
 }

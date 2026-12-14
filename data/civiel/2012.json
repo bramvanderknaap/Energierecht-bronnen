@@ -138,6 +138,17 @@
    "toelichting": "aardbevingsschade"
   },
   {
+   "title": "Rechtbank Almelo: Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De… (ECLI:NL:RBALM:2012:BY2268)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALM:2012:BY2268",
+   "date": "2012-10-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De vordering wordt afgewezen omdat de leverancier niet heeft gesteld dat is voldaan aan de Regeling afsluitbeleid voor kleinverbruikers van drinkwater.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Alkmaar: Overeenkomst tot stand gekomen door aanvaarding aanbod (ECLI:NL:RBALK:2012:BY5735)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BY5735",
    "date": "2012-10-15T00:00:00+00:00",
@@ -290,6 +301,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energieleverancier, energielevering"
+  },
+  {
+   "title": "Rechtbank Utrecht: Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering… (ECLI:NL:RBUTR:2012:BY2921)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBUTR:2012:BY2921",
+   "date": "2012-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering drinkwaterleverancier in conventie en toewijzing van reconventionele vordering tot herstel drinkwatertoevoer en verklaring",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Hoge Raad: Onrechtmatige daad. Schade aan pand door gasexplosie. Onderzoek naar oorzaak. Waardering deskundigenrapporten. Passeren bewijsaanbod (ECLI:NL:HR:2012:BW3265)",
@@ -521,6 +543,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzekeringssrecht. CARpolis. Dekkingswijziging. Breuk in gascompressorinstallaties. Torsietrillingsvermoeiing (ECLI:NL:RBROT:2012:BW4447)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW4447",
+   "date": "2012-04-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringssrecht. CARpolis. Dekkingswijziging. Breuk in gascompressorinstallaties. Torsietrillingsvermoeiing.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Arnhem: Aanbestedingszaak. De vraag die thans voor ligt is of TenneT al dan niet terecht heeft geconcludeerd dat Mikronika op basis van de door… (ECLI:NL:RBARN:2012:BW5490)",
@@ -797,5 +830,19 @@
    "grond": "wet",
    "toelichting": "elektriciteitswet"
   }
+ ],
+ "herzocht": [
+  "2012-01",
+  "2012-02",
+  "2012-03",
+  "2012-04",
+  "2012-05",
+  "2012-06",
+  "2012-07",
+  "2012-08",
+  "2012-09",
+  "2012-10",
+  "2012-11",
+  "2012-12"
  ]
 }
