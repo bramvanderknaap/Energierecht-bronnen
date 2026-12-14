@@ -213,9 +213,9 @@ def collect(source, first_run=False):
             found.extend(items)
             continue
         try:
-            if feed["type"] == "hvj":
+            if feed["type"] in ("hvj", "eurlex"):
                 time.sleep(3)  # vriendelijk blijven voor de websites
-                items = hvj_judgments(feed)
+                items = hvj_judgments(feed) if feed["type"] == "hvj" else eurlex_proposals(feed)
                 report.append(f"  OK   {len(items):4d}  {feed['url']}")
                 found.extend(items)
                 continue
@@ -243,16 +243,22 @@ def collect(source, first_run=False):
     return kept, report
 
 
+# Drie losse zoekvragen (onderwerp, verwijzing, titel) in plaats van één grote UNION: die werd sinds december 2026
+# te traag voor de databank van het Publicatiebureau. Valt er één uit, dan leveren de andere twee nog wel arresten.
+HVJ_BRANCHES = {
+    "onderwerp": "?w cdm:resource_legal_is_about_subject-matter <http://publications.europa.eu/resource/authority/subject-matter/ENER> .",
+    "verwijzing": "?w cdm:work_cites_work ?act . ?act cdm:resource_legal_id_celex ?ac . FILTER(STR(?ac) IN ({acts}))",
+    "titel": ("?t cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language "
+              "<http://publications.europa.eu/resource/authority/language/NLD> ; cdm:expression_title ?tt . "
+              'FILTER(REGEX(?tt, "{words}", "i"))'),
+}
+
 HVJ_QUERY = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT ?celex (MIN(?d) AS ?date) (SAMPLE(?nl) AS ?title_nl) (SAMPLE(?en) AS ?title_en)
-       (GROUP_CONCAT(DISTINCT ?why; separator=",") AS ?why_all) WHERE {{
-  {{ ?w cdm:resource_legal_is_about_subject-matter <http://publications.europa.eu/resource/authority/subject-matter/ENER> . BIND("onderwerp" AS ?why) }}
-  UNION {{ ?w cdm:work_cites_work ?act . ?act cdm:resource_legal_id_celex ?ac . FILTER(STR(?ac) IN ({acts})) BIND("verwijzing" AS ?why) }}
-  UNION {{ ?t cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/NLD> ;
-             cdm:expression_title ?tt . FILTER(REGEX(?tt, "{words}", "i")) BIND("titel" AS ?why) }}
+SELECT ?celex (MIN(?d) AS ?date) (SAMPLE(?nl) AS ?title_nl) (SAMPLE(?en) AS ?title_en) WHERE {{
   ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?d .
   FILTER(REGEX(STR(?celex), "^6[0-9]{{4}}(CJ|TJ)[0-9]{{4}}$") && ?d >= "{since}"^^xsd:date)
+  {branch}
   {exclude}
   OPTIONAL {{ ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/NLD> ; cdm:expression_title ?nl }}
   OPTIONAL {{ ?f cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?en }}
@@ -262,27 +268,50 @@ HVJ_EXCLUDE = """FILTER NOT EXISTS {{ ?x cdm:expression_belongs_to_work ?w ; cdm
                      cdm:expression_title ?xt . FILTER(REGEX(?xt, "{regex}", "i")) }}"""
 
 
+def sparql(endpoint, query, timeout=240, attempts=2):
+    url = endpoint + "?" + urlencode({"query": query, "format": "application/sparql-results+json"})
+    req = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/sparql-results+json"})
+    for n in range(attempts):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.load(resp)["results"]["bindings"]
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if n == attempts - 1:
+                raise
+            time.sleep(30)
+
+
 def hvj_judgments(feed):
     """Arresten van het Hof van Justitie en het Gerecht uit de databank van het Publicatiebureau (Cellar).
     Relevant is een arrest als het Publicatiebureau het onder het onderwerp Energie indeelt, als het naar een
     van de energierichtlijnen of -verordeningen in "acts" verwijst, of als de titel een van de "title_words" bevat.
     Die laatste twee vangen ook nieuwe arresten, waarvoor het onderwerp vaak pas maanden later wordt ingevuld.
     Arresten waarvan de titel past op "exclude_title" (zaken die in de eerste plaats over belastingen gaan) vallen af."""
-    query = HVJ_QUERY.format(
-        acts=",".join(f'"{a}"' for a in feed["acts"]),
-        words="|".join(feed["title_words"]),
-        since=feed["since"],
-        exclude=HVJ_EXCLUDE.format(regex=feed["exclude_title"])if feed.get("exclude_title") else "",
-        limit=feed.get("limit", 400),
-    )
-    url = feed["url"] + "?" + urlencode({"query": query, "format": "application/sparql-results+json"})
-    req = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/sparql-results+json"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        rows = json.load(resp)["results"]["bindings"]
-    why = Counter(w for r in rows for w in r["why_all"]["value"].split(","))
-    print(f"    Hof van Justitie: {len(rows)} arresten; gevonden via onderwerp {why['onderwerp']}, "
-          f"verwijzing {why['verwijzing']}, titel {why['titel']}")
-    return [hvj_item(r) for r in rows]
+    limit = feed.get("limit", 400)
+    exclude = HVJ_EXCLUDE.format(regex=feed["exclude_title"]) if feed.get("exclude_title") else ""
+    by_celex, why, failed = {}, Counter(), []
+    for name, branch in HVJ_BRANCHES.items():
+        query = HVJ_QUERY.format(
+            branch=branch.format(acts=",".join(f'"{a}"' for a in feed["acts"]), words="|".join(feed["title_words"])),
+            since=feed["since"], exclude=exclude, limit=limit)
+        t0 = time.time()
+        try:
+            rows = sparql(feed["url"], query)
+        except Exception as e:
+            failed.append(f"{name} ({type(e).__name__})")
+            print(f"    Hof van Justitie: zoekvraag {name} mislukt na {time.time() - t0:.0f}s: {e}")
+            continue
+        print(f"    Hof van Justitie: zoekvraag {name}: {len(rows)} arresten ({time.time() - t0:.0f}s)")
+        why[name] = len(rows)
+        for r in rows:
+            by_celex.setdefault(r["celex"]["value"], r)
+        time.sleep(3)
+    if len(failed) == len(HVJ_BRANCHES):
+        raise TimeoutError("alle zoekvragen mislukt: " + ", ".join(failed))
+    items = sorted((hvj_item(r) for r in by_celex.values()), key=lambda i: i["date"], reverse=True)[:limit]
+    print(f"    Hof van Justitie: {len(items)} arresten; gevonden via onderwerp {why['onderwerp']}, "
+          f"verwijzing {why['verwijzing']}, titel {why['titel']}" + (f"; mislukt: {', '.join(failed)}" if failed else ""))
+    return items
 
 
 def hvj_item(row):
@@ -297,12 +326,78 @@ def hvj_item(row):
     if len(parties) > 140:
         parties = parties[:140].rsplit(" ", 1)[0] + "…"
     rest = [p for p in parts[:1] + parts[2:] if not re.match(r"(Zaak|Zaken|Gevoegde zaken|Case|Joined cases)\b", p)]
+    # De uitspraakdatum staat in de titel ("Arrest van het Hof (Eerste kamer) van 15 december 2022"). De datum uit de
+    # databank is niet altijd betrouwbaar: de zoekvraag op titel gaf in december 2026 soms de datum van vandaag of 2030.
+    date = row["date"]["value"][:10]
+    m = re.search(r"\b(?:van|of) (\d{1,2}) ([a-z]+) (\d{4})", parts[0] if parts else "", re.I)
+    if m and m[2].lower() in MONTHS:
+        date = f"{int(m[3]):04d}-{MONTHS[m[2].lower()]:02d}-{int(m[1]):02d}"
     return {
         "title": f"{parties} ({case})",
         "url": f"https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:{celex}",
-        "date": f"{row['date']['value'][:10]}T00:00:00+00:00",
+        "date": f"{date}T00:00:00+00:00",
         "summary": " ".join(rest)[:600],
     }
+
+
+EURLEX_QUERY = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?celex (MIN(?d) AS ?date) (MIN(?s) AS ?sent) (SAMPLE(?nl) AS ?title_nl) (SAMPLE(?en) AS ?title_en) WHERE {{
+  ?w cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?d .
+  FILTER(REGEX(STR(?celex), "^5[0-9]{{4}}PC[0-9]{{4}}$") && ?d >= "{since}"^^xsd:date)
+  {{ ?w cdm:resource_legal_is_about_subject-matter <http://publications.europa.eu/resource/authority/subject-matter/ENER> }}
+  UNION {{ ?w cdm:work_created_by_agent <http://publications.europa.eu/resource/authority/corporate-body/ENER> }}
+  OPTIONAL {{ ?w cdm:resource_legal_date_dispatch ?s }}
+  OPTIONAL {{ ?e cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/NLD> ; cdm:expression_title ?nl }}
+  OPTIONAL {{ ?f cdm:expression_belongs_to_work ?w ; cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ; cdm:expression_title ?en }}
+}} GROUP BY ?celex ORDER BY DESC(?date) LIMIT {limit}"""
+
+# Hoofdletters in titels van voorstellen ("Voorstel voor een VERORDENING VAN HET EUROPEES PARLEMENT EN DE RAAD")
+CAPS = {"EUROPEES PARLEMENT": "Europees Parlement", "EUROPEAN PARLIAMENT": "European Parliament", "RAAD": "Raad",
+        "COUNCIL": "Council", "COMMISSIE": "Commissie", "COMMISSION": "Commission", "EUROPESE UNIE": "Europese Unie",
+        "EUROPEAN UNION": "European Union", "EURATOM": "Euratom"}
+
+
+KEEP_CAPS = {"EU", "EG", "EER", "EEA", "ETS", "ECT", "LNG", "ACER", "REMIT", "ENTSO", "TSO", "DSO", "CCS", "CCUS", "TEN"}
+
+
+def sentence_case(title):
+    for caps, nice in CAPS.items():
+        title = re.sub(r"\b" + caps + r"\b", nice, title)
+    low = lambda m: " ".join(w if w in KEEP_CAPS else w.lower() for w in m.group(0).split(" "))
+    title = re.sub(r"\b[A-ZÀ-Ý]{2,}(?: [A-ZÀ-Ý]{2,})+\b", low, title)  # reeksen als "VAN HET", "AND OF THE"
+    return re.sub(r"\b[A-ZÀ-Ý]{4,}\b", low, title)  # losse woorden als "VERORDENING"
+
+
+def eurlex_proposals(feed):
+    """Wetsvoorstellen van de Europese Commissie (COM-documenten, CELEX 5....PC....) over energie, uit dezelfde databank
+    als de arresten (Cellar). Relevant is een voorstel als het Publicatiebureau het onder het onderwerp Energie indeelt,
+    of als het door het directoraat-generaal Energie is opgesteld (dat is er bij een nieuw voorstel meteen)."""
+    query = EURLEX_QUERY.format(since=feed["since"], limit=feed.get("limit", 300))
+    rows = sparql(feed["url"], query)
+    print(f"    EUR-Lex: {len(rows)} wetsvoorstellen")
+    today = datetime.now(timezone.utc).date().isoformat()
+    items = []
+    for r in rows:
+        celex = r["celex"]["value"]
+        year, number = celex[1:5], int(celex[7:11])
+        # De datum moet in het jaar van het COM-nummer liggen en niet in de toekomst (zie de datums bij het Hof)
+        date = next((d for d in (r.get("date", {}).get("value", "")[:10], r.get("sent", {}).get("value", "")[:10])
+                     if d[:4] == year and d <= today), None)
+        if not date:
+            continue
+        title = sentence_case((r.get("title_nl") or r.get("title_en") or {}).get("value", "").strip())
+        if feed.get("exclude_title") and re.search(feed["exclude_title"], title, re.I):
+            continue
+        if len(title) > 300:
+            title = title[:300].rsplit(" ", 1)[0] + "…"
+        items.append({
+            "title": f"{title or 'Wetsvoorstel'} (COM({year}) {number})",
+            "url": f"https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:{celex}",
+            "date": f"{date}T00:00:00+00:00",
+            "summary": "" if r.get("title_nl") else "Nog geen Nederlandse vertaling beschikbaar.",
+        })
+    return items
 
 
 MONTHS = {

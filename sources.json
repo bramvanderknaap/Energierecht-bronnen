@@ -453,6 +453,36 @@
     ]
   },
   {
+    "id": "eurlex",
+    "name": "EUR-Lex: wetsvoorstellen",
+    "full_name": "Wetsvoorstellen van de Europese Commissie (EUR-Lex)",
+    "region": "EU",
+    "soort": "Beleid",
+    "geldt_voor_nl": true,
+    "description": "Voorstellen van de Europese Commissie voor nieuwe of gewijzigde verordeningen, richtlijnen en besluiten over energie, sinds 2019: ingedeeld onder het onderwerp Energie of opgesteld door het directoraat-generaal Energie. Machtigingen aan lidstaten voor een verlaagd belastingtarief op energie staan er niet in.",
+    "website": "https://eur-lex.europa.eu/",
+    "max_items": 300,
+    "feeds": [
+      {
+        "type": "eurlex",
+        "url": "https://publications.europa.eu/webapi/rdf/sparql",
+        "since": "2019-01-01",
+        "limit": 300,
+        "exclude_title": "(overeenkomstig|in accordance with) (artikel 19 van |article 19 of )?(Richtlijn|Directive) 2003/96"
+      }
+    ],
+    "links": [
+      {
+        "title": "Voorbereidende besluiten op EUR-Lex",
+        "url": "https://eur-lex.europa.eu/collection/eu-law/pre-acts.html?locale=nl"
+      },
+      {
+        "title": "Wetgevingsprocedures volgen (Legislative Observatory)",
+        "url": "https://oeil.secure.europarl.europa.eu/"
+      }
+    ]
+  },
+  {
     "id": "wetgeving",
     "name": "Wetgeving",
     "full_name": "Wet- en regelgeving",
