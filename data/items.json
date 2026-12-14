@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:39:49+00:00",
+ "updated": "2026-12-14T08:38:36+00:00",
  "items": [
   {
    "title": "Energiemonitor ACM: Hoogste inzet kolencentrales sinds 2022",
@@ -2253,6 +2253,17 @@
    "toelichting": "warmtewet, warmtebesluit, warmteregeling"
   },
   {
+   "title": "Rechtbank Den Haag: Aanbesteding Defensie voor HTC; geen grond voor ingrijpen in aanbesteding; betoog dat sprake is van belangenconflict, de winnaar niet… (ECLI:NL:RBDHA:2026:23833)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:23833",
+   "date": "2026-08-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding Defensie voor HTC; geen grond voor ingrijpen in aanbesteding; betoog dat sprake is van belangenconflict, de winnaar niet voldoet aan geschiktheidseisen en de motivering niet voldoet aan de daaraan te stellen eisen slaagt niet",
+   "source": "civiel",
+   "first_seen": "2026-08-24T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "batterijopslag"
+  },
+  {
    "title": "CBb: belanghebbende in de zin van artikel 1:2 van de Awb. De onderneming heeft geen persoonlijk belang bij de tarievenbesluiten GTS. Het belang… (ECLI:NL:CBB:2026:374)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:CBB:2026:374",
    "date": "2026-08-18T00:00:00+00:00",
@@ -2380,6 +2391,17 @@
    "first_seen": "2026-09-30T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "STEDIN"
+  },
+  {
+   "title": "Rechtbank Limburg: Betalingsachterstand toegewezen. Onderbreking waterlevering toegewezen maar alleen voor het geval er geen minderjarigen staan ingeschreven (ECLI:NL:RBLIM:2026:6762)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2026:6762",
+   "date": "2026-07-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Betalingsachterstand toegewezen. Onderbreking waterlevering toegewezen maar alleen voor het geval er geen minderjarigen staan ingeschreven.",
+   "source": "civiel",
+   "first_seen": "2026-07-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gemeenschappelijk Hof van Justitie van Aruba, Curaçao, Sint Maarten en van Bonaire, Sint Eustatius en Saba: Aruba. Tussenvonnis. Dit geding heeft betrekking op de tariefstelling (het lagere tarief A of het hogere tarief DB) voor de levering van… (ECLI:NL:OGHACMB:2026:211)",
@@ -2568,6 +2590,17 @@
    "toelichting": "levering energie"
   },
   {
+   "title": "Rechtbank Amsterdam: Onvoorziene omstandigheden ex artikel 6:258 BW. Geen sprake van. Vordering afgewezen (ECLI:NL:RBAMS:2026:7486)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:7486",
+   "date": "2026-07-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onvoorziene omstandigheden ex artikel 6:258 BW. Geen sprake van. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2026-07-22T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "BESS, batterijopslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Algemeen verbintenissenrecht. Onbetaalde facturen voor levering van gas en elektriciteit moeten betaald worden. Uit omstandigheden blijkt… (ECLI:NL:RBAMS:2026:7115)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:7115",
    "date": "2026-07-10T00:00:00+00:00",
@@ -2680,6 +2713,17 @@
    "date_checked": true,
    "source": "cbb",
    "first_seen": "2026-10-13T16:43:21+00:00"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Drinkwaterbedrijf vordert betaling van drinkwater. Consument verweert zich met beroep op onvoldoende waterkwaliteit (ECLI:NL:RBAMS:2026:6930)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:6930",
+   "date": "2026-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Drinkwaterbedrijf vordert betaling van drinkwater. Consument verweert zich met beroep op onvoldoende waterkwaliteit.",
+   "source": "civiel",
+   "first_seen": "2026-07-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Den Haag: Huurrecht. Vaststelling kale huurprijs. Vraag of installaties in het gehuurde die eigendom zijn van een derde, mogen worden betrokken bij… (ECLI:NL:RBDHA:2026:17756)",
@@ -2856,6 +2900,17 @@
    "first_seen": "2026-10-13T16:43:21+00:00"
   },
   {
+   "title": "Rechtbank Rotterdam: VvE-besluit, Tegemoetkoming Tijdelijke Blokverwarming, verzoek tot vernietiging besluit VvE over de verdeling van de subsidieregeling TTB… (ECLI:NL:RBROT:2026:6890)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:6890",
+   "date": "2026-06-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "VvE-besluit, Tegemoetkoming Tijdelijke Blokverwarming, verzoek tot vernietiging besluit VvE over de verdeling van de subsidieregeling TTB (voor huishoudens met een blokaansluiting ter compensatie voor de hoge energiekosten zoals die golden in 2023) op grond van artikel 2:15 lid 1 sub b BW in samenhang met artikel 5:130 BW. Kantonrechter geeft uitgebreide toelichting van de artikel 5 in de minister",
+   "source": "civiel",
+   "first_seen": "2026-06-15T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof Den Haag: Buitengerechtelijke incassokosten. Naar maatstaven van redelijkheid en bilijkheid onaanvaardbaar (ECLI:NL:GHDHA:2026:1833)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:1833",
    "date": "2026-06-09T00:00:00+00:00",
@@ -2961,6 +3016,17 @@
    "summary": "",
    "source": "ceer",
    "first_seen": "2026-10-13T16:43:21+00:00"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering toewijsbaar (ECLI:NL:RBAMS:2026:5433)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:5433",
+   "date": "2026-05-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering toewijsbaar.",
+   "source": "civiel",
+   "first_seen": "2026-06-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Zeeland-West-Brabant: Benoeming deskundige voor vaststelling hoogte schade (ECLI:NL:RBZWB:2026:5042)",
@@ -3235,6 +3301,28 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Amsterdam: Mondelinge uitspraak. Waterverbruik is terecht geschat. Factuur levering drinkwater moet worden betaald (ECLI:NL:RBAMS:2026:4195)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:4195",
+   "date": "2026-04-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mondelinge uitspraak. Waterverbruik is terecht geschat. Factuur levering drinkwater moet worden betaald.",
+   "source": "civiel",
+   "first_seen": "2026-04-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering gedeeltelijk toewijsbaar. Proceskosten… (ECLI:NL:RBAMS:2026:4612)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:4612",
+   "date": "2026-04-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling van drinkwaterfacturen. Ambtshalve toetsing consumentenrecht. Vordering gedeeltelijk toewijsbaar. Proceskosten gecompenseerd door o.a. onduidelijkheid over openstaande facturen en onjuiste stelling over buitengerechtelijke kosten.",
+   "source": "civiel",
+   "first_seen": "2026-05-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Regeling afsluitbeleid voor kleinverbruikers. Gedaagde had gedurende aantal maanden geen overeenkomst tot levering van elektriciteit (ECLI:NL:RBMNE:2026:1897)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:1897",
    "date": "2026-04-15T00:00:00+00:00",
@@ -3422,6 +3510,17 @@
    "toelichting": "energiewet"
   },
   {
+   "title": "Rechtbank Limburg: Overeenkomst tot levering van drinkwater. Betalingsachterstand. Ontbinding overeenkomst en afsluiting waterlevering (ECLI:NL:RBLIM:2026:3256)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2026:3256",
+   "date": "2026-04-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van drinkwater. Betalingsachterstand. Ontbinding overeenkomst en afsluiting waterlevering.",
+   "source": "civiel",
+   "first_seen": "2026-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Is contractant boete verschuldigd doordat geen uitvoering aan overeenkomst tot levering van zonnepanelen is gegeven? Is opzeggingsgrond… (ECLI:NL:GHARL:2026:2279)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2026:2279",
    "date": "2026-04-07T00:00:00+00:00",
@@ -3472,6 +3571,17 @@
    "first_seen": "2026-04-15T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "gaswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Waternet heeft geen verklaring kunnen geven waarom de hoogte van twee facturen afwijken van de bedragen die gevorderd worden. Ten aanzien… (ECLI:NL:RBAMS:2026:2965)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:2965",
+   "date": "2026-03-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waternet heeft geen verklaring kunnen geven waarom de hoogte van twee facturen afwijken van de bedragen die gevorderd worden. Ten aanzien van deze facturen roept dat vragen op over de juistheid van de vordering. Dat de gevorderde bedragen lager zijn dan de factuur maakt dat, bij gebreke van een toelichting van Waternet over bijvoorbeeld ontvangen betalingen, niet anders. Betaling van deze facturen",
+   "source": "civiel",
+   "first_seen": "2026-03-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Oost-Brabant: Handelszaak. Geen wanprestatie netbeheerder door te late aansluiting. De 18 weken termijn van artikel 23 lid 4 Elektriciteitswet 1998 moet… (ECLI:NL:RBOBR:2026:1773)",
@@ -3626,6 +3736,17 @@
    "summary": "",
    "source": "ceer",
    "first_seen": "2026-10-13T16:43:21+00:00"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: ambtshalve toetsing oneerlijke bedingen (ECLI:NL:RBNHO:2026:8683)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:8683",
+   "date": "2026-03-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ambtshalve toetsing oneerlijke bedingen",
+   "source": "civiel",
+   "first_seen": "2026-07-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Midden-Nederland: Netbeheerder leverde energie aan een pand, zonder energiecontract. Schadevordering ogv ongerechtvaardigde verrijking (art. 6:212 BW)… (ECLI:NL:RBMNE:2026:988)",
@@ -4371,6 +4492,28 @@
    "toelichting": "windmolen"
   },
   {
+   "title": "Rechtbank Gelderland: Geen overeenkomst van opdracht ex art. 7:400 BW tussen partijen tot stand gekomen t.b.v. aanvraag subsidie (ECLI:NL:RBGEL:2025:11675)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:11675",
+   "date": "2025-12-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen overeenkomst van opdracht ex art. 7:400 BW tussen partijen tot stand gekomen t.b.v. aanvraag subsidie",
+   "source": "civiel",
+   "first_seen": "2026-01-27T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Centraal in deze zaak staat de berekening van de schade die Groen Gas heeft geleden doordat haar bedrijf als gevolg van de beschadiging van… (ECLI:NL:GHARL:2025:7696)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:7696",
+   "date": "2025-12-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Centraal in deze zaak staat de berekening van de schade die Groen Gas heeft geleden doordat haar bedrijf als gevolg van de beschadiging van de 50 kilovolt (kV) elektriciteitskabel enige tijd heeft stilgelegen. Vaststaat dat de beschadiging het gevolg is van de werkzaamheden die Altenburg in opdracht van HoSt heeft verricht. In de vrijwaringszaak gaat het om de vraag wie in de onderlinge verhouding",
+   "source": "civiel",
+   "first_seen": "2025-12-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Overijssel: Vordering betaling openstaande facturen. Vordering wordt toegewezen (ECLI:NL:RBOVE:2025:6845)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2025:6845",
    "date": "2025-11-25T00:00:00+00:00",
@@ -4925,6 +5068,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Limburg: Bijzondere overeenkomst; koop en ruil; consumentenkoop (ECLI:NL:RBLIM:2025:9289)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2025:9289",
+   "date": "2025-09-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bijzondere overeenkomst; koop en ruil; consumentenkoop",
+   "source": "civiel",
+   "first_seen": "2025-09-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Eurostat: Evolution of fuel prices in August 2026",
    "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20250922-1",
    "date": "2025-09-22T00:00:00+00:00",
@@ -5450,6 +5604,17 @@
    "toelichting": "e-Energy Europe B.V."
   },
   {
+   "title": "Rechtbank Den Haag: Taqa is de beheerder van een gasopslag. Gunvor c.s. is een gashandelaar die gebruik heeft gemaakt van de opslag. Tussen partijen is een… (ECLI:NL:RBDHA:2025:11525)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2025:11525",
+   "date": "2025-07-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Taqa is de beheerder van een gasopslag. Gunvor c.s. is een gashandelaar die gebruik heeft gemaakt van de opslag. Tussen partijen is een geschil ontstaan over de wijze waarop de vergoeding / winstdelingsregeling moet worden berekend. De rechtbank legt contractuele bepalingen uit en die uitleg leidt tot een afwijzing van de vorderingen in conventie. Na het ontstaan van het geschil heeft Taqa Gunvor ",
+   "source": "civiel",
+   "first_seen": "2025-07-01T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "taqa"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Uitleg van een via een aanbestedingsprocedure tot stand gekomen overeenkomst. Uitleg garantiebepaling. Mediation en verjaring (ECLI:NL:RBNNE:2025:2671)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2025:2671",
    "date": "2025-07-07T00:00:00+00:00",
@@ -5626,6 +5791,17 @@
    "first_seen": "2025-09-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "terugleverkosten, terugleververgoeding"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Beeldbuizenkartel. Geen verjaring naar Braziliaans recht. Voor verwijzing naar de schadestaatprocedure volstaat dat de mogelijkheid dat… (ECLI:NL:GHSHE:2025:1637)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2025:1637",
+   "date": "2025-06-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beeldbuizenkartel. Geen verjaring naar Braziliaans recht. Voor verwijzing naar de schadestaatprocedure volstaat dat de mogelijkheid dat schade is geleden als gevolg van de kartels, (voldoende) aannemelijk is. Doorberekeningsverweer. Hoofdelijke aansprakelijkheid.",
+   "source": "civiel",
+   "first_seen": "2025-06-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Limburg: Bijzondere overeenkomst; koop en ruil; koop anderszins (ECLI:NL:RBLIM:2025:5668)",
@@ -5916,6 +6092,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank Amsterdam: Waternet - uitdraai administratie van door of namens gedaagde verrichte betalingen onvoldoende voor vaststelling dat sprake is van een… (ECLI:NL:RBAMS:2025:3237)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:3237",
+   "date": "2025-05-20T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waternet - uitdraai administratie van door of namens gedaagde verrichte betalingen onvoldoende voor vaststelling dat sprake is van een overeenkomst tussen partijen",
+   "source": "civiel",
+   "first_seen": "2025-05-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Eiser was energieleverancier van gedaagde, die een [.] in Utrecht exploiteerde. In deze procedure vordert eiser van gedaagde de betaling… (ECLI:NL:RBMNE:2025:2255)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2025:2255",
    "date": "2025-05-14T00:00:00+00:00",
@@ -6087,6 +6274,17 @@
    "first_seen": "2025-04-29T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "netcode elektriciteit"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Beroep op financieringsvoorbehoud dat als ontbindende voorwaarde in de overeenkomst is opgenomen (ECLI:NL:GHARL:2025:2631)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:2631",
+   "date": "2025-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep op financieringsvoorbehoud dat als ontbindende voorwaarde in de overeenkomst is opgenomen.",
+   "source": "civiel",
+   "first_seen": "2025-04-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Rotterdam: Overeenkomst tot levering van energie. Onbetaalde facturen. Hoofdsom betaald na dagvaarding. Eiseres vordert daarom alleen nog de… (ECLI:NL:RBROT:2025:4823)",
@@ -6285,6 +6483,17 @@
    "first_seen": "2025-04-01T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "warmtewet, warmteregeling"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Ambtshalve toetsing. Vordering Waternet erkend, waardoor vast is komen te staan dat tussen partijen een overeenkomst tot stand is gekomen,… (ECLI:NL:RBAMS:2025:2228)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:2228",
+   "date": "2025-04-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Ambtshalve toetsing. Vordering Waternet erkend, waardoor vast is komen te staan dat tussen partijen een overeenkomst tot stand is gekomen, uit hoofde waarvan een betalingsverplichting bestaat voor geleverd drinkwater. Toetsing informatieplichten niet aan de orde. Wel getoetst aan Richtlijn oneerlijke bedingen. Voor zover prijsbeding intransparant niet oneerlijk, nu tarieven o.g.v. Drinkwaterwet ko",
+   "source": "civiel",
+   "first_seen": "2025-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Rotterdam: Overeenkomst tot levering energie. Gedaagde heeft een betalingsachterstand laten ontstaan. Hij wordt veroordeeld om die achterstand te… (ECLI:NL:RBROT:2025:3980)",
@@ -6565,6 +6774,17 @@
    "first_seen": "2025-04-03T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Recreatiepark, parkkosten en noodzakelijke werkzaamheden, kosten gas, water en elektra, inzage in kosten (ECLI:NL:RBGEL:2025:1352)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:1352",
+   "date": "2025-02-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Recreatiepark, parkkosten en noodzakelijke werkzaamheden, kosten gas, water en elektra, inzage in kosten",
+   "source": "civiel",
+   "first_seen": "2025-02-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Vervolg op ECLI:NL:GHARL:2024:3857. Het hof benoemt een deskundige (ECLI:NL:GHARL:2025:849)",
@@ -6943,6 +7163,17 @@
    "toelichting": "levering van energie"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Advisering over een investering in zonnepanelen. Tekortkoming in de nakoming, schadevergoeding en verrekening (ECLI:NL:GHARL:2025:150)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2025:150",
+   "date": "2025-01-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Advisering over een investering in zonnepanelen. Tekortkoming in de nakoming, schadevergoeding en verrekening.",
+   "source": "civiel",
+   "first_seen": "2025-01-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Overeenkomst tot levering van energie. Er is sprake van een betalingsachterstand. Voor toewijzing van de vorderingen tot onderbreking van… (ECLI:NL:RBZWB:2024:9041)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2024:9041",
    "date": "2024-12-31T00:00:00+00:00",
@@ -7061,6 +7292,17 @@
    "toelichting": "warmteregeling"
   },
   {
+   "title": "Rechtbank Midden-Nederland: Onrechtmatige perspublicaties, rectificatie, delisting, herhalingsverbod (ECLI:NL:RBMNE:2024:6930)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2024:6930",
+   "date": "2024-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Onrechtmatige perspublicaties, rectificatie, delisting, herhalingsverbod.",
+   "source": "civiel",
+   "first_seen": "2024-12-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Molenzaak. Verdeling van vergoedingen die partijen gezamenlijk ontvangen als deelnemers aan een windmolenproject. Voor de onderlinge… (ECLI:NL:GHARL:2024:7633)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:7633",
    "date": "2024-12-10T00:00:00+00:00",
@@ -7103,6 +7345,17 @@
    "first_seen": "2025-03-27T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "GULF GAS"
+  },
+  {
+   "title": "Hoge Raad: Procesrecht. Internationale arbitrage. Vernietigingsprocedure, art. 1065 Rv. Bilateraal investeringsverdrag Russische Federatie – Oekraïne… (ECLI:NL:HR:2024:1810)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2024:1810",
+   "date": "2024-12-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Procesrecht. Internationale arbitrage. Vernietigingsprocedure, art. 1065 Rv. Bilateraal investeringsverdrag Russische Federatie – Oekraïne (BIT 1998). Onteigening bezittingen op de Krim, schadevergoeding. Bevoegdheidsverweren, vraag of partij is verschenen in arbitrale procedure, art. 1052 Rv. Uitleg begrip ‘territory’ in BIT 1998, Weens Verdragenverdrag. Splitsing arbitrale procedure, vraag of in",
+   "source": "civiel",
+   "first_seen": "2024-12-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Oost-Brabant: Budget Energie heeft de terugleververgoeding voor elektriciteit teruggebracht van 100% naar 50%. Klant vindt dit geen redelijk percentage.… (ECLI:NL:RBOBR:2024:6255)",
@@ -7341,6 +7594,28 @@
    "toelichting": "liander"
   },
   {
+   "title": "Gerechtshof Den Haag: Disclaimer: The translation of this judgment on appeal is solely intended to provide information. The text of the translation is an… (ECLI:NL:GHDHA:2024:2100)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:2100",
+   "date": "2024-11-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Disclaimer: The translation of this judgment on appeal is solely intended to provide information. The text of the translation is an unofficial translation. Liability cannot be claimed for possible errors and/or omissions in this translation. The Dutch text of the judgment is the only authentic and formal text (ECLI-number: ECLI:NL:GHDHA:2024:2099)",
+   "source": "civiel",
+   "first_seen": "2024-11-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
+  },
+  {
+   "title": "Gerechtshof Den Haag: English version: ECLI:NL:GHDHA:2024:2100 Milieudefensie heeft gevorderd dat Shell verplicht is haar CO2-emissies in 2030 met 45% te… (ECLI:NL:GHDHA:2024:2099)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:2099",
+   "date": "2024-11-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "English version: ECLI:NL:GHDHA:2024:2100 Milieudefensie heeft gevorderd dat Shell verplicht is haar CO2-emissies in 2030 met 45% te verminderen ten opzichte van het niveau van 2019. Milieudefensie stelt dat Shell onrechtmatig handelt als zij dat niet doet. Het hof heeft aan de hand van objectieve aanknopingspunten vastgesteld dat er een verplichting op Shell rust om gevaarlijke klimaatverandering ",
+   "source": "civiel",
+   "first_seen": "2024-11-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CO2-opslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Onterechte opzegging energiecontracten. Toewijzing vordering tot schadevergoeding als gevolg daarvan (ECLI:NL:RBAMS:2024:6738)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2024:6738",
    "date": "2024-11-06T00:00:00+00:00",
@@ -7416,6 +7691,17 @@
    "first_seen": "2024-11-12T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Bouwzaak; verbouwing van een woonhuis. De prestaties van de aannemer voldoen niet aan de eisen van goed en deugdelijk werk. De… (ECLI:NL:RBDHA:2024:23756)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2024:23756",
+   "date": "2024-10-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bouwzaak; verbouwing van een woonhuis. De prestaties van de aannemer voldoen niet aan de eisen van goed en deugdelijk werk. De aannemingsovereenkomst is rechtsgeldig ontbonden. Ongedaanmaking over en weer geleverde prestaties.",
+   "source": "civiel",
+   "first_seen": "2025-08-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Overijssel: Consumentenovereenkomst. Ambtshalve toetsing. Levering van warmte. Eisende partij heeft niet voldaan aan de precontractuele… (ECLI:NL:RBOVE:2024:5791)",
@@ -7902,6 +8188,17 @@
    "toelichting": "energiecontract"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: art. 4 lid 1 Belemmeringenwet Privaatrecht-oud / verzoek vernietiging van de opgelegde gedoogplicht ten behoeve van de aanleg van een… (ECLI:NL:GHSHE:2024:2760)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2024:2760",
+   "date": "2024-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "art. 4 lid 1 Belemmeringenwet Privaatrecht-oud / verzoek vernietiging van de opgelegde gedoogplicht ten behoeve van de aanleg van een drinkwatertransportleiding / beperkt toetsingskader / geen sprake van meer belemmering dan redelijkerwijze voor de aanleg en instandhouding van de drinkwatertransportleiding nodig is / afwijzing van het verzoek.",
+   "source": "civiel",
+   "first_seen": "2024-08-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Limburg: Kort geding. Eiser is huurder van een bovenwoning. De gasaansluiting bevindt zich op de benedenverdieping. De eigenaar van de… (ECLI:NL:RBLIM:2024:5861)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2024:5861",
    "date": "2024-08-28T00:00:00+00:00",
@@ -7933,6 +8230,28 @@
    "first_seen": "2024-08-21T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "biogas"
+  },
+  {
+   "title": "Rechtbank Oost-Brabant: overeenkomst van opdracht, aanvragen subsidie, tekortkoming, schade (ECLI:NL:RBOBR:2024:3761)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2024:3761",
+   "date": "2024-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "overeenkomst van opdracht, aanvragen subsidie, tekortkoming, schade",
+   "source": "civiel",
+   "first_seen": "2024-08-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie (ECLI:NL:GHARL:2024:5162)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:5162",
+   "date": "2024-08-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie.",
+   "source": "civiel",
+   "first_seen": "2024-08-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Noord-Nederland: Koopovereenkomst voor een woning gesloten onder invloed van dwaling. Door de verkoper was medegedeeld dat nog geen melding is gedaan van… (ECLI:NL:RBNNE:2024:3072)",
@@ -8218,6 +8537,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Rechtbank Overijssel: Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en… (ECLI:NL:RBOVE:2024:3880)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2024:3880",
+   "date": "2024-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gedaagde heeft een betalingsachterstand laten ontstaan voor het drinkwater dat Vitens aan hem levert. Vitens wil dat gedaagde betaalt en als hij dat niet doet, wil zij een machtiging krijgen om onder andere het water af te sluiten. Ook wil Vitens dat de woning wordt ontruimd zodat zij de werkzaamheden voor de waterafsluiting kan uitvoeren. Gedaagde geeft aan dat hij niet kan betalen. De kantonrech",
+   "source": "civiel",
+   "first_seen": "2024-07-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Vordering tegen Budget Thuis ingesteld door 52 eisers. Het gaat om schade die eisers stellen te hebben geleden omdat na het faillissement… (ECLI:NL:RBAMS:2024:4351)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2024:4351",
    "date": "2024-07-12T00:00:00+00:00",
@@ -8337,6 +8667,17 @@
    "first_seen": "2024-07-12T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "aardbevingsschade"
+  },
+  {
+   "title": "Rechtbank Gelderland: eindvonnis (ECLI:NL:RBGEL:2024:4094)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2024:4094",
+   "date": "2024-07-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "eindvonnis",
+   "source": "civiel",
+   "first_seen": "2024-07-02T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Amsterdam: Overeenkomst energielevering. De vordering tot afsluiting van de levering van warmte wordt afgewezen omdat niet is voldaan aan de hiervoor… (ECLI:NL:RBAMS:2024:4249)",
@@ -8587,6 +8928,17 @@
    "first_seen": "2024-05-28T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "elektriciteitsaansluiting"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Evides levert drinkwater aan Kourass. Betalingsregeling komt niet vast te staan. Hoofdsom opeisbaar en toegewezen. Kwartaalvoorschot… (ECLI:NL:RBROT:2024:7983)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2024:7983",
+   "date": "2024-05-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Evides levert drinkwater aan Kourass. Betalingsregeling komt niet vast te staan. Hoofdsom opeisbaar en toegewezen. Kwartaalvoorschot afgewezen. Ontbinding overeenkomst afgewezen. Afsluiten drinkwater afgewezen.",
+   "source": "civiel",
+   "first_seen": "2024-08-26T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Den Haag: Agentuurzaak. Energieleverancier en telemarketing. Nietige contractsbepaling wegens strijd met artikel 7:426 lid 2 BW. Energieleverancier… (ECLI:NL:RBDHA:2024:7780)",
@@ -8852,6 +9204,17 @@
    "toelichting": "elektriciteitswet, netcode elektriciteit"
   },
   {
+   "title": "Gerechtshof Amsterdam: Opzegging erfpachtrecht en opstalrecht; gebruik grond voor ‘activiteiten ten behoeve van openbare drinkwatervoorziening’. Uitleg… (ECLI:NL:GHAMS:2024:884)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2024:884",
+   "date": "2024-04-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging erfpachtrecht en opstalrecht; gebruik grond voor ‘activiteiten ten behoeve van openbare drinkwatervoorziening’. Uitleg vestigingsakte. Ernstige tekortkoming, art. 5:87 lid 2 BW; onvoorziene omstandigheden, art. 5:97 BW; misbruik van recht, art. 3:13 BW",
+   "source": "civiel",
+   "first_seen": "2024-04-09T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Voorshands is komen vast te staan dat het voor eiseres ten behoeve van het amoveren van een oude hoogspanningsverbinding noodzakelijk is om… (ECLI:NL:RBNNE:2024:1147)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:1147",
    "date": "2024-03-29T00:00:00+00:00",
@@ -8971,6 +9334,17 @@
    "first_seen": "2024-04-19T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energieleverancier, netbeheerder"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Afsluiting van water van gezinnen met minderjarige kinderen wegens wanbetaling; onrechtmatig handelen Staat en drinkwaterbedrijven Dunea en… (ECLI:NL:GHDHA:2024:363)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:363",
+   "date": "2024-03-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting van water van gezinnen met minderjarige kinderen wegens wanbetaling; onrechtmatig handelen Staat en drinkwaterbedrijven Dunea en PWN door niet al het redelijkerwijs mogelijke te doen om te voorkomen dat minderjarige kinderen in een situatie terechtkomen waarin zij niet voldoende toegang hebben tot drinkwater (conform WHO-normen)",
+   "source": "civiel",
+   "first_seen": "2024-03-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Noord-Holland: Kort geding; vordering tot intrekking bezwaar bij de bestuursrechter. Eiseres is ontvankelijk bij de civiele voorzieningenrechter.… (ECLI:NL:RBNHO:2024:2627)",
@@ -9802,6 +10176,17 @@
    "toelichting": "vattenfall"
   },
   {
+   "title": "Gerechtshof Den Haag: Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk (ECLI:NL:GHDHA:2023:2688)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2023:2688",
+   "date": "2023-12-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Inzagevordering op grond van artikel 843a Rv. Afgewezen wegens ontbreken van redelijk vermoeden van inbreuk.",
+   "source": "civiel",
+   "first_seen": "2024-01-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Gelderland: Kort geding. Art. 23 en 24 Elektriciteitswet 1998. Elektriciteitsaansluitingen kleinverbruik. Verzoek om aansluiting onder dwangsom… (ECLI:NL:RBGEL:2023:6637)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:6637",
    "date": "2023-12-06T00:00:00+00:00",
@@ -10082,6 +10467,17 @@
    "toelichting": "biogas"
   },
   {
+   "title": "Rechtbank Amsterdam: Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen (ECLI:NL:RBAMS:2023:6522)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:6522",
+   "date": "2023-10-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegheidsincident ingesteld in tweede incidentele conclusie. Te laat en dus afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-10-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Europese Investeringsbank tegen Arabische Republiek Syrië (T-468/22)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62022TJ0468",
    "date": "2023-10-18T00:00:00+00:00",
@@ -10313,6 +10709,17 @@
    "first_seen": "2023-12-15T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Gelderland: Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald… (ECLI:NL:RBGEL:2023:5115)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:5115",
+   "date": "2023-09-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Partijen hebben geruime tijd met elkaar samengewerkt. In deze zaak gaat het erom of er tussen partijen met betrekking tot een bepaald project een projectbegeleidingsovereenkomst tot stand is gekomen. Eiseres heeft bewijsopdracht gekregen. De rechtbank acht na verhoor van getuigen mede gelet op grond van de omstandigheden van geval het bewijs geleverd. Gedaagde wordt veroordeeld om de gebruikelijke",
+   "source": "civiel",
+   "first_seen": "2023-09-09T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Samenwerkingsovereenkomst energieleverancier en intermediair. Intermediair krijgt tijdens de samenwerking ook zelf de hoedanigheid van… (ECLI:NL:GHAMS:2023:2454)",
@@ -10705,6 +11112,28 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Amsterdam: Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te… (ECLI:NL:RBAMS:2023:8898)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:8898",
+   "date": "2023-06-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil over verschuldigdheid van earn outvergoeding. Vordering in incident tot verstrekking van informatie die nodig is om inzicht te krijgen in de cijfers en het gevoerde beleid.",
+   "source": "civiel",
+   "first_seen": "2024-07-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Hoge Raad: Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW (ECLI:NL:HR:2023:956)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2023:956",
+   "date": "2023-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Onrechtmatige daad. Schadevergoeding. Waterleiding. Herstel. Voordeelstoerekening. Art. 6:100 BW.",
+   "source": "civiel",
+   "first_seen": "2023-06-22T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen. Niet gebleken dat Nuon heeft voldaan aan precontractuele informatieplichten door overlegging huidig bestelproces… (ECLI:NL:RBROT:2023:4910)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:4910",
    "date": "2023-06-22T00:00:00+00:00",
@@ -10747,6 +11176,17 @@
    "first_seen": "2023-06-21T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn… (ECLI:NL:RBROT:2023:5011)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:5011",
+   "date": "2023-06-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzetprocedure. Aansprakelijkheid subsidieadviseur? Na gemotiveerde betwisting van de gevorderde schade heeft (oorspronkelijk) eiser zijn schade (misgelopen subsidies) niet nader onderbouwd. Niet voldaan aan stelplicht. Afwijzing vorderingen.",
+   "source": "civiel",
+   "first_seen": "2023-06-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Contract energielevering voldoet niet aan het vereiste zoals gesteld in art. 6:230v lid 3 BW (ECLI:NL:GHAMS:2023:1371)",
@@ -11602,6 +12042,17 @@
    "toelichting": "eneco"
   },
   {
+   "title": "Rechtbank Gelderland: Beëindiging overeenkomst voor advisering zonne-installatie. Geen sprake van tekortkomingen. Beroep op ontbinding slaagt niet. Door… (ECLI:NL:RBGEL:2023:624)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:624",
+   "date": "2023-02-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beëindiging overeenkomst voor advisering zonne-installatie. Geen sprake van tekortkomingen. Beroep op ontbinding slaagt niet. Door opzegging heeft wederpartij zich neergelegd bij beëindiging. G4/Hanzevast. Geen vergoeding schade of loon.",
+   "source": "civiel",
+   "first_seen": "2023-02-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Aquind Ltd e.a. tegen Europese Commissie (T-295/20)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0295",
    "date": "2023-02-08T00:00:00+00:00",
@@ -11652,6 +12103,17 @@
    "first_seen": "2023-02-01T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Mondeling vonnis. Haviltex maatstaf. Uitleg van bepaling in overeenkomst over te betalen vergoeding indien het project voor het plaatsen… (ECLI:NL:RBGEL:2023:587)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2023:587",
+   "date": "2023-02-01T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Mondeling vonnis. Haviltex maatstaf. Uitleg van bepaling in overeenkomst over te betalen vergoeding indien het project voor het plaatsen van zonnepanelen geen doorgang vindt. Vordering afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-02-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Huur niet-geliberaliseerde woonruimte. Energielevering door verhuurder overgedragen aan gelieerde vennootschap, afrekening servicekosten ex… (ECLI:NL:GHAMS:2023:132)",
@@ -11762,6 +12224,17 @@
    "first_seen": "2023-01-18T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "warmtelevering"
+  },
+  {
+   "title": "Rechtbank Zeeland-West-Brabant: Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in… (ECLI:NL:RBZWB:2023:305)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2023:305",
+   "date": "2023-01-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurzaak. subjectieve cumulatie. geschil over huurprijsverhoging, servicekosten en zorgovereenkomst. ontbinding huurovereenkomst in reconventie afgewezen.",
+   "source": "civiel",
+   "first_seen": "2023-01-19T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Zoutwinning, einde overeenkomst verbonden aan winningsvergunning of winningsplan, uitleg overeenkomst, negatieve en positieve verklaring… (ECLI:NL:GHARL:2023:459)",
@@ -12631,6 +13104,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: Het niet kunnen voldoen van de koopprijs van een tuinbouwbedijf omdat de financiering niet tijdig ter beschikking wordt gesteld, is een… (ECLI:NL:GHSHE:2022:3149)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2022:3149",
+   "date": "2022-09-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het niet kunnen voldoen van de koopprijs van een tuinbouwbedijf omdat de financiering niet tijdig ter beschikking wordt gesteld, is een toerekenbare tekortkoming. Het niet tijdig doorgaan van de financiering levert geen onvoorziene omstandigheden op die een wijziging van de overeenkomst rechtvaardigt. Geen reden om de gebruikelijke boete van 10% van de koopsom te matigen.",
+   "source": "civiel",
+   "first_seen": "2022-09-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Een op afstand gesloten overeenkomst tussen handelaar en consument over levering van energie. Ambtshalve toetsing (pre)contractuele… (ECLI:NL:RBNHO:2022:7749)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2022:7749",
    "date": "2022-09-07T00:00:00+00:00",
@@ -12686,6 +13170,17 @@
    "first_seen": "2022-08-22T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Den Haag: Taakuitvoering CBS; Wet CBS; Regeling en Beleidsregels niet in strijd met Wet CBS (ECLI:NL:RBDHA:2022:8623)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:8623",
+   "date": "2022-08-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Taakuitvoering CBS; Wet CBS; Regeling en Beleidsregels niet in strijd met Wet CBS.",
+   "source": "civiel",
+   "first_seen": "2022-08-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Bemoeienis van deskundige bij aantonen verband tussen schade aan woning en aardbevingen. Is tussen gedupeerde en deskundige een… (ECLI:NL:GHARL:2022:7452)",
@@ -12861,6 +13356,17 @@
    "toelichting": "aardbevingsschade"
   },
   {
+   "title": "Gerechtshof Den Haag: Vernietigingsprocedure. Arbitrale uitspraken gedaan naar aanleiding van gebeurtenissen op de Krim in 2014 op grond van een bilateraal… (ECLI:NL:GHDHA:2022:1295)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2022:1295",
+   "date": "2022-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vernietigingsprocedure. Arbitrale uitspraken gedaan naar aanleiding van gebeurtenissen op de Krim in 2014 op grond van een bilateraal investeringsverdrag gesloten tussen Oekraïne en de Russische Federatie.",
+   "source": "civiel",
+   "first_seen": "2022-07-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsen. Gesteld zakelijke overeenkomst vanwege eenmanszaak. Niet kan worden uitgesloten dat gedaagde als consument… (ECLI:NL:RBAMS:2022:4007)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:4007",
    "date": "2022-07-18T00:00:00+00:00",
@@ -12914,6 +13420,17 @@
    "first_seen": "2022-07-12T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energiecontract"
+  },
+  {
+   "title": "Rechtbank Den Haag: Gevoegde Kort geding-zaken. Octrooien geautomatiseerde inrichtingen voor draagbare containers voor anaerobe vertering van afval. Incidenten… (ECLI:NL:RBDHA:2022:6786)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:6786",
+   "date": "2022-07-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gevoegde Kort geding-zaken. Octrooien geautomatiseerde inrichtingen voor draagbare containers voor anaerobe vertering van afval. Incidenten zekerheidstelling proceskosten beide zaken. Afgewezen: na Brexit wordt teruggevallen op verdrag uit 1967. Hoofdzaken inzage ex artikel 843a Rv. Afgewezen: rechtsbetrekking (inbreuk op octrooien) onvoldoende aannemelijk gemaakt.",
+   "source": "civiel",
+   "first_seen": "2022-07-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Nord Stream 2 AG tegen Europees Parlement en Raad van de Europese Unie (C-348/20)",
@@ -13251,12 +13768,34 @@
    "toelichting": "eneco"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Het hof bekrachtigt de vonnissen van de voorzieningenrechter. Appellant kan tegenover Swifterwint c.s. geen rechten ontlenen aan de… (ECLI:NL:GHARL:2022:3916)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2022:3916",
+   "date": "2022-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Het hof bekrachtigt de vonnissen van de voorzieningenrechter. Appellant kan tegenover Swifterwint c.s. geen rechten ontlenen aan de SMD-richtlijn. De verleende vergunningen zijn op basis van de leer van formele rechtskracht in beginsel onherroepelijk en onaantastbaar. Het gebruik van die vergunningen is tegenover appellante daarom niet onrechtmatig. Het hof ziet geen aanleiding om prejudiciële vra",
+   "source": "civiel",
+   "first_seen": "2022-05-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Servizio Elettrico Nazionale SpA e.a. tegen Autorità Garante della Concorrenza e del Mercato e.a (C-377/20)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020CJ0377",
    "date": "2022-05-12T00:00:00+00:00",
    "summary": "Arrest van het Hof (Vijfde kamer) van 12 mei 2022. Verzoek van de Consiglio di Stato om een prejudiciële beslissing. Prejudiciële verwijzing – Mededinging – Machtspositie – Misbruik – Artikel 102 VWEU – Gevolgen van een praktijk op het welzijn van de consumenten en op de structuur van de markt – Uitsluitingsmisbruik – Vermogen van een praktijk om uitsluitingseffecten teweeg te brengen – Gebruik van andere middelen dan die welke berusten op mededinging op basis van verdienste – Onmogelijkheid voor een hypothetische concurrent die even efficiënt is om de praktijk te reproduceren – Bestaan van ee",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Overeenkomst van opdracht, project zonnepanelen, financieringsvoorbehoud, inspanningsverplichting financiering te verkrijgen, opstalrecht,… (ECLI:NL:RBNHO:2022:4126)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2022:4126",
+   "date": "2022-05-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht, project zonnepanelen, financieringsvoorbehoud, inspanningsverplichting financiering te verkrijgen, opstalrecht, niet gebleken van inspanningen, opdrachtnemer mag uren toelichten",
+   "source": "civiel",
+   "first_seen": "2022-05-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Rotterdam: Incident. Absolute bevoegdheid. Artikel 42 RO. ACM. De Elektriciteitsrichtlijn en de Aardgasrichtlijn. Afwijzing (ECLI:NL:RBROT:2022:3356)",
@@ -13396,6 +13935,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: Huishoudens met kinderen kunnen worden afgesloten van drinkwater bij wanbetaling De rechtbank in Den Haag heeft vandaag uitspraak gedaan in… (ECLI:NL:RBDHA:2022:3043)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:3043",
+   "date": "2022-04-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huishoudens met kinderen kunnen worden afgesloten van drinkwater bij wanbetaling De rechtbank in Den Haag heeft vandaag uitspraak gedaan in een zaak van Defence for Children en het Nederlands Juristen Comité voor de Mensenrechten (NJCM) tegen de Staat en drinkwaterbedrijven Dunea en PWN. Deze zaak gaat kort gezegd om de vraag of huishoudens met minderjarige kinderen mogen worden afgesloten van dri",
+   "source": "civiel",
+   "first_seen": "2022-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Den Haag: Schade bij ontgraven waterleiding. Beoordelingsmaatstaf voor aansprakelijkheid. CROW 500 Richtlijn. Beheersmaatregelen in de onderzoeks- en… (ECLI:NL:GHDHA:2022:422)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2022:422",
    "date": "2022-04-05T00:00:00+00:00",
@@ -13471,6 +14021,17 @@
    "first_seen": "2022-03-22T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Geschil n.a.v. samenwerking in zonnepanelen. Vordering tot betaling van facturen vs reconventionele vordering tot nakoming (ECLI:NL:RBMNE:2022:6617)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2022:6617",
+   "date": "2022-03-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geschil n.a.v. samenwerking in zonnepanelen. Vordering tot betaling van facturen vs reconventionele vordering tot nakoming.",
+   "source": "civiel",
+   "first_seen": "2024-04-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Overijssel: Eiseres vordert een opzegvergoeding van gedaagden voor het voortijdig beëindigen van de overeenkomst tot levering van energie. Zij baseert… (ECLI:NL:RBOVE:2022:929)",
@@ -13673,6 +14234,17 @@
    "toelichting": "Energie B.V."
   },
   {
+   "title": "Rechtbank Den Haag: kort geding, aansluitvoorwaarden waterleidingbedrijf. Hoewel de eis van individuele afsluitbaarheid aan de openbare zijde veel vragen… (ECLI:NL:RBDHA:2022:1059)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:1059",
+   "date": "2022-02-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding, aansluitvoorwaarden waterleidingbedrijf. Hoewel de eis van individuele afsluitbaarheid aan de openbare zijde veel vragen oproept, bestaat er in dit kort geding onvoldoende grond om het waterleidingbedrijf te gebieden hierop ten behoeve van eiseres reeds nu definitief een uitzondering te maken.",
+   "source": "civiel",
+   "first_seen": "2022-02-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Amsterdam: overeenkomst energielevering, telefonisch aangegaan op initiatief DGB, kantonrechter vernietigt uitspraak Geschillencommissie Energie… (ECLI:NL:RBAMS:2022:605)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:605",
    "date": "2022-02-14T00:00:00+00:00",
@@ -13682,6 +14254,17 @@
    "first_seen": "2022-02-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energielevering"
+  },
+  {
+   "title": "Rechtbank Rotterdam: termijnbedragen; afwijzen eindafrekening, niet onderbouwd door Evides waarom nieuwe beginstand wordt gehanteerd na vervangen meter waardoor… (ECLI:NL:RBROT:2022:1074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:1074",
+   "date": "2022-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "termijnbedragen; afwijzen eindafrekening, niet onderbouwd door Evides waarom nieuwe beginstand wordt gehanteerd na vervangen meter waardoor verbruik buiten proportie toeneemt; afwijzen opschorting leveringsrecht",
+   "source": "civiel",
+   "first_seen": "2022-02-15T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Gelderland: Afwijzing vordering jaarnota energieleverancier. Schending waarheidsplicht (art. 21 Rv) voor wat betreft meterstanden die door de klant… (ECLI:NL:RBGEL:2022:449)",
@@ -13772,6 +14355,17 @@
    "first_seen": "2022-02-02T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "eneco"
+  },
+  {
+   "title": "Rechtbank Den Haag: Collectieve actie. Tussenvonnis met beslissingen over de ontvankelijkheid en het aanwijzen van een Exclusieve Belangenbehartiger (ECLI:NL:RBDHA:2022:535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2022:535",
+   "date": "2022-01-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Collectieve actie. Tussenvonnis met beslissingen over de ontvankelijkheid en het aanwijzen van een Exclusieve Belangenbehartiger.",
+   "source": "civiel",
+   "first_seen": "2022-01-28T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Amsterdam: De kantonrechter heeft nadere informatie nodig over de overgang van de energieovereenkomst van een consument van het failliete Flexenergie… (ECLI:NL:RBAMS:2022:263)",
@@ -13890,6 +14484,28 @@
    "first_seen": "2021-12-29T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Hoge Raad: Art. 81 lid 1 RO. Drinkwaterwet. Geoorloofde wijziging systematiek van heffing vastrecht voor levering van drinkwater door monopolist die… (ECLI:NL:HR:2021:1951)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1951",
+   "date": "2021-12-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Art. 81 lid 1 RO. Drinkwaterwet. Geoorloofde wijziging systematiek van heffing vastrecht voor levering van drinkwater door monopolist die vastrecht bij recreatieparken niet langer heft per centrale aansluiting, maar per verbruiksadres? Eis dat voorwaarden en tarieven 'niet discriminerend' zijn.",
+   "source": "civiel",
+   "first_seen": "2021-12-22T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht. Uitspraak na prejudiciële beslissing HvJEU 3 februari 2021, ECLI:EU:C:2021:91. Vervolg op HR 13 december 2019,… (ECLI:NL:HR:2021:1889)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2021:1889",
+   "date": "2021-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht. Uitspraak na prejudiciële beslissing HvJEU 3 februari 2021, ECLI:EU:C:2021:91. Vervolg op HR 13 december 2019, ECLI:NL:HR:2019:1972. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen? is sprake van ongevraagde levering van drinkwater (art. 7:7 lid 2 BW en art. 7:7 lid 2 (oud) BW)? Valt het krachtens de Drinkwaterwet leveren van drinkwater binnen de werkin",
+   "source": "civiel",
+   "first_seen": "2021-12-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Rotterdam: afsluiting van energieaansluiting, tijdelijke ontruiming (ECLI:NL:RBROT:2021:12424)",
@@ -14117,6 +14733,17 @@
    "toelichting": "elektriciteitswet, gaswet"
   },
   {
+   "title": "Rechtbank Overijssel: Vordering uit onrechtmatige daad (artikel 6:162 BW). Het waterleidingbedrijf (gedaagde) heeft in 2007 op verzoek van een particulier de… (ECLI:NL:RBOVE:2021:4370)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2021:4370",
+   "date": "2021-11-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering uit onrechtmatige daad (artikel 6:162 BW). Het waterleidingbedrijf (gedaagde) heeft in 2007 op verzoek van een particulier de watermeteropstelling in een bijgebouw op diens perceel verwijderd. In 2017 blijkt dat er water uit de loze aansluitleiding is gestroomd onder het perceel van de particulier. Aan het bijgebouw en het woonhuis op diens perceel is waterschade ontstaan (verzakkingen, ",
+   "source": "civiel",
+   "first_seen": "2021-11-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: schorsing non concurrentiebeding, vordering wordt afgewezen (ECLI:NL:RBOBR:2021:6093)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2021:6093",
    "date": "2021-11-15T00:00:00+00:00",
@@ -14180,6 +14807,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Noord-Nederland: Nakoming vaststellingsovereenkomst, beroep op dwaling en misbruik van omstandigheden gaat niet op (ECLI:NL:RBNNE:2021:5664)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2021:5664",
+   "date": "2021-11-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Nakoming vaststellingsovereenkomst, beroep op dwaling en misbruik van omstandigheden gaat niet op.",
+   "source": "civiel",
+   "first_seen": "2022-03-25T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Artikel 6:230v lid 6 BW. Telefonisch gesloten overeenkomst tot het leveren van energie op initiatief van de energieleverancier.… (ECLI:NL:RBNNE:2021:5103)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2021:5103",
    "date": "2021-11-02T00:00:00+00:00",
@@ -14200,6 +14838,17 @@
    "first_seen": "2021-11-11T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energieleverancier"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Vervoerrecht. Aanvaring waterleiding. Schadebegroting (zaakschade). Voordeeltoerekening (ECLI:NL:GHDHA:2021:2852)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:2852",
+   "date": "2021-10-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vervoerrecht. Aanvaring waterleiding. Schadebegroting (zaakschade). Voordeeltoerekening.",
+   "source": "civiel",
+   "first_seen": "2022-05-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Amsterdam: Liander heeft een capaciteitsprobleem voor het transport van energie. Een van haar afnemers overschrijdt maandelijks de contractueel… (ECLI:NL:RBAMS:2021:6073)",
@@ -14740,6 +15389,17 @@
    "toelichting": "energiecontract"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opzegging duurovereenkomst (ECLI:NL:GHARL:2021:7379)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2021:7379",
+   "date": "2021-08-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging duurovereenkomst.",
+   "source": "civiel",
+   "first_seen": "2021-08-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Energieleverancier, ambtshalve toetsing, precontractuele informatieplicht (ECLI:NL:RBROT:2021:12954)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2021:12954",
    "date": "2021-07-30T00:00:00+00:00",
@@ -14932,6 +15592,17 @@
    "toelichting": "windturbine"
   },
   {
+   "title": "Rechtbank Overijssel: Overeenkomst van opdracht voor het afmelden van energielabels i.v.m. een STEP-subsidie. Geen contractovername en geen wanprestatie en… (ECLI:NL:RBOVE:2021:2598)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2021:2598",
+   "date": "2021-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht voor het afmelden van energielabels i.v.m. een STEP-subsidie. Geen contractovername en geen wanprestatie en schending zorgplicht door gedaagden.",
+   "source": "civiel",
+   "first_seen": "2021-06-29T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Aansprakelijkheid bewindvoerder. Ook immateriële schade toegewezen. Schadevergoeding wegens slecht bewind (ECLI:NL:RBNHO:2021:5026)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2021:5026",
    "date": "2021-06-22T00:00:00+00:00",
@@ -15053,6 +15724,28 @@
    "toelichting": "energieleverancier (6x), levering van energie (1x)"
   },
   {
+   "title": "Gerechtshof Den Haag: Artikel 6:174 BW. Schade aan waterleiding. Veroorzaakt door gebrekkige opstal (gat in huisriool)? Causaal verband tussen gebrek en schade… (ECLI:NL:GHDHA:2021:997)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:997",
+   "date": "2021-06-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 6:174 BW. Schade aan waterleiding. Veroorzaakt door gebrekkige opstal (gat in huisriool)? Causaal verband tussen gebrek en schade onvoldoende toegelicht.",
+   "source": "civiel",
+   "first_seen": "2021-06-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Gerechtshof Den Haag: na verwijzing door de HR; vervalbeding in consumentenovereenkomst; geen oneerlijk beding; niet onredelijk bezwarend (vermoeden weerlegd);… (ECLI:NL:GHDHA:2021:1657)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:1657",
+   "date": "2021-06-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "na verwijzing door de HR; vervalbeding in consumentenovereenkomst; geen oneerlijk beding; niet onredelijk bezwarend (vermoeden weerlegd); niet naar maatstaven van redelijkheid en billijkheid onaanvaardbaar",
+   "source": "civiel",
+   "first_seen": "2021-09-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Rotterdam: Stedin; kosten verwijderen gasaansluiting; gefixeerde schadevergoeding; art 12a Gaswet; tarievencode Gas; netbeheerder in stand houden… (ECLI:NL:RBROT:2021:5096)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2021:5096",
    "date": "2021-06-04T00:00:00+00:00",
@@ -15117,6 +15810,28 @@
    "first_seen": "2021-06-02T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, netcode elektriciteit, tarievencode"
+  },
+  {
+   "title": "Rechtbank Den Haag: The Hague District Court has ordered Royal Dutch Shell (RDS) to reduce the CO2 emissions of the Shell group by net 45% in 2030, compared to… (ECLI:NL:RBDHA:2021:5339)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2021:5339",
+   "date": "2021-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "The Hague District Court has ordered Royal Dutch Shell (RDS) to reduce the CO2 emissions of the Shell group by net 45% in 2030, compared to 2019 levels, through the Shell group's corporate policy. ECLI nummer: ECLI:NL:RBDHA:2021:5337 (Dutch version)",
+   "source": "civiel",
+   "first_seen": "2021-05-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CCUS, CO2-opslag"
+  },
+  {
+   "title": "Rechtbank Den Haag: zie ECLI nummer: ECLI:NL:RBDHA:2021:5339 (Engelse versie): Klimaatzaak tegen Royal Dutch Shell Ontvankelijkheid vorderingen. Toepasselijk… (ECLI:NL:RBDHA:2021:5337)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2021:5337",
+   "date": "2021-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "zie ECLI nummer: ECLI:NL:RBDHA:2021:5339 (Engelse versie): Klimaatzaak tegen Royal Dutch Shell Ontvankelijkheid vorderingen. Toepasselijk recht. RDS is verplicht om via het concernbeleid van de Shell-groep te zorgen voor CO2-reductie van de Shell-groep, haar toeleveranciers en afnemers. Dat volgt uit de voor RDS geldende ongeschreven zorgvuldigheidsnorm, die de rechtbank heeft ingevuld aan de hand",
+   "source": "civiel",
+   "first_seen": "2021-05-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS, CCUS, CO2-opslag"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Problemen bij de afronding van installatiewerkzaamheden die een nevenaannemer heeft uitgevoerd. Het hof heeft behoefte aan deskundige… (ECLI:NL:GHARL:2021:5023)",
@@ -15547,6 +16262,17 @@
    "toelichting": "elektriciteitswet, gaswet, tarievencode"
   },
   {
+   "title": "Rechtbank Noord-Holland: mislukte incasso factuur (ECLI:NL:RBNHO:2021:1032)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2021:1032",
+   "date": "2021-02-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "mislukte incasso factuur",
+   "source": "civiel",
+   "first_seen": "2021-02-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Gelderland: art. 6:162 BW; beschadiging ondergrondse kabel door grondroerder onrechtmatig handelen?; aan zorgvuldigheidsnorm voldaan; grondroerder niet… (ECLI:NL:RBGEL:2021:783)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2021:783",
    "date": "2021-02-05T00:00:00+00:00",
@@ -15641,6 +16367,17 @@
    "first_seen": "2021-01-19T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energielevering"
+  },
+  {
+   "title": "Gerechtshof Den Haag: leidingschade, onrechtmatige daad, betwisting van de schade, stelplicht en bewijslast, berekening van de schade, (ECLI:NL:GHDHA:2021:12)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2021:12",
+   "date": "2021-01-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "leidingschade, onrechtmatige daad, betwisting van de schade, stelplicht en bewijslast, berekening van de schade,",
+   "source": "civiel",
+   "first_seen": "2021-01-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Overeenkomst tot levering van gas en elektriciteit, vordering tot betaling van de eindnota. Onvoldoende gemotiveerd dat de in rekening… (ECLI:NL:GHARL:2021:210)",
@@ -16141,6 +16878,28 @@
    "toelichting": "elektriciteitswet, gaswet, meetcode"
   },
   {
+   "title": "Rechtbank Noord-Holland: Arbeidsrecht. Ontbinding arbeidsovereenkomst statutair bestuurder (ECLI:NL:RBNHO:2020:6962)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2020:6962",
+   "date": "2020-08-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Arbeidsrecht. Ontbinding arbeidsovereenkomst statutair bestuurder.",
+   "source": "civiel",
+   "first_seen": "2020-09-03T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Den Haag: In deze zaak is vast komen te staan dat gedaagde bij het uitvoeren van graafwerkzaamheden onrechtmatig heeft gehandeld jegens eiseres omdat… (ECLI:NL:RBDHA:2020:9261)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:9261",
+   "date": "2020-08-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "In deze zaak is vast komen te staan dat gedaagde bij het uitvoeren van graafwerkzaamheden onrechtmatig heeft gehandeld jegens eiseres omdat gedaagde de op haar rustende zorgplicht heeft geschonden. Daarom is gedaagde jegens eiseres schadeplichtig. Ten aanzien van de schadeomvang is geoordeeld dat geen sprake is van een verbetering, maar van een noodzakelijke reparatie, hetgeen ertoe heeft geleid d",
+   "source": "civiel",
+   "first_seen": "2020-09-24T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Spoed kort geding. Plaatsing windturbine waardoor overdraai boven perceel eiser. Voorzieningenrechter wijst door eiser gevorderd verbod om… (ECLI:NL:GHAMS:2020:2252)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:2252",
    "date": "2020-08-11T00:00:00+00:00",
@@ -16303,6 +17062,17 @@
    "toelichting": "Enexis"
   },
   {
+   "title": "Rechtbank Amsterdam: Verzoek ex art. 1046 Rv. Primair verzoek tot samenvoeging van drie arbitrale gedingen afgewezen, subsidiair verzoek tot samenvoeging van 2… (ECLI:NL:RBAMS:2020:5834)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2020:5834",
+   "date": "2020-07-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek ex art. 1046 Rv. Primair verzoek tot samenvoeging van drie arbitrale gedingen afgewezen, subsidiair verzoek tot samenvoeging van 2 arbitrale gedingen toegewezen.",
+   "source": "civiel",
+   "first_seen": "2020-11-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Uitlating over concurrerende onderneming (bemiddelaar bij zakelijke energiecontracten) niet onrechtmatig. Voldoende feitelijke onderbouwing… (ECLI:NL:RBMNE:2020:2703)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2020:2703",
    "date": "2020-07-03T00:00:00+00:00",
@@ -16334,6 +17104,17 @@
    "first_seen": "2020-07-06T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "windturbine, windmolen"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Verzekeringsrecht. Dekkingsgeschil. Beschadiging van zonnepanelen door hagelstenen? Voorwaarde voor dekking is dat door hagelstenen… (ECLI:NL:GHAMS:2020:1835)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:1835",
+   "date": "2020-06-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringsrecht. Dekkingsgeschil. Beschadiging van zonnepanelen door hagelstenen? Voorwaarde voor dekking is dat door hagelstenen materiële schade is ontstaan aan de zonnepanelen. Onder een materiële beschadiging dient te worden verstaan een objectieve aantasting van de stoffelijke structuur die naar verkeersopvattingen de stoffelijke gaafheid van de zaak kenmerkt. Voor het bestaan van dekking b",
+   "source": "civiel",
+   "first_seen": "2020-07-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Amsterdam: Een grote horeca-exploitant krijgt geen toestemming om haar door de gemeente eerder gedoogde uitbreiding van horeca-activiteiten onder de… (ECLI:NL:RBAMS:2020:3115)",
@@ -16515,6 +17296,17 @@
    "first_seen": "2020-06-04T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Infraschade. Onzorgvuldig gehandeld bij ondergraven waterleiding? (ECLI:NL:RBROT:2020:4736)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:4736",
+   "date": "2020-05-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Infraschade. Onzorgvuldig gehandeld bij ondergraven waterleiding?",
+   "source": "civiel",
+   "first_seen": "2020-06-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Amsterdam: Verstek ambtshalve toetsen. Energie overeenkomst buiten verkoopruimte (deur tot deur actie). onvoldoende gesteld dat eiser de overeenkomst… (ECLI:NL:RBAMS:2020:2605)",
@@ -16764,6 +17556,17 @@
    "toelichting": "gaswet"
   },
   {
+   "title": "Rechtbank Oost-Brabant: Contradictoir. Boetebeding. Tekortgeschoten in de nakoming koopovereenkomst onroerend goed. Beroep op klachtplicht, opschorting,… (ECLI:NL:RBOBR:2020:2034)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2020:2034",
+   "date": "2020-04-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contradictoir. Boetebeding. Tekortgeschoten in de nakoming koopovereenkomst onroerend goed. Beroep op klachtplicht, opschorting, onvoorziene omstandigheden en matiging boete faalt.",
+   "source": "civiel",
+   "first_seen": "2020-04-07T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Gerechtshof Den Haag: Graafschade door grondroerder. Onduidelijke informatie netbeheerder. Aansprakelijkheid (ECLI:NL:GHDHA:2020:577)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2020:577",
    "date": "2020-04-07T00:00:00+00:00",
@@ -16825,6 +17628,17 @@
    "first_seen": "2020-04-07T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Evides. Opschorting afgewezen. Achterstand is minder dan 6 maanden, ook wanneer eerder behaald vonnis wordt betrokken (ECLI:NL:RBROT:2020:2683)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:2683",
+   "date": "2020-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Evides. Opschorting afgewezen. Achterstand is minder dan 6 maanden, ook wanneer eerder behaald vonnis wordt betrokken.",
+   "source": "civiel",
+   "first_seen": "2020-03-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Zeeland-West-Brabant: Opzegging duurovereenkomsten door Gemeente met aangewezen netwerkbeheerder met betrekking tot elektriciteits- en gasleidingnet,… (ECLI:NL:RBZWB:2020:1823)",
@@ -16932,6 +17746,17 @@
    "first_seen": "2020-03-10T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "eneco"
+  },
+  {
+   "title": "Gerechtshof Den Haag: Drinkwaterbedrijf maakt zich schuldig aan discriminatie door recreatieparken te behandelen als kleinverbruikers en te factureren op basis… (ECLI:NL:GHDHA:2020:366)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2020:366",
+   "date": "2020-03-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Drinkwaterbedrijf maakt zich schuldig aan discriminatie door recreatieparken te behandelen als kleinverbruikers en te factureren op basis van het aantal verbruiksadressen op het recreatieterrein.",
+   "source": "civiel",
+   "first_seen": "2020-03-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Amsterdam: OK; enquête; afwijzing verzoek, toewijzing tegenverzoek (ECLI:NL:GHAMS:2020:610)",
@@ -17288,6 +18113,28 @@
    "toelichting": "mijnbouwwet"
   },
   {
+   "title": "Gerechtshof Den Haag: Toedrachtsonderzoek na graaf-/leidingschade. Kosten van door storingsdienst van gelaedeerde ingeschakelde expert vergoedbaar (artikel 6:69… (ECLI:NL:GHDHA:2019:3360)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2019:3360",
+   "date": "2019-12-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Toedrachtsonderzoek na graaf-/leidingschade. Kosten van door storingsdienst van gelaedeerde ingeschakelde expert vergoedbaar (artikel 6:69 lid 2, onder b, BW).",
+   "source": "civiel",
+   "first_seen": "2019-12-18T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht; consumentenrecht. Vervolg van HR 8 november 2019, ECLI:NL:HR:2019:1730. Is tussen consument en drinkwaterbedrijf een… (ECLI:NL:HR:2019:1972)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:1972",
+   "date": "2019-12-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht; consumentenrecht. Vervolg van HR 8 november 2019, ECLI:NL:HR:2019:1730. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde levering van drinkwater? Art. 7:7 lid 2 BW (oud en nieuw). Uitleg van Richtlijn 97/7/EG (koop op afstand), Richtlijn 2005/29/EG (oneerlijke handelspraktijken) en Richtlijn 2011/83/EU (consumentenrechten). H",
+   "source": "civiel",
+   "first_seen": "2019-12-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Slovenské elektrárne a.s. tegen Úrad pre vybrané hospodárske subjekty, voorheen Daňový úrad pre vybrané daňové subjekty (C-376/18)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62018CJ0376",
    "date": "2019-12-12T00:00:00+00:00",
@@ -17416,6 +18263,28 @@
    "toelichting": "ENECO"
   },
   {
+   "title": "Rechtbank Rotterdam: Baggerschip vaart tegen aansluitleiding van Evides aan. Schadevaring als bedoeld in artt. 8:1003 e.v. BW. Schuld van het schip. Verder zijn… (ECLI:NL:RBROT:2019:9368)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:9368",
+   "date": "2019-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Baggerschip vaart tegen aansluitleiding van Evides aan. Schadevaring als bedoeld in artt. 8:1003 e.v. BW. Schuld van het schip. Verder zijn van belang de tot 31 maart 2018 geldende Wet informatie-uitwisseling ondergrondse netten (hierna WION), het Besluit informatie-uitwisseling ondergrondse netten (BION) en de Richtlijn Zorgvuldig Grondroeren (hierna ook CROW 500). Omvang zorgplicht/informatiepli",
+   "source": "civiel",
+   "first_seen": "2019-11-29T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Hoge Raad: Contractenrecht; consumentenrecht. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde… (ECLI:NL:HR:2019:1730)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:1730",
+   "date": "2019-11-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Contractenrecht; consumentenrecht. Is tussen consument en drinkwaterbedrijf een overeenkomst tot stand gekomen of is sprake van ongevraagde levering van drinkwater? Art. 7:7 lid 2 BW (oud en nieuw). Uitleg van Richtlijn 97/7/EG (koop op afstand), Richtlijn 2005/29/EG (oneerlijke handelspraktijken) en Richtlijn 2011/83/EU (consumentenrechten). Hoge Raad stelt prejudiciële vragen aan HvJEU.",
+   "source": "civiel",
+   "first_seen": "2019-11-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Eni SpA tegen Ministero dello Sviluppo Economico en Ministero dell’Economia e delle Finanze en Shell Italia E & P SpA tegen Ministero dello… (C-364/18)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62018CJ0364",
    "date": "2019-11-07T00:00:00+00:00",
@@ -17471,6 +18340,28 @@
    "first_seen": "2019-11-06T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "engie"
+  },
+  {
+   "title": "Rechtbank Amsterdam: verstek ambtshalve toetsen. Onvoldoende onderbouwd dat er in onderhavig geval een betalingsverplichting kan zijn ontstaan voor levering… (ECLI:NL:RBAMS:2019:8116)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:8116",
+   "date": "2019-11-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verstek ambtshalve toetsen. Onvoldoende onderbouwd dat er in onderhavig geval een betalingsverplichting kan zijn ontstaan voor levering water.",
+   "source": "civiel",
+   "first_seen": "2019-10-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: verstek ambtshalve toetsen, levering water dagvaarding voldoet niet aan de eisen art111Rv en 21Rv. Akte na tussenvonnis niets gesteld met… (ECLI:NL:RBAMS:2019:8239)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:8239",
+   "date": "2019-11-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verstek ambtshalve toetsen, levering water dagvaarding voldoet niet aan de eisen art111Rv en 21Rv. Akte na tussenvonnis niets gesteld met betrekking tot het bestaan van een overeenkomst. Enkel overleggen producties zonder nadere toelichting volstaat niet.",
+   "source": "civiel",
+   "first_seen": "2019-11-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Noord-Holland: Luchtvaartclaim. Stroomstoring Schiphol. De kantonrechter oordeelt dat de luchtvaartmaatschappij voldoende heeft aangetoond dat de… (ECLI:NL:RBNHO:2019:9129)",
@@ -17548,6 +18439,17 @@
    "first_seen": "2019-10-25T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "windpark, vattenfall"
+  },
+  {
+   "title": "Rechtbank Rotterdam: consignatiekosten,abstracte schadeberekening (ECLI:NL:RBROT:2019:9776)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:9776",
+   "date": "2019-10-25T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "consignatiekosten,abstracte schadeberekening",
+   "source": "civiel",
+   "first_seen": "2019-12-14T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Austrian Power Grid AG en Vorarlberger Übertragungsnetz GmbH tegen Agentschap van de Europese Unie voor de samenwerking tussen… (T-333/17)",
@@ -17782,6 +18684,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: Schade aan waterleiding na graafwerkzaamheden; invulling van de zorgplicht van de grondroerder mede aan de hand van de Richtlijn Zorgvuldig… (ECLI:NL:RBDHA:2019:9974)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:9974",
+   "date": "2019-08-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schade aan waterleiding na graafwerkzaamheden; invulling van de zorgplicht van de grondroerder mede aan de hand van de Richtlijn Zorgvuldig Graafproces (CROW250)",
+   "source": "civiel",
+   "first_seen": "2019-09-23T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Rotterdam: schadeloosstelling; art. 40d Ow; omvang complex; windturbines een apart complex binnen het complex?; complexwaarde (ECLI:NL:RBROT:2019:6963)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2019:6963",
    "date": "2019-08-28T00:00:00+00:00",
@@ -17903,6 +18816,17 @@
    "toelichting": "netbeheerder (5x)"
   },
   {
+   "title": "Rechtbank Den Haag: Leidingschade, waterleiding, oorzaak, causaal verband. zie ook ECLI:NL:RBDHA:2020:4165 (ECLI:NL:RBDHA:2019:14822)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:14822",
+   "date": "2019-07-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leidingschade, waterleiding, oorzaak, causaal verband. zie ook ECLI:NL:RBDHA:2020:4165",
+   "source": "civiel",
+   "first_seen": "2020-06-17T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Inter-Environnement Wallonie ASBL en Bond Beter Leefmilieu Vlaanderen vzw tegen Ministerraad (C-411/17)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62017CJ0411",
    "date": "2019-07-29T00:00:00+00:00",
@@ -17942,6 +18866,17 @@
    "first_seen": "2019-07-18T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "mijnbouwwet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Gemeente heeft aan eiser grond verkocht met de bestemming “bedrijfsdoeleinden”, terwijl daar dus geen sprake van was . Ernstige… (ECLI:NL:RBOVE:2019:2451)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2019:2451",
+   "date": "2019-07-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gemeente heeft aan eiser grond verkocht met de bestemming “bedrijfsdoeleinden”, terwijl daar dus geen sprake van was . Ernstige toerekenbare tekortkoming aan de zijde van de gemeente. Schadevaststelling na deskundigenbericht.",
+   "source": "civiel",
+   "first_seen": "2019-07-17T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Geschil tussen eigenaar hobbyboerderij en NAM over de kosten van renovatie/herbouw van de in het aardbevingsgebied gelegen boerderij.… (ECLI:NL:GHARL:2019:5849)",
@@ -18016,6 +18951,17 @@
    "first_seen": "2019-08-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "levering van elektriciteit"
+  },
+  {
+   "title": "Rechtbank Den Haag: Infraschade, schade toegewezen, beroep op oud voor nieuw/voordeelstoerekening afgewezen (ECLI:NL:RBDHA:2019:7816)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2019:7816",
+   "date": "2019-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Infraschade, schade toegewezen, beroep op oud voor nieuw/voordeelstoerekening afgewezen",
+   "source": "civiel",
+   "first_seen": "2019-07-30T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Verklaringsprocedure. Stelplicht en bewijslast. De derde-beslagene heeft zijn verklaring onvoldoende gestaafd met gegevens en bescheiden en… (ECLI:NL:GHARL:2019:5454)",
@@ -18715,6 +19661,17 @@
    "toelichting": "gasunie"
   },
   {
+   "title": "Rechtbank Amsterdam: Verzoek tot het houden van een voorlopig deskundigenonderzoek. Rechtbank verklaart zich onbevoegd om kennis te nemen van het verzoek in… (ECLI:NL:RBAMS:2018:8507)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:8507",
+   "date": "2018-11-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek tot het houden van een voorlopig deskundigenonderzoek. Rechtbank verklaart zich onbevoegd om kennis te nemen van het verzoek in verband met een arbitrage procedure.",
+   "source": "civiel",
+   "first_seen": "2018-11-29T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Rechtbank Limburg: Opzegvergoeding tussentijdse beëindiging energiecontract. Die opzegging is niet verschuldigd ingeval de leverancier het contract… (ECLI:NL:RBLIM:2018:11036)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2018:11036",
    "date": "2018-11-21T00:00:00+00:00",
@@ -18825,6 +19782,17 @@
    "toelichting": "mijnbouwwet"
   },
   {
+   "title": "Gerechtshof Amsterdam: Vordering tot betaling uit hoofde van overeenkomst van opdracht tot doen van onderzoek naar verkrijging subsidies voor bepaald project op… (ECLI:NL:GHAMS:2018:3529)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:3529",
+   "date": "2018-10-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering tot betaling uit hoofde van overeenkomst van opdracht tot doen van onderzoek naar verkrijging subsidies voor bepaald project op basis van ‘no cure, no pay’. Tussen welke partijen was overeenkomst gesloten en wat was inhoud overeenkomst? Voldoende werkzaamheden verricht voor recht op (succes)fee.",
+   "source": "civiel",
+   "first_seen": "2018-10-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Midden-Nederland: Geschil over eindafrekening na beëindiging van een samenwerking op het gebied van zonne-energie. Bewijsopdracht (ECLI:NL:RBMNE:2018:4725)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2018:4725",
    "date": "2018-09-21T00:00:00+00:00",
@@ -18933,6 +19901,17 @@
    "first_seen": "2018-08-29T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "levering van gas"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: Aanbestedingsrecht, afvalverwerking of speciale-sectoropdracht, ondeelbare opdracht en hoofdzaak art. 3.10d lid 2 Aw, vereisten art. 3.25… (ECLI:NL:GHSHE:2018:3448)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2018:3448",
+   "date": "2018-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbestedingsrecht, afvalverwerking of speciale-sectoropdracht, ondeelbare opdracht en hoofdzaak art. 3.10d lid 2 Aw, vereisten art. 3.25 lid 1 sub b Aw.",
+   "source": "civiel",
+   "first_seen": "2018-08-21T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Gerechtshof Amsterdam: Overeenkomstenrecht. Samenwerkingsovereenkomst op grond waarvan opdrachtneemster windturbines op de (landbouw)grond van opdrachtgevers… (ECLI:NL:GHAMS:2018:2945)",
@@ -19078,6 +20057,17 @@
    "toelichting": "informatiecode"
   },
   {
+   "title": "Rechtbank Amsterdam: Verzekeringsrecht. Neerslagschade aan zonnepanelen door hagelstenen. Is er sprake van materiële schade die gedekt wordt door de polis?… (ECLI:NL:RBAMS:2018:4218)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2018:4218",
+   "date": "2018-07-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringsrecht. Neerslagschade aan zonnepanelen door hagelstenen. Is er sprake van materiële schade die gedekt wordt door de polis? Begrip materiële schade.",
+   "source": "civiel",
+   "first_seen": "2018-06-18T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Gerechtshof Amsterdam: De huurder is met de warmte-leverancier geen bijdrage in de stichtingskosten van de warmte-koudeopslaginstallatie overeengekomen. Sinds 1… (ECLI:NL:GHAMS:2018:2274)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:2274",
    "date": "2018-07-03T00:00:00+00:00",
@@ -19087,6 +20077,17 @@
    "first_seen": "2018-07-04T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "warmtewet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Deel herstelkosten van schade als gevolg van doorboren waterleiding afgewezen vanwege onvoldoende onderbouwing (ECLI:NL:RBDHA:2018:9596)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:9596",
+   "date": "2018-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Deel herstelkosten van schade als gevolg van doorboren waterleiding afgewezen vanwege onvoldoende onderbouwing.",
+   "source": "civiel",
+   "first_seen": "2018-08-08T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof 's-Hertogenbosch: Verwijzingszaak na arrest Hoge Raad van 8 juli 2016 (ECLI:NL:HR:2016:1454). Aansprakelijkheid gemeente voor overschrijding beslistermijn op… (ECLI:NL:GHSHE:2018:2764)",
@@ -19263,6 +20264,28 @@
    "first_seen": "2018-06-14T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "LIANDER"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking?… (ECLI:NL:GHAMS:2018:1251)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:1251",
+   "date": "2018-04-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking? Ongevraagde levering? Art. 7:7.2 BW.",
+   "source": "civiel",
+   "first_seen": "2018-04-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking?… (ECLI:NL:GHAMS:2018:1252)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2018:1252",
+   "date": "2018-04-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Is consument gehouden facturen wegens drinkwaterverbruik te voldoen? Overeenkomst tot waterlevering? Ongerechtvaardigde verrijking? Ongevraagde levering? Art. 7:7.2 BW.",
+   "source": "civiel",
+   "first_seen": "2018-04-16T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Limburg: Vordering ter incasso van twee energierekeningen tegen de juiste persoon ingesteld ? Lichtvaardig en onzorgvuldig (buiten)processueel… (ECLI:NL:RBLIM:2018:3092)",
@@ -19483,6 +20506,17 @@
    "first_seen": "2018-01-26T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "netcode elektriciteit"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Op zichzelf heeft Evides de wettelijke bevoegdheid om de door haar gehanteerde voorwaarden te wijzigen. In concreto worden de gewijzigde… (ECLI:NL:RBROT:2018:534)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2018:534",
+   "date": "2018-01-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Op zichzelf heeft Evides de wettelijke bevoegdheid om de door haar gehanteerde voorwaarden te wijzigen. In concreto worden de gewijzigde Tarievenvoorwaarden als discriminerend voor (grotere) recreatiebedrijven beoordeeld.",
+   "source": "civiel",
+   "first_seen": "2018-01-25T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Gaswinning in Groningen. Abstracte schadebegroting. In deze procedure staat de vraag centraal of particuliere woningeigenaren en… (ECLI:NL:GHARL:2018:618)",
@@ -19716,6 +20750,17 @@
    "toelichting": "warmteregeling"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Incident ex art. 843a Rv. In essentie komt het standpunt van appellante erop neer dat zij belang heeft bij inzage in dan wel afgifte van de… (ECLI:NL:GHARL:2017:10443)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:10443",
+   "date": "2017-11-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Incident ex art. 843a Rv. In essentie komt het standpunt van appellante erop neer dat zij belang heeft bij inzage in dan wel afgifte van de gehele projectadministratie, omdat dit relevant zou zijn voor het (verder) concretiseren van haar schadevergoedingsvorderingen. Appellante heeft haar vorderingen in eerste aanleg in een akte van twintig pagina's met acht - soms lijvige - producties reeds gedet",
+   "source": "civiel",
+   "first_seen": "2017-11-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Eiseres beroept zich op non conformiteit van aan haar geleverde RM6 installaties omdat de voor levering aangegeven verwachte levensduur… (ECLI:NL:RBNHO:2017:9774)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2017:9774",
    "date": "2017-11-22T00:00:00+00:00",
@@ -19901,6 +20946,17 @@
    "first_seen": "2017-09-20T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "biogas"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Schadestaatprocedure (ECLI:NL:GHARL:2017:8292)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2017:8292",
+   "date": "2017-09-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadestaatprocedure.",
+   "source": "civiel",
+   "first_seen": "2017-09-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Opzegbaarheid overeenkomst? Instellen publiekrechtelijk regime voor de aanleg en verlegging van kabels en leidingen; heffing… (ECLI:NL:GHARL:2017:8029)",
@@ -20473,6 +21529,17 @@
    "first_seen": "2017-03-28T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Energy Sales B.V."
+  },
+  {
+   "title": "Rechtbank Amsterdam: Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst,… (ECLI:NL:RBAMS:2017:2067)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2017:2067",
+   "date": "2017-03-27T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen overeenkomst nu geen sprake is van aanbod en aanvaarding, enkele verbruik van water niet voldoende voor tot stand komen overeenkomst, afsluiting van wateraansluiting afgewezen, nu consument wel overeenkomst wil aangaan met Waternet.",
+   "source": "civiel",
+   "first_seen": "2017-03-31T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Den Haag: Merkenrecht;:oppositie. geen verwarringsgevaar, nu de elementen van de merken \"Nederlandse\" en \"Maatschappij\" niet als herkomstaanduiding… (ECLI:NL:GHDHA:2017:3096)",
@@ -21190,6 +22257,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Overijssel: 2:8 BW, belangenverstrengeling, AVA (ECLI:NL:RBOVE:2016:2558)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2016:2558",
+   "date": "2016-07-07T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "2:8 BW, belangenverstrengeling, AVA",
+   "source": "civiel",
+   "first_seen": "2016-07-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Rotterdam: Energieleverancier mag niet zonder meer afrekenen op basis van geschatte meterstanden indien particuliere afnemer verzuimt standen door te… (ECLI:NL:RBROT:2016:4739)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2016:4739",
    "date": "2016-07-01T00:00:00+00:00",
@@ -21355,6 +22433,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Den Haag: WWZ-zaak. Rechtskeuzebeding. Tweemaal gegeven ontslag op staande voet vernietigd. De eerste o.g.v. onvoldoende specifiek omschreven grond.… (ECLI:NL:RBDHA:2016:5102)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2016:5102",
+   "date": "2016-05-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "WWZ-zaak. Rechtskeuzebeding. Tweemaal gegeven ontslag op staande voet vernietigd. De eerste o.g.v. onvoldoende specifiek omschreven grond. De tweede o.g.v. het feit dat deze los van het eerste ontslag onvoldoende grond oplevert. Voorwaardelijke ontbinding",
+   "source": "civiel",
+   "first_seen": "2016-05-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: Contradictoir. Opzegging duurovereenkomst mbt gasleidingen. Door Gemeenten genoemde redenen voldoende zwaarwegend om opzegging te… (ECLI:NL:RBOBR:2016:2348)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2016:2348",
    "date": "2016-05-04T00:00:00+00:00",
@@ -21364,6 +22453,17 @@
    "first_seen": "2016-05-10T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Opzegging duurovereenkomst door gemeente in verband met mogelijkheid precarioheffing. Geen zwaarwegende grond vereist. Redelijke… (ECLI:NL:RBMNE:2016:2501)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2016:2501",
+   "date": "2016-05-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opzegging duurovereenkomst door gemeente in verband met mogelijkheid precarioheffing. Geen zwaarwegende grond vereist. Redelijke opzegtermijn. Geen verplichting tot aanbieden vergoeding.",
+   "source": "civiel",
+   "first_seen": "2016-05-02T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Gerechtshof Amsterdam: Belemmeringenwet Privaatrecht. Beschikking Minster in stand gelaten (ECLI:NL:GHAMS:2016:1624)",
@@ -21463,6 +22563,17 @@
    "first_seen": "2016-03-29T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Overeenkomst tot levering van water niet vast komen te staan. Ongevraagde levering doet geen betalingsverplichting voor de gebruiker van… (ECLI:NL:RBAMS:2016:2118)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:2118",
+   "date": "2016-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst tot levering van water niet vast komen te staan. Ongevraagde levering doet geen betalingsverplichting voor de gebruiker van water ontstaan. Artikel 7:7 lid 2 BW.",
+   "source": "civiel",
+   "first_seen": "2016-04-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Rechtbank Rotterdam: Geschil over transformatorinstallatie die hele woonwijk blijkt te bedienen in te slopen pand. Recht van opstal? Bewijsopdracht (ECLI:NL:RBROT:2016:2463)",
@@ -21872,6 +22983,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Gelderland: Tussen de gemeente en de rechtsvoorganger van Vitens is in 1959 een overeenkomst gesloten voor onbepaalde tijd inzake de aanleg en… (ECLI:NL:RBGEL:2015:6155)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2015:6155",
+   "date": "2015-09-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Tussen de gemeente en de rechtsvoorganger van Vitens is in 1959 een overeenkomst gesloten voor onbepaalde tijd inzake de aanleg en exploitatie van een waterleidingnet door bedoelde rechtsvoorganger. Overeengekomen is dat voor het hebben van leidingen in de grond van de gemeente geen precariorechten behoefden te worden betaald. De gemeente zegt deze overeenkomst in 2014 op, waarmee voor de gemeente",
+   "source": "civiel",
+   "first_seen": "2015-10-01T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Noord-Holland: Energieleverancier vordert betaling van geleverde energie. De afnemer is een grootverbruiker, die voor het opnemen van de meterstanden een… (ECLI:NL:RBNHO:2015:10002)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2015:10002",
    "date": "2015-09-16T00:00:00+00:00",
@@ -22026,6 +23148,17 @@
    "toelichting": "warmteregeling"
   },
   {
+   "title": "Gerechtshof Den Haag: Leverantie van drinkwater. Betaling. Lekkage in de drinkwaterinstallatie. Uitleg algemene voorwaarden ten aanzien van het begrip… (ECLI:NL:GHDHA:2015:1977)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1977",
+   "date": "2015-06-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Leverantie van drinkwater. Betaling. Lekkage in de drinkwaterinstallatie. Uitleg algemene voorwaarden ten aanzien van het begrip binnenleiding.",
+   "source": "civiel",
+   "first_seen": "2015-07-13T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Hoge Raad: Europees recht. Verdere afdoening na HR 24 feb. 2012 (na conclusie A-G Keus) en HvJ EU 22 oktober 2013, NJ 2014/21. Is groepsverbod in art.… (ECLI:NL:HR:2015:1727)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2015:1727",
    "date": "2015-06-26T00:00:00+00:00",
@@ -22070,6 +23203,28 @@
    "toelichting": "elektriciteitswet, tarievencode"
   },
   {
+   "title": "Rechtbank Den Haag: The Hague District Court has ruled today that the State must take more action to reduce the greenhouse gas emissions in the Netherlands.… (ECLI:NL:RBDHA:2015:7196)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2015:7196",
+   "date": "2015-06-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "The Hague District Court has ruled today that the State must take more action to reduce the greenhouse gas emissions in the Netherlands. The State also has to ensure that the Dutch emissions in the year 2020 will be at least 25% lower than those in 1990. The Urgenda Foundation had requested the court for a ruling. Current policy below the norm The parties agree that the severity and scope of the c",
+   "source": "civiel",
+   "first_seen": "2015-06-24T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
+   "title": "Rechtbank Den Haag: De rechtbank in Den Haag heeft vandaag beslist dat de Staat meer moet doen om de uitstoot van broeikasgassen in Nederland te verminderen.… (ECLI:NL:RBDHA:2015:7145)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2015:7145",
+   "date": "2015-06-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "De rechtbank in Den Haag heeft vandaag beslist dat de Staat meer moet doen om de uitstoot van broeikasgassen in Nederland te verminderen. De Staat moet ervoor zorgen dat de uitstoot in Nederland in 2020 ten minste 25% lager is dan in 1990. De stichting Urgenda had de rechtbank om een uitspraak verzocht. Huidig beleid onder de norm Partijen zijn het erover eens dat de ernst en omvang van het klimaa",
+   "source": "civiel",
+   "first_seen": "2015-06-23T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Gerechtshof Amsterdam: vernietiging wegens dwaling van (onder)huurovereenkomst, voor zover betrekking hebbend op de doorberekening van - op door (de… (ECLI:NL:GHAMS:2015:2540)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2015:2540",
    "date": "2015-06-23T00:00:00+00:00",
@@ -22090,6 +23245,17 @@
    "first_seen": "2015-06-24T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Enexis"
+  },
+  {
+   "title": "Gerechtshof 's-Hertogenbosch: verjaring op grond van art. 7:23 lid 2 BW, verjaarde vordering kan wel verrekend worden (ECLI:NL:GHSHE:2015:2284)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2015:2284",
+   "date": "2015-06-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verjaring op grond van art. 7:23 lid 2 BW, verjaarde vordering kan wel verrekend worden",
+   "source": "civiel",
+   "first_seen": "2015-06-23T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
   },
   {
    "title": "Rechtbank Amsterdam: Verzerkeringsrecht. Beurspolis. Geschil over schade door kruip en een losgeraakt onderdeel in warmtekrachtcentrales. De rechtbank stelt… (ECLI:NL:RBAMS:2015:3700)",
@@ -22211,6 +23377,17 @@
    "first_seen": "2015-06-12T00:00:00+00:00",
    "grond": "tekst",
    "toelichting": "warmtelevering (5x)"
+  },
+  {
+   "title": "Gerechtshof Den Haag: CAR-verzekering; uitleg uitsluitingsclausule (ECLI:NL:GHDHA:2015:1205)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2015:1205",
+   "date": "2015-05-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "CAR-verzekering; uitleg uitsluitingsclausule.",
+   "source": "civiel",
+   "first_seen": "2015-05-19T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Rotterdam: afsluiten gas en/of warmtemeters, Warmteregeling (ECLI:NL:RBROT:2015:3655)",
@@ -22950,6 +24127,17 @@
    "toelichting": "ESSENT"
   },
   {
+   "title": "Rechtbank Den Haag: Schadeclaim voor niet uitkomen verwachtingen energielabel-markt afgewezen De Staat hoeft geen geld uit te keren aan ondernemingen die… (ECLI:NL:RBDHA:2014:5878)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2014:5878",
+   "date": "2014-05-14T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Schadeclaim voor niet uitkomen verwachtingen energielabel-markt afgewezen De Staat hoeft geen geld uit te keren aan ondernemingen die financiële schade zouden hebben geleden omdat de markt voor energielabels zich onvoldoende heeft ontwikkeld. Ook kan Nederland niet door deze bedrijven worden gedwongen om de Europese richtlijn voor energiebesparing voor gebouwen na te komen. De rechtbank Den Haag h",
+   "source": "civiel",
+   "first_seen": "2014-05-14T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof 's-Hertogenbosch: Incasso door energie-leverancier. Na verweer door afnemer wijst kantonrechter de vordering wegens onvoldoende onderbouwing af, zonder een… (ECLI:NL:GHSHE:2014:1356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2014:1356",
    "date": "2014-05-13T00:00:00+00:00",
@@ -23465,6 +24653,17 @@
    "first_seen": "2013-07-17T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Essent"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Kort geding. AnsaldoBreda vordert in kort geding dat de voorzieningenrechter onafhankelijke deskundigen benoemt om te na te gaan of de Fyra… (ECLI:NL:RBMNE:2013:2640)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2013:2640",
+   "date": "2013-07-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. AnsaldoBreda vordert in kort geding dat de voorzieningenrechter onafhankelijke deskundigen benoemt om te na te gaan of de Fyra treinen gebreken vertonen en zo ja hoe die verholpen kunnen worden. Deze vordering wordt afgewezen omdat de grondslag daarvoor ontbreekt. De Overeenkomsten die tussen AnsaldoBreda en NMBS en NS FSC zijn aangegegaan bieden daarvoor geen grondslag en ook de aanv",
+   "source": "civiel",
+   "first_seen": "2013-07-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
   },
   {
    "title": "Rechtbank Noord-Holland: Foutieve meterstand komt niet voor rekening en risico van gedaagde. Nu niet vastgesteld kan worden hoeveel gas is geleverd, dient de… (ECLI:NL:RBNHO:2013:4863)",
@@ -24006,6 +25205,17 @@
    "toelichting": "aardbevingsschade"
   },
   {
+   "title": "Rechtbank Almelo: Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De… (ECLI:NL:RBALM:2012:BY2268)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALM:2012:BY2268",
+   "date": "2012-10-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Waterleverancier vordert gemachtigd te worden bij een kleinverbruiker water af te kunnen sluiten wegens wanbetaling door deze verbuiker. De vordering wordt afgewezen omdat de leverancier niet heeft gesteld dat is voldaan aan de Regeling afsluitbeleid voor kleinverbruikers van drinkwater.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Alkmaar: Overeenkomst tot stand gekomen door aanvaarding aanbod (ECLI:NL:RBALK:2012:BY5735)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALK:2012:BY5735",
    "date": "2012-10-15T00:00:00+00:00",
@@ -24158,6 +25368,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "energieleverancier, energielevering"
+  },
+  {
+   "title": "Rechtbank Utrecht: Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering… (ECLI:NL:RBUTR:2012:BY2921)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBUTR:2012:BY2921",
+   "date": "2012-07-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Afsluiting drinkwatervoorziening voor de duur van twee jaren onder de gegeven omstandigheden onrechtmatig. Volgt afwijzing vordering drinkwaterleverancier in conventie en toewijzing van reconventionele vordering tot herstel drinkwatertoevoer en verklaring",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
   },
   {
    "title": "Hoge Raad: Onrechtmatige daad. Schade aan pand door gasexplosie. Onderzoek naar oorzaak. Waardering deskundigenrapporten. Passeren bewijsaanbod (ECLI:NL:HR:2012:BW3265)",
@@ -24389,6 +25610,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Verzekeringssrecht. CARpolis. Dekkingswijziging. Breuk in gascompressorinstallaties. Torsietrillingsvermoeiing (ECLI:NL:RBROT:2012:BW4447)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2012:BW4447",
+   "date": "2012-04-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzekeringssrecht. CARpolis. Dekkingswijziging. Breuk in gascompressorinstallaties. Torsietrillingsvermoeiing.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Arnhem: Aanbestedingszaak. De vraag die thans voor ligt is of TenneT al dan niet terecht heeft geconcludeerd dat Mikronika op basis van de door… (ECLI:NL:RBARN:2012:BW5490)",
@@ -25205,6 +26437,17 @@
    "toelichting": "levering van gas"
   },
   {
+   "title": "Rechtbank Arnhem: Conclusie luidt dat er geen sprake is geweest van een behoorlijke aanbestedingsprocedure in overeenstemming met de kernbeginselen van het… (ECLI:NL:RBARN:2011:BR4958)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBARN:2011:BR4958",
+   "date": "2011-07-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Conclusie luidt dat er geen sprake is geweest van een behoorlijke aanbestedingsprocedure in overeenstemming met de kernbeginselen van het aanbestedingsrecht zoals die volgen uit artikel 2 Bao. De voorzieningenrechter verbiedt De HAN de onderhavige opdracht te gunnen en gebiedt de HAN deze opdracht opnieuw aan te besteden met inachtneming van de overwegingen in dit vonnis, één en ander voor zover d",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Rechtbank Almelo: wie is contractspartij: energielevering; niet gebleken dat Electrabel de rechtsopvolger is van Cogas (ECLI:NL:RBALM:2011:BR3107)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBALM:2011:BR3107",
    "date": "2011-07-13T00:00:00+00:00",
@@ -25225,6 +26468,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Nederlandse Energie Maatschappij"
+  },
+  {
+   "title": "Rechtbank 's-Hertogenbosch: Met het oog op een vlot verloop van de aanbesteding en het zoveel mogelijk voorkomen van (verdere) vertragingen in de uitvoering van… (ECLI:NL:RBSHE:2011:BR1264)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2011:BR1264",
+   "date": "2011-07-12T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Met het oog op een vlot verloop van de aanbesteding en het zoveel mogelijk voorkomen van (verdere) vertragingen in de uitvoering van overheidsopdrachten is het nodig dat er snel en doeltreffend wordt geprocedeerd over de vraag of een gunningsbesluit rechtsgeldig is. Dat brengt met zich dat indien binnen de daarvoor geldende korte termijn door een inschrijver een kort geding tegen een gunningsbesli",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
   },
   {
    "title": "Rechtbank Amsterdam: Kort geding. Inzake de herontwikkeling van het windmolenpark te Téra Kora, Curaçao. Eisers stellen dat een onderhandelingstraject tussen… (ECLI:NL:RBAMS:2011:4311)",
@@ -25357,6 +26611,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Gerechtshof Leeuwarden: Aansprakelijkheid gemeente voor uitlating havenmeester? Hof oordeelt dat appellant niet zonder meer af mocht gaan op deze mededeling… (ECLI:NL:GHLEE:2011:BQ5760)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2011:BQ5760",
+   "date": "2011-05-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aansprakelijkheid gemeente voor uitlating havenmeester? Hof oordeelt dat appellant niet zonder meer af mocht gaan op deze mededeling terwijl voorts niet is komen vast te staan dat de beweerderlijke schade in causaal verband staat tot de mededeling van de havenmeester.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Alkmaar: Naar het oordeel van de kantonrechter bestaat er in deze zaak gerede twijfel over de juistheid van de meetinrichting en/of de meetgegevens… (ECLI:NL:RBALK:2011:BU6773)",
@@ -25722,6 +26987,17 @@
    "toelichting": "energieleverancier, levering van gas, oxxio"
   },
   {
+   "title": "Rechtbank 's-Hertogenbosch: Aanbesteding van verwerking van groenafval en GFT door vijf gemeenten. De inschrijving van de partij aan wie voorlopig is gegund wordt… (ECLI:NL:RBSHE:2011:BP2974)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSHE:2011:BP2974",
+   "date": "2011-02-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding van verwerking van groenafval en GFT door vijf gemeenten. De inschrijving van de partij aan wie voorlopig is gegund wordt ongeldig geacht omdat inschrijving niet strookt met het bestek. De opdracht behoort alsnog aan de tweede inschrijver, die wel een geldige inschrijving heeft gedaan, worden gegund. Voorstel van de gemeenten, gedaan ter zitting, om tot heraanbesteding in te gaan word",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
    "title": "Rechtbank Maastricht: Nieuw verweer bij conclusie van dupliek als hoofdregel dat bij conclusie van antwoord aangevoerd had kunnen worden wordt voorbijgegaan.… (ECLI:NL:RBMAA:2011:BP3258)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2011:BP3258",
    "date": "2011-02-02T00:00:00+00:00",
@@ -26074,6 +27350,17 @@
    "toelichting": "energielevering"
   },
   {
+   "title": "Rechtbank 's-Gravenhage: Vordering uitkering verzekeringspenningen na brand wordt toegewezen. De verzekeraar weigert uitkering. Zij heeft o.b.v. van het technisch… (ECLI:NL:RBSGR:2010:BN9393)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBSGR:2010:BN9393",
+   "date": "2010-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering uitkering verzekeringspenningen na brand wordt toegewezen. De verzekeraar weigert uitkering. Zij heeft o.b.v. van het technisch en tactisch rapportage van de door haar ingeschakelde expert aangenomen dat er sprake is geweest van merkelijke schuld aan de zijde van de verzekerde. Uit het technisch onderzoek uitgevoerd door de (gerenommeerde) expert ingeschakeld door de verzekerde volgt dat",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "CCS"
+  },
+  {
    "title": "Rechtbank Rotterdam: Verzekeringszaak. CAR-verzekering. Verzekerd werk. Dekking? (ECLI:NL:RBROT:2010:BO8129)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2010:BO8129",
    "date": "2010-09-01T00:00:00+00:00",
@@ -26316,6 +27603,17 @@
    "toelichting": "ENECO"
   },
   {
+   "title": "Gerechtshof Leeuwarden: Verbintenissenrecht. Terugbetaling subsidies voor Energie Prestatie Adviezen (ECLI:NL:GHLEE:2010:BN0750)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHLEE:2010:BN0750",
+   "date": "2010-05-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verbintenissenrecht. Terugbetaling subsidies voor Energie Prestatie Adviezen.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "samenvatting",
+   "toelichting": "subsidie"
+  },
+  {
    "title": "Gerechtshof Arnhem: Overschrijding gecontracteerde transportvermogen. - Is verzoek om gedurende een nader aangegeven periode te kunnen beschikken over extra… (ECLI:NL:GHARN:2010:BM4497)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARN:2010:BM4497",
    "date": "2010-05-04T00:00:00+00:00",
@@ -26547,6 +27845,17 @@
    "toelichting": "essent, rwe"
   },
   {
+   "title": "Gerechtshof 's-Hertogenbosch: Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water (ECLI:NL:GHSHE:2010:BL6583)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSHE:2010:BL6583",
+   "date": "2010-03-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Bevoegdheid waterleidingbedrijf tot opschorting levering en afsluiting. Recht op toegang tot water.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
    "title": "Rechtbank Maastricht: Gebrekkig procederen door eisende partij staat, ondanks evenzeer gebrekkig verweer, aan toewijzing vordering in de weg (ECLI:NL:RBMAA:2010:BL7687)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMAA:2010:BL7687",
    "date": "2010-02-24T00:00:00+00:00",
@@ -26666,6 +27975,17 @@
    "first_seen": "2013-04-05T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "Main Energie"
+  },
+  {
+   "title": "Gerechtshof 's-Gravenhage: Beroep tegen weigering merkinschrijving door BBIE op absolute gronden afgewezen; gedeponeerde teken THE POWER PIONEERS heeft geen… (ECLI:NL:GHSGR:2010:BL1934)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHSGR:2010:BL1934",
+   "date": "2010-01-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Beroep tegen weigering merkinschrijving door BBIE op absolute gronden afgewezen; gedeponeerde teken THE POWER PIONEERS heeft geen onderscheidend vermogen omdat het beschrijvend is; zal bovendien worden opgevat als algemene aanprijzing of verkoopbevorderend.",
+   "source": "civiel",
+   "first_seen": "2013-04-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "gasopslag"
   },
   {
    "title": "Rechtbank Leeuwarden: Bouw van afvaloven te Harlingen. Vordering van stichting Afvaloven Nee en omwonenden tot het opleggen van een bouwstop afgewezen (ECLI:NL:RBLEE:2010:BL0396)",
