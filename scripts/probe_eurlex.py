@@ -15,3 +15,4 @@ for i in items[:25]:
 print("== willekeurig ouder:")
 for i in items[60::25]:
     print(f"   {i['date'][:10]} {i['title'][:150]}")
+# run
