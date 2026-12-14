@@ -308,10 +308,10 @@ def hvj_judgments(feed):
         time.sleep(3)
     if len(failed) == len(HVJ_BRANCHES):
         raise TimeoutError("alle zoekvragen mislukt: " + ", ".join(failed))
-    rows = sorted(by_celex.values(), key=lambda r: r["date"]["value"], reverse=True)[:limit]
-    print(f"    Hof van Justitie: {len(rows)} arresten; gevonden via onderwerp {why['onderwerp']}, "
+    items = sorted((hvj_item(r) for r in by_celex.values()), key=lambda i: i["date"], reverse=True)[:limit]
+    print(f"    Hof van Justitie: {len(items)} arresten; gevonden via onderwerp {why['onderwerp']}, "
           f"verwijzing {why['verwijzing']}, titel {why['titel']}" + (f"; mislukt: {', '.join(failed)}" if failed else ""))
-    return [hvj_item(r) for r in rows]
+    return items
 
 
 def hvj_item(row):
@@ -326,10 +326,16 @@ def hvj_item(row):
     if len(parties) > 140:
         parties = parties[:140].rsplit(" ", 1)[0] + "…"
     rest = [p for p in parts[:1] + parts[2:] if not re.match(r"(Zaak|Zaken|Gevoegde zaken|Case|Joined cases)\b", p)]
+    # De uitspraakdatum staat in de titel ("Arrest van het Hof (Eerste kamer) van 15 december 2022"). De datum uit de
+    # databank is niet altijd betrouwbaar: de zoekvraag op titel gaf in december 2026 soms de datum van vandaag of 2030.
+    date = row["date"]["value"][:10]
+    m = re.search(r"\b(?:van|of) (\d{1,2}) ([a-z]+) (\d{4})", parts[0] if parts else "", re.I)
+    if m and m[2].lower() in MONTHS:
+        date = f"{int(m[3]):04d}-{MONTHS[m[2].lower()]:02d}-{int(m[1]):02d}"
     return {
         "title": f"{parties} ({case})",
         "url": f"https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:{celex}",
-        "date": f"{row['date']['value'][:10]}T00:00:00+00:00",
+        "date": f"{date}T00:00:00+00:00",
         "summary": " ".join(rest)[:600],
     }
 
