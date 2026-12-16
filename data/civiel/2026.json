@@ -15,6 +15,28 @@
  "mislukt": [],
  "items": [
   {
+   "title": "Rechtbank Rotterdam: Gebreken in dakbedekking met geïntegreerde solarbanen. De rechtbank beslist dat eisers voldoende hebben bewezen dat de schade aan de… (ECLI:NL:RBROT:2026:17534)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:17534",
+   "date": "2026-12-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Gebreken in dakbedekking met geïntegreerde solarbanen. De rechtbank beslist dat eisers voldoende hebben bewezen dat de schade aan de zonnecellen is veroorzaakt door een productie- of materiaalfout en dat gedaagde daarvoor aansprakelijk is. Ook stelt de rechtbank vast dat gedaagde het onderhoudscontract niet is nagekomen door de solarbanen niet jaarlijks te inspecteren. Benoeming deskundige die de ",
+   "source": "civiel",
+   "first_seen": "2026-12-16T00:53:21+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "SDE"
+  },
+  {
+   "title": "Gerechtshof Den Haag: ENGIE vordert onder meer verklaringen voor recht dat de Staat en de Ontvanger in strijd met het Unierecht hebben gehandeld door een verzoek… (ECLI:NL:GHDHA:2026:3386)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2026:3386",
+   "date": "2026-12-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "ENGIE vordert onder meer verklaringen voor recht dat de Staat en de Ontvanger in strijd met het Unierecht hebben gehandeld door een verzoek om ambtshalve vermindering van kolenbelasting af te wijzen en de kolenbelasting niet terug te betalen. Het verzoek was gedaan nadat de fiscale rechter tot in hoogste instantie bezwaren tegen de heffing van de belasting had verworpen. Verder vordert ENGIE terug",
+   "source": "civiel",
+   "first_seen": "2026-12-16T00:53:21+00:00",
+   "grond": "samenvatting",
+   "toelichting": "engie"
+  },
+  {
    "title": "Hoge Raad: Beding over aanpassing tarieven in energieleveringsovereenkomst met variabel tarief. Richtlijn 93/13/EEG betreffende oneerlijke bedingen in… (ECLI:NL:HR:2026:2059)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2026:2059",
    "date": "2026-12-04T00:00:00+00:00",
@@ -90,6 +112,17 @@
    "first_seen": "2026-12-01T23:23:26+00:00",
    "grond": "samenvatting",
    "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Koop-/aannemingsovereenkomst en meerwerkovereenkomsten in verband met bouw nieuwbouwwoning. Geschil over de uitleg van de gesloten… (ECLI:NL:GHAMS:2026:3249)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3249",
+   "date": "2026-11-24T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Koop-/aannemingsovereenkomst en meerwerkovereenkomsten in verband met bouw nieuwbouwwoning. Geschil over de uitleg van de gesloten overeenkomsten, met tekeningen, en over hoe de woning (af)gebouwd moet worden. Volgens opdrachtgevers zijn er ontwerpfouten gemaakt, is aannemer tekortgeschoten in de nakoming van de overeenkomsten en heeft deze onrechtmatig gehandeld. De rechtbank heeft de hierop geba",
+   "source": "civiel",
+   "first_seen": "2026-12-16T00:53:21+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, gaswet"
   },
   {
    "title": "Rechtbank Overijssel: Enexis vordert betaling van een factuur vermeerderd met rente en buitengerechtelijke incassokosten. Gedaagden beroepen zich op het… (ECLI:NL:RBOVE:2026:7120)",
