@@ -1271,6 +1271,17 @@
    "toelichting": "ENERGIE B.V."
   },
   {
+   "title": "Rechtbank Gelderland: Verzoek tot ontruiming huurwoning in verband met werkzaamheden. Verkorte beveltermijn op grond van artikel 555 Rv jo. 502 en 503 Rv (ECLI:NL:RBGEL:2025:5080)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:5080",
+   "date": "2025-06-26T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoek tot ontruiming huurwoning in verband met werkzaamheden. Verkorte beveltermijn op grond van artikel 555 Rv jo. 502 en 503 Rv.",
+   "source": "civiel",
+   "first_seen": "2025-06-30T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Overijssel: Eneco vordert dat gedaagde zal worden veroordeeld om de eindafrekening te betalen. Gedaagde is het niet eens met de vordering, omdat de… (ECLI:NL:RBOVE:2025:4137)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2025:4137",
    "date": "2025-06-24T00:00:00+00:00",
@@ -1346,6 +1357,17 @@
    "first_seen": "2025-09-15T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "terugleverkosten, terugleververgoeding"
+  },
+  {
+   "title": "Rechtbank Gelderland: Voorlopige voorziening; verkorte dagvaardingstermijn verleend. Vordering verhuurder tot gelegenheid geven voor de uitvoering van… (ECLI:NL:RBGEL:2025:5142)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2025:5142",
+   "date": "2025-06-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Voorlopige voorziening; verkorte dagvaardingstermijn verleend. Vordering verhuurder tot gelegenheid geven voor de uitvoering van werkzaamheden aan woningen in wooncomplex. Met tijdelijke en gedeeltelijke ontruiming indien huurder daar niet vrijwillig aan voldoet. Redelijk voorstel ex art. 7:220 lid 3 BW. Huurder heeft niet binnen 8 weken na schriftelijke kennisgeving een vordering ingesteld m.b.t.",
+   "source": "civiel",
+   "first_seen": "2025-07-01T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof 's-Hertogenbosch: Beeldbuizenkartel. Geen verjaring naar Braziliaans recht. Voor verwijzing naar de schadestaatprocedure volstaat dat de mogelijkheid dat… (ECLI:NL:GHSHE:2025:1637)",
@@ -2684,7 +2706,8 @@
   "2025-02",
   "2025-03",
   "2025-04",
-  "2025-05"
+  "2025-05",
+  "2025-06"
  ],
  "herzocht_selectie": "2026-12-18"
 }
