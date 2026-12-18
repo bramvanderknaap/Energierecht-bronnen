@@ -952,6 +952,17 @@
    "toelichting": "energiecontract (15x), levering van energie (3x), energieleverancier (2x)"
   },
   {
+   "title": "Rechtbank Rotterdam: Kort geding. Huur. Dringende werkzaamheden en renovatiewerkzaamheden. Gedaagde laat aannemer niet toe tot de woning. Verhuurder wil zo… (ECLI:NL:RBROT:2025:11487)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2025:11487",
+   "date": "2025-08-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Huur. Dringende werkzaamheden en renovatiewerkzaamheden. Gedaagde laat aannemer niet toe tot de woning. Verhuurder wil zo spoedig mogelijk toegang tot de woning om werkzaamheden te verrichten. Eis toegewezen. Verstek. Gedaagde niet verschenen.",
+   "source": "civiel",
+   "first_seen": "2025-10-01T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Tussenvonnis na mondelinge behandeling. Vordering betaling factuur energielevering. Vast- of variabel tarief overeengekomen? Gedaagde heeft… (ECLI:NL:RBAMS:2025:6295)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:6295",
    "date": "2025-08-14T00:00:00+00:00",
@@ -2708,7 +2719,8 @@
   "2025-04",
   "2025-05",
   "2025-06",
-  "2025-07"
+  "2025-07",
+  "2025-08"
  ],
  "herzocht_selectie": "2026-12-18"
 }
