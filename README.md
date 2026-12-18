@@ -7,7 +7,7 @@ ACM, ACER, de Europese Commissie (DG Energie), CEER, de Rijksoverheid, uitsprake
 
 - `sources.json` – de lijst met bronnen, hun nieuwsfeeds en vaste links. Een bron toevoegen of aanpassen doe je hier.
 - `scripts/fetch.py` – haalt de nieuwste publicaties op en zet ze in `data/items.json`. Maakt ook de RSS-feed `data/feed.xml`.
-- `.github/workflows/update.yml` – laat GitHub dit script elke ochtend automatisch draaien.
+- `.github/workflows/update.yml` – laat GitHub dit script elke dag automatisch draaien (gepland om 03:17 UTC; GitHub start geplande runs vaak uren later).
 - `index.html`, `style.css`, `app.js` – de website zelf, gepubliceerd via GitHub Pages.
 - `assets/` – het logo, de lettertypen (Bricolage Grotesque en Inter, zelf gehost in `assets/fonts/`) en de foto's (`assets/foto/`, met makers en licenties in `assets/foto/LICENTIES.txt`). De stijl volgt wintervlam.eu.
 
@@ -35,7 +35,7 @@ Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een u
 - de tekst verwijst naar energiewetgeving, zoals de Elektriciteitswet 1998, Gaswet, Energiewet, Mijnbouwwet, Warmtewet, Wet collectieve warmte,
   Wet weerbaarheid kritieke entiteiten, Drinkwaterwet of de netcodes (`LAWS`). Eén vermelding is genoeg. Afkortingen (Wcw, Mbw, E-wet, Ew)
   tellen mee als ze direct na een artikelnummer staan, zoals "art. 2 Wcw" (`ABBREVIATIONS`);
-- de tekst een zoekwoord van Wintervlam noemt: BESS, batterijopslag, CCS, CCUS, CO2-opslag, gasopslag, SDE(++) of maatwerksubsidie
+- de tekst een zoekwoord van Wintervlam noemt: BESS, batterijopslag, CCS, CCUS, CO2-opslag, gasopslag, SDE(++), maatwerksubsidie of warmtenet
   (`SEARCH_TERMS`). Eén vermelding is genoeg; afkortingen tellen alleen in hoofdletters;
 - een energiebedrijf procespartij is, zoals een energieleverancier, netbeheerder of exploitant van een zonne- of windpark (`COMPANIES`);
 - de samenvatting een energiebegrip noemt (ook "subsidie", als het over energie gaat), of de tekst er meerdere keren een noemt (`TERMS`).
@@ -43,13 +43,14 @@ Van elke uitspraak wordt de volledige tekst gelezen (`scripts/civiel.py`). Een u
 Zaken over hennepteelt (`EXCLUDE`) vallen af. De relevante uitspraken staan per jaar in `data/civiel/`, met in `grond` en `toelichting` waarom ze erin staan (welke wet, partij of welk begrip).
 Een energiebedrijf als partij telt alleen als de zaak ook over energie gaat, en niet in schuldsanerings-, arbeids- en familiezaken.
 Huur- en VvE-zaken tellen niet mee op losse energiewoorden in de tekst.
-Elke ochtend controleert de dagelijkse run de civiele uitspraken die sinds de vorige keer zijn gepubliceerd of gewijzigd (met twee dagen overlap),
+Elke dag controleert de dagelijkse run de civiele uitspraken die sinds de vorige keer zijn gepubliceerd of gewijzigd (met twee dagen overlap),
 en daarnaast alle civiele uitspraken met een uitspraakdatum in de laatste 60 dagen. Zo komt ook een uitspraak binnen die later in de zoekfunctie
 van rechtspraak.nl verschijnt. Wat al gecontroleerd is, staat in `data/civiel/gecontroleerd.json` en wordt overgeslagen.
 Mislukt het ophalen van een uitspraak, dan probeert de volgende run het opnieuw (`mislukt` in `data/civiel/stand.json`).
 Wordt de selectie gewijzigd, zet dan `SELECTION` in `scripts/civiel.py` op de datum van de wijziging: de dagelijkse run controleert
 dan alles in zijn zoekvensters opnieuw. Is de selectie ruimer geworden, doorzoek dan ook het archief opnieuw met de workflow
-"Archief civiele uitspraken opbouwen" en modus `herzoek` (maak eerst `herzocht` in de jaarbestanden leeg als die er al staat).
+"Archief civiele uitspraken opbouwen" en modus `herzoek`. Na een nieuwe `SELECTION` begint die vanzelf opnieuw; welke maanden al zijn
+doorzocht, staat in `herzocht` in de jaarbestanden.
 
 Het archief is één keer opgebouwd met de workflow "Archief civiele uitspraken opbouwen". Die kan opnieuw, bijvoorbeeld om verder terug te gaan:
 in GitHub naar **Actions**, links **Archief civiele uitspraken opbouwen**, rechts **Run workflow**, en bij Jaren bijvoorbeeld `[2018, 2017]`.
