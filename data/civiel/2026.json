@@ -15,6 +15,50 @@
  "mislukt": [],
  "items": [
   {
+   "title": "Rechtbank Rotterdam: Elektriciteitswet. Vordering tot schadevergoeding wegens te late aansluiting. De achttien-wekentermijn geldt niet als bovengrens bij… (ECLI:NL:RBROT:2026:17894)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:17894",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Elektriciteitswet. Vordering tot schadevergoeding wegens te late aansluiting. De achttien-wekentermijn geldt niet als bovengrens bij bepalen redelijke termijn; strijd met Handvest. Sprake van overschrijding redelijke termijn. Toerekenbare tekortkoming. Ingebrekestelling. Verzuim. Offerte veel te laat na aanvraagmoment verstrekt. Onrechtmatige daad. De gemaakte aggregaatkosten zijn redelijke kosten",
+   "source": "civiel",
+   "first_seen": "2026-12-17T11:24:27+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, energiewet, netcode elektriciteit"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsing consumentenrecht. WHW. Inschrijving studie universiteit. Instellingscollegegeld. Handelspraktijk van… (ECLI:NL:RBAMS:2026:12159)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12159",
+   "date": "2026-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verstek. Ambtshalve toetsing consumentenrecht. WHW. Inschrijving studie universiteit. Instellingscollegegeld. Handelspraktijk van universiteit valt onder de werkingssfeer van de Richtlijn consumentenrechten en Richtlijn oneerlijke bedingen, zodat ambtshalve moet worden getoetst.",
+   "source": "civiel",
+   "first_seen": "2026-12-16T15:44:58+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsing consumentenrecht. Instellingscollegegeld. Afdeling 2b, Titel 5 van Boek 6 BW is van toepassing, omdat… (ECLI:NL:RBAMS:2026:12158)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12158",
+   "date": "2026-12-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verstek. Ambtshalve toetsing consumentenrecht. Instellingscollegegeld. Afdeling 2b, Titel 5 van Boek 6 BW is van toepassing, omdat universiteit een handelaar is. WHW valt onder de werkingssfeer van Richtlijn consumentenrechten. Uitlaten over naleving van informatieplichten en transparantie van het prijsbeding ingevolge Richtlijn 93/13/EEG",
+   "source": "civiel",
+   "first_seen": "2026-12-16T15:44:58+00:00",
+   "grond": "wet",
+   "toelichting": "drinkwaterwet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Verzoekster heeft verzocht om een voorlopige voorziening (moratorium) te treffen. De rechtbank wijst het verzoek tot en met 4 februari 2027… (ECLI:NL:RBOVE:2026:7665)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2026:7665",
+   "date": "2026-12-10T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Verzoekster heeft verzocht om een voorlopige voorziening (moratorium) te treffen. De rechtbank wijst het verzoek tot en met 4 februari 2027 toe.",
+   "source": "civiel",
+   "first_seen": "2026-12-17T11:24:27+00:00",
+   "grond": "partij",
+   "toelichting": "Vattenfall"
+  },
+  {
    "title": "Rechtbank Rotterdam: Gebreken in dakbedekking met geïntegreerde solarbanen. De rechtbank beslist dat eisers voldoende hebben bewezen dat de schade aan de… (ECLI:NL:RBROT:2026:17534)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:17534",
    "date": "2026-12-09T00:00:00+00:00",
@@ -46,6 +90,17 @@
    "first_seen": "2026-12-05T13:58:04+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Burenzaak. Rechtbank oordeelt dat eigendom strook grond niet op grond van bevrijdende of verkrijgende verjaring is overgegaan. Windmolen op… (ECLI:NL:RBGEL:2026:9176)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2026:9176",
+   "date": "2026-12-02T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Burenzaak. Rechtbank oordeelt dat eigendom strook grond niet op grond van bevrijdende of verkrijgende verjaring is overgegaan. Windmolen op of nabij erfgrens levert onrechtmatige hinder op en moet worden verwijderd. Vorderingen tot verwijdering camera's en snoeien coniferenhaag afgewezen.",
+   "source": "civiel",
+   "first_seen": "2026-12-17T11:24:27+00:00",
+   "grond": "samenvatting",
+   "toelichting": "windmolen"
   },
   {
    "title": "Rechtbank Den Haag: Schade aan leiding van netbeheerder; schadebegroting abstract of concreet; wijze waarop abstracte schadebegroting moet worden onderbouwd;… (ECLI:NL:RBDHA:2026:34971)",
