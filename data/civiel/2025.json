@@ -2580,6 +2580,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Rotterdam: VvE zaak; achterstallige termijnen; achterstallig onderhoud; gedeeltelijke opschorting (ECLI:NL:RBROT:2025:575)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2025:575",
+   "date": "2025-01-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "VvE zaak; achterstallige termijnen; achterstallig onderhoud; gedeeltelijke opschorting",
+   "source": "civiel",
+   "first_seen": "2025-01-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Limburg: Verbintenissenrecht; verbintenis uit andere bron dan od of ovkmst; onrechtvaardige verrijking (ECLI:NL:RBLIM:2025:299)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2025:299",
    "date": "2025-01-15T00:00:00+00:00",
@@ -2658,17 +2669,7 @@
   }
  ],
  "herzocht": [
-  "2025-01",
-  "2025-02",
-  "2025-03",
-  "2025-04",
-  "2025-05",
-  "2025-06",
-  "2025-07",
-  "2025-08",
-  "2025-09",
-  "2025-10",
-  "2025-11",
-  "2025-12"
- ]
+  "2025-01"
+ ],
+ "herzocht_selectie": "2026-12-18"
 }
