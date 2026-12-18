@@ -1612,6 +1612,17 @@
    "toelichting": "warmtenet"
   },
   {
+   "title": "Rechtbank Overijssel: Procalor heeft in het kader van een samenwerking en op grond van een mondelinge overeenkomst warmtepompen, boilers en toebehoren aan DWM… (ECLI:NL:RBOVE:2025:3286)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2025:3286",
+   "date": "2025-05-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Procalor heeft in het kader van een samenwerking en op grond van een mondelinge overeenkomst warmtepompen, boilers en toebehoren aan DWM c.s. geleverd. De facturen van Procalor zijn onbetaald gebleven. Procalor vordert in deze procedure betaling van haar facturen met rente, de buitengerechtelijke incassokosten en veroordeling van DWM c.s. in de proceskosten. DWM c.s. hebben tegenvorderingen ingest",
+   "source": "civiel",
+   "first_seen": "2025-05-22T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Openstaande facturen inzake energielevering moeten worden betaald. Eiser had bij haar dagvaarding rekening moeten houden met een… (ECLI:NL:RBAMS:2025:3356)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2025:3356",
    "date": "2025-05-20T00:00:00+00:00",
@@ -2672,7 +2683,8 @@
   "2025-01",
   "2025-02",
   "2025-03",
-  "2025-04"
+  "2025-04",
+  "2025-05"
  ],
  "herzocht_selectie": "2026-12-18"
 }
