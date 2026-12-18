@@ -422,6 +422,17 @@
    "toelichting": "ENERGIE B.V."
   },
   {
+   "title": "Rechtbank Overijssel: Non conformiteit woning. Gevorderde schade gedeeltelijk toegewezen (ECLI:NL:RBOVE:2026:5895)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2026:5895",
+   "date": "2026-09-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Non conformiteit woning. Gevorderde schade gedeeltelijk toegewezen.",
+   "source": "civiel",
+   "first_seen": "2026-10-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Onbetaalde nota’s energiekosten na beëindiging jaarcontract. Gedaagde vind de kosten onjuist, maar de kantonrechter oordeelt dat de… (ECLI:NL:RBROT:2026:12095)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:12095",
    "date": "2026-09-18T00:00:00+00:00",
@@ -2311,7 +2322,8 @@
   "2026-05",
   "2026-06",
   "2026-07",
-  "2026-08"
+  "2026-08",
+  "2026-09"
  ],
  "herzocht_selectie": "2026-12-18"
 }
