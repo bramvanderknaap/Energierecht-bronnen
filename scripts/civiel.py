@@ -25,7 +25,7 @@ START_YEAR = 2019  # eerste jaar van het archief; verder terug gaat met de workf
 MAX_PER_RUN = 4000  # dagelijkse run: maximaal zoveel uitspraken controleren
 OVERLAP = timedelta(days=2)  # gewijzigde uitspraken: zoveel terugkijken, voor uitspraken die later in de zoekfunctie verschijnen
 SWEEP_DAYS = 60  # en elke dag alle uitspraken van de laatste zoveel dagen (op uitspraakdatum) nalopen
-SELECTION = "2026-12-11"  # datum van de laatste wijziging in de selectie; bij een nieuwe datum wordt alles opnieuw gecontroleerd
+SELECTION = "2026-12-18"  # datum van de laatste wijziging in de selectie; bij een nieuwe datum wordt alles opnieuw gecontroleerd
 
 SEARCH = ("https://data.rechtspraak.nl/uitspraken/zoeken?subject=http://psi.rechtspraak.nl/rechtsgebied%23civielRecht"
           "&type=Uitspraak&return=DOC")
@@ -106,6 +106,7 @@ SEARCH_TERMS = {
     "gasopslag": re.compile(r"\bgasopslag|\bgas storage", re.I),
     "SDE": re.compile(r"\bSDE(?:\+|\b)"),
     "maatwerksubsidie": re.compile(r"\bmaatwerksubsidie", re.I),
+    "warmtenet": re.compile(r"\bwarmtenet", re.I),
 }
 # "Subsidie" telt alleen als de samenvatting ook over energie gaat.
 ENERGY_SUBSIDY = re.compile(r"\b(energie\w*|elektriciteit\w*|aardgas\w*|zonnepane\w*|zonne-energie|windenergie|windpark\w*|"
@@ -221,7 +222,7 @@ def relevance(sig):
     """Geeft (reden, toelichting) als een uitspraak relevant is, anders None.
     - wet: de tekst verwijst naar energiewetgeving;
     - samenvatting: de samenvatting noemt een energiebegrip of energiebedrijf (of subsidie, als het over energie gaat);
-    - zoekwoord: de tekst noemt een zoekwoord van Wintervlam (BESS, CCS, gasopslag, SDE enz.) en noemt ook energie
+    - zoekwoord: de tekst noemt een zoekwoord van Wintervlam (BESS, CCS, gasopslag, SDE, warmtenet enz.) en noemt ook energie
       (zodat "CCS" of "SDE" als afkorting van een bedrijfsnaam niet meetelt);
     - partij: een energiebedrijf is partij en de zaak gaat over energie (de tekst noemt energie vaker dan terloops);
     - tekst: de tekst noemt vijf keer of vaker een kernbegrip, en het is geen huur- of VvE-zaak.
@@ -334,9 +335,12 @@ def archive_year(year, on_month=None):
 def rescan_year(year, on_month=None):
     """Doorzoekt een jaar opnieuw met de huidige selectie en voegt uitspraken toe die er nog niet in staan.
     Nodig als de selectie ruimer is gemaakt; bestaande uitspraken blijven staan. Welke maanden al opnieuw
-    zijn doorzocht, staat in "herzocht" (hervat waar het gebleven was; leegmaken voor een volgende keer)."""
+    zijn doorzocht, staat in "herzocht" (hervat waar het gebleven was). Is de selectie daarna weer gewijzigd
+    (SELECTION), dan begint het opnieuw."""
     data = load_year(year)
-    done = data.setdefault("herzocht", [])
+    if data.get("herzocht_selectie") != SELECTION:
+        data["herzocht"], data["herzocht_selectie"] = [], SELECTION
+    done = data["herzocht"]
     today = date.today()
     for month in range(1, 13):
         key = f"{year}-{month:02d}"

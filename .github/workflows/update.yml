@@ -2,7 +2,7 @@ name: Publicaties bijwerken
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # elke dag om 05:00 UTC
+    - cron: "17 3 * * *"  # elke dag om 03:17 UTC; niet op het hele uur, want dan start GitHub geplande runs het laatst
   workflow_dispatch:       # handmatig starten kan ook
   push:
     branches: [main]
