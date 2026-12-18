@@ -1632,6 +1632,17 @@
    "toelichting": "stimulering duurzame energie"
   },
   {
+   "title": "Gerechtshof Amsterdam: Klacht tegen een notaris. Proces-verbaalakte. Rol notaris bij opmaken proces-verbaalakte. Partijdig handelen notaris. Onzorgvuldig… (ECLI:NL:GHAMS:2026:924)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:924",
+   "date": "2026-03-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Klacht tegen een notaris. Proces-verbaalakte. Rol notaris bij opmaken proces-verbaalakte. Partijdig handelen notaris. Onzorgvuldig handelen. Klacht ongegrond.",
+   "source": "civiel",
+   "first_seen": "2026-04-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Vordering tot betaling van energiekosten zonder contract. De rechtbank wijst de vordering af, omdat gedaagde geen eigenaar is van het pand… (ECLI:NL:RBAMS:2026:3313)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:3313",
    "date": "2026-03-27T00:00:00+00:00",
@@ -2272,7 +2283,8 @@
  ],
  "herzocht": [
   "2026-01",
-  "2026-02"
+  "2026-02",
+  "2026-03"
  ],
  "herzocht_selectie": "2026-12-18"
 }
