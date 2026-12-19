@@ -189,11 +189,11 @@
   {
     "id": "rijksoverheid",
     "name": "Rijksoverheid",
-    "full_name": "Rijksoverheid – ministeries van Klimaat en Groene Groei en van Economische Zaken",
+    "full_name": "Rijksoverheid – ministerie van Economische Zaken en Klimaat",
     "region": "NL",
     "soort": "Beleid",
     "description": "Nieuws en beleid van het kabinet over energie.",
-    "website": "https://www.rijksoverheid.nl/ministeries/ministerie-van-klimaat-en-groene-groei",
+    "website": "https://www.rijksoverheid.nl/ministeries/ministerie-van-economische-zaken-en-klimaat",
     "keywords": [
       "energie",
       "elektriciteit",
@@ -217,12 +217,7 @@
     "feeds": [
       {
         "type": "html",
-        "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-klimaat-en-groene-groei",
-        "include": "^https://www\\.rijksoverheid\\.nl/actueel/nieuws/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+$"
-      },
-      {
-        "type": "html",
-        "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-klimaat-en-groene-groei/nieuws",
+        "url": "https://www.rijksoverheid.nl/actueel/nieuws?filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Economische%20Zaken%20en%20Klimaat&filters%5B0%5D%5Btype%5D=all&filters%5B0%5D%5Bpersistent%5D=false",
         "include": "^https://www\\.rijksoverheid\\.nl/actueel/nieuws/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+$"
       },
       {
@@ -237,10 +232,6 @@
       }
     ],
     "links": [
-      {
-        "title": "Nieuws van het ministerie van Klimaat en Groene Groei",
-        "url": "https://www.rijksoverheid.nl/ministeries/ministerie-van-klimaat-en-groene-groei/nieuws"
-      },
       {
         "title": "Nieuws van het ministerie van EZK",
         "url": "https://www.rijksoverheid.nl/actueel/nieuws?filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Economische%20Zaken%20en%20Klimaat&filters%5B0%5D%5Btype%5D=all"
