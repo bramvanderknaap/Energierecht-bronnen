@@ -974,6 +974,17 @@
    "toelichting": "SDE"
   },
   {
+   "title": "Rechtbank Rotterdam: Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf.… (ECLI:NL:RBROT:2024:8074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2024:8074",
+   "date": "2024-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf. Geoordeeld dat moet worden gekeken naar de strekking en doel van de vaststellingsovereenkomst en dat de omwonende hiermee niet in strijd heeft gehandeld.",
+   "source": "civiel",
+   "first_seen": "2024-08-27T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie (ECLI:NL:GHARL:2024:5162)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:5162",
    "date": "2024-08-13T00:00:00+00:00",
@@ -2609,7 +2620,8 @@
   "2024-04",
   "2024-05",
   "2024-06",
-  "2024-07"
+  "2024-07",
+  "2024-08"
  ],
  "herzocht_selectie": "2026-12-18"
 }
