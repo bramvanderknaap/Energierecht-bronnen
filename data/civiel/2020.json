@@ -1414,6 +1414,17 @@
    "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
   },
   {
+   "title": "Gerechtshof Amsterdam: Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft… (ECLI:NL:GHAMS:2020:225)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:225",
+   "date": "2020-01-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft gemeente gehandeld in strijd met de in de selectiebrochure omschreven selectieprocedure door een eerder genomen gunningsbeslissing alsnog in te trekken?",
+   "source": "civiel",
+   "first_seen": "2020-02-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Geschil over aansluiting van woningen op het elektriciteitsnet. Vordering tot verklaring voor recht en schadevergoeding wegens… (ECLI:NL:RBROT:2020:438)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:438",
    "date": "2020-01-22T00:00:00+00:00",
@@ -1437,17 +1448,7 @@
   }
  ],
  "herzocht": [
-  "2020-01",
-  "2020-02",
-  "2020-03",
-  "2020-04",
-  "2020-05",
-  "2020-06",
-  "2020-07",
-  "2020-08",
-  "2020-09",
-  "2020-10",
-  "2020-11",
-  "2020-12"
- ]
+  "2020-01"
+ ],
+ "herzocht_selectie": "2026-12-18"
 }
