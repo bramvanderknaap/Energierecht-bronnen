@@ -963,6 +963,17 @@
    "toelichting": "gasopslag"
   },
   {
+   "title": "Rechtbank Overijssel: Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening… (ECLI:NL:RBOVE:2022:2167)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:2167",
+   "date": "2022-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening servicekosten te laag heeft vastgesteld. Camelot heeft bij akte diverse produkties en specificaties in het geding gebracht, maar dit voldoet niet. Niet duidelijk wordt hoe de totale energiekosten voor de algemene gedeelten van het gebouw zijn omgeslagen per huurder. ",
+   "source": "civiel",
+   "first_seen": "2022-07-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsen. Gesteld zakelijke overeenkomst vanwege eenmanszaak. Niet kan worden uitgesloten dat gedaagde als consument… (ECLI:NL:RBAMS:2022:4007)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:4007",
    "date": "2022-07-18T00:00:00+00:00",
@@ -1071,6 +1082,17 @@
    "first_seen": "2022-07-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe… (ECLI:NL:RBOVE:2022:1965)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:1965",
+   "date": "2022-07-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe te laten tot de woning van gedaagde. Vordering toegewezen Het is uiteindelijk aan gedaagde zelf of het daadwerkelijk tot een gedeeltelijke gedwongen ontruiming gedurende de duur van de werkzaamheden zal komen. Vordering toegewezen",
+   "source": "civiel",
+   "first_seen": "2022-07-07T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Gelderland: Kort geding. Aansluittermijn E-wet (ECLI:NL:RBGEL:2022:3314)",
@@ -1981,7 +2003,8 @@
   "2022-03",
   "2022-04",
   "2022-05",
-  "2022-06"
+  "2022-06",
+  "2022-07"
  ],
  "herzocht_selectie": "2026-12-18"
 }
