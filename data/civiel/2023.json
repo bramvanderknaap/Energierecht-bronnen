@@ -941,6 +941,17 @@
    "toelichting": "stroomstoring"
   },
   {
+   "title": "Rechtbank Noord-Holland: Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de… (ECLI:NL:RBNHO:2023:7991)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2023:7991",
+   "date": "2023-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de zin van artikel 7:220 BW.",
+   "source": "civiel",
+   "first_seen": "2023-08-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Aardbevingsschade. Stelplicht met betrekking tot schade. Weerlegging van wettelijk bewijsvermoeden. De algemene en specifieke bezwaren… (ECLI:NL:GHARL:2023:6101)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:6101",
    "date": "2023-07-18T00:00:00+00:00",
@@ -2113,7 +2124,8 @@
   "2023-03",
   "2023-04",
   "2023-05",
-  "2023-06"
+  "2023-06",
+  "2023-07"
  ],
  "herzocht_selectie": "2026-12-18"
 }
