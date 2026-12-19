@@ -391,6 +391,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Noord-Holland: kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te… (ECLI:NL:RBNHO:2024:11673)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:11673",
+   "date": "2024-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te verlenen aan werkzaamheden. De vordering wordt toegewezen omdat de huurder heeft ingestemd met de werkzaamheden en daarnaast omdat het om dringende werkzaamheden gaat in verband met het behalen van doelstellingen op het gebied van verduurzaming.",
+   "source": "civiel",
+   "first_seen": "2024-11-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Kort geding. Art. 24 lid 1 Elektriciteitswet; Netcode Elektriciteit. Art. 3:296 BW. Netcongestie en ter beschikking stellen… (ECLI:NL:GHARL:2024:6926)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:6926",
    "date": "2024-11-12T00:00:00+00:00",
@@ -2634,7 +2645,8 @@
   "2024-07",
   "2024-08",
   "2024-09",
-  "2024-10"
+  "2024-10",
+  "2024-11"
  ],
  "herzocht_selectie": "2026-12-18"
 }
