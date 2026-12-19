@@ -809,6 +809,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Rechtbank Noord-Nederland: Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde… (ECLI:NL:RBNNE:2024:3535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:3535",
+   "date": "2024-09-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde geselecteerd. De inschrijving van eiseres is ongeldig verklaard, omdat zij er daarbij van uit is gegaan dat niet alle badkamers, keukens en toiletten (BKT) vervangen hoefden te worden. Naar het oordeel van de voorzieningenrechter heeft eiseres haar rechten verw",
+   "source": "civiel",
+   "first_seen": "2024-09-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Niet voldaan aan informatieverplichting van artikel 6:230m BW. Geen beroep op uitzonderingsbepaling van artikel 3c lid 2 sub b Warmtewet (ECLI:NL:RBNNE:2024:5355)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:5355",
    "date": "2024-09-10T00:00:00+00:00",
@@ -2621,7 +2632,8 @@
   "2024-05",
   "2024-06",
   "2024-07",
-  "2024-08"
+  "2024-08",
+  "2024-09"
  ],
  "herzocht_selectie": "2026-12-18"
 }
