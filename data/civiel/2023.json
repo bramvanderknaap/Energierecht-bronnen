@@ -1667,6 +1667,17 @@
    "toelichting": "SOLAR ENERGY COÖPERATIEF U.A."
   },
   {
+   "title": "Rechtbank Limburg: Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin… (ECLI:NL:RBLIM:2023:1667)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2023:1667",
+   "date": "2023-03-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin van artikel 7:220 lid 1 BW uit te voeren, waartoe door de algemene vergadering van de VVE (waaronder ook de verhuurder) is besloten.",
+   "source": "civiel",
+   "first_seen": "2023-03-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen, verstekzaak, gedeeltelijke vernietiging (25%) betalingsverplichting consument wegens schending informatieverplichtingen… (ECLI:NL:RBROT:2023:2063)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:2063",
    "date": "2023-03-02T00:00:00+00:00",
@@ -2098,7 +2109,8 @@
  ],
  "herzocht": [
   "2023-01",
-  "2023-02"
+  "2023-02",
+  "2023-03"
  ],
  "herzocht_selectie": "2026-12-18"
 }
