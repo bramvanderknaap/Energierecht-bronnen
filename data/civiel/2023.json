@@ -1700,6 +1700,17 @@
    "toelichting": "vattenfall"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging (ECLI:NL:GHARL:2023:1700)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:1700",
+   "date": "2023-02-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging.",
+   "source": "civiel",
+   "first_seen": "2023-02-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Energielevering, ambtshalve toetsing informatieverplichtingen (ECLI:NL:RBROT:2023:1600)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:1600",
    "date": "2023-02-24T00:00:00+00:00",
@@ -2086,7 +2097,8 @@
   }
  ],
  "herzocht": [
-  "2023-01"
+  "2023-01",
+  "2023-02"
  ],
  "herzocht_selectie": "2026-12-18"
 }
