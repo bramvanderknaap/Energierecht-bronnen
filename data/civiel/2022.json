@@ -402,6 +402,17 @@
    "toelichting": "Vattenfall"
   },
   {
+   "title": "Rechtbank Rotterdam: KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep… (ECLI:NL:RBROT:2022:8502)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:8502",
+   "date": "2022-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep op onvoorziene omstandigheden slaagt vanwege de extreem hoge gasprijs door Europese energiecrisis. Volgt afwijzing.",
+   "source": "civiel",
+   "first_seen": "2022-10-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Consument onvolledig geïnformeerd over nieuwe leveringsovereenkomst energie, na faillissement leverancier. Consument heeft de nieuwe… (ECLI:NL:RBAMS:2022:6001)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:6001",
    "date": "2022-10-10T00:00:00+00:00",
@@ -455,6 +466,17 @@
    "first_seen": "2022-10-06T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Gelderland: Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming… (ECLI:NL:RBGEL:2022:5748)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2022:5748",
+   "date": "2022-10-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming opdrachtgever slaagt niet, reeds omdat schade onvoldoende is onderbouwd.",
+   "source": "civiel",
+   "first_seen": "2022-10-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Amsterdam: Mondeling vonnis. Niet vast is komen te staan dat een energieovereenkomst is gesloten met gedaagden (ECLI:NL:RBAMS:2022:6026)",
@@ -2006,7 +2028,8 @@
   "2022-06",
   "2022-07",
   "2022-08",
-  "2022-09"
+  "2022-09",
+  "2022-10"
  ],
  "herzocht_selectie": "2026-12-18"
 }
