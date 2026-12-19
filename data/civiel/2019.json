@@ -1106,6 +1106,17 @@
    "toelichting": "netbeheerder (5x)"
   },
   {
+   "title": "Rechtbank Amsterdam: Een woningbouwvereniging heeft een renovatievoorstel gedaan aan huurders in een woonblok. Belangrijk onderdeel van dit voorstel is het… (ECLI:NL:RBAMS:2019:2543)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:2543",
+   "date": "2019-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een woningbouwvereniging heeft een renovatievoorstel gedaan aan huurders in een woonblok. Belangrijk onderdeel van dit voorstel is het renoveren van de flats tot nul op de meter-woningen (NOM-woningen). Daarbij hoort een door de huurders te betalen maandelijkse Energieprestatievergoeding (EPV), naast de huurprijs en de servicekosten. Deze zou in de plaats moeten komen van hun huidige kosten voor g",
+   "source": "civiel",
+   "first_seen": "2019-04-09T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Uitleg overeenkomst betreffende verkoop energiecontracten. Inspanningsverplichting of verplichting die in beginsel verplicht tot een… (ECLI:NL:GHAMS:2019:1112)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2019:1112",
    "date": "2019-04-02T00:00:00+00:00",
@@ -1450,7 +1461,8 @@
  "herzocht": [
   "2019-01",
   "2019-02",
-  "2019-03"
+  "2019-03",
+  "2019-04"
  ],
  "herzocht_selectie": "2026-12-18"
 }
