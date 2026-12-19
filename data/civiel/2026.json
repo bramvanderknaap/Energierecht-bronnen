@@ -422,6 +422,17 @@
    "toelichting": "ENERGIE B.V."
   },
   {
+   "title": "Rechtbank Overijssel: Non conformiteit woning. Gevorderde schade gedeeltelijk toegewezen (ECLI:NL:RBOVE:2026:5895)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2026:5895",
+   "date": "2026-09-23T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Non conformiteit woning. Gevorderde schade gedeeltelijk toegewezen.",
+   "source": "civiel",
+   "first_seen": "2026-10-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Onbetaalde nota’s energiekosten na beëindiging jaarcontract. Gedaagde vind de kosten onjuist, maar de kantonrechter oordeelt dat de… (ECLI:NL:RBROT:2026:12095)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:12095",
    "date": "2026-09-18T00:00:00+00:00",
@@ -950,6 +961,17 @@
    "toelichting": "MAIN ENERGIE"
   },
   {
+   "title": "Rechtbank Den Haag: Kort geding. Huurrecht woonruimte. Renovatie van een complex studentenwoningen. Beëindigingsovereenkomst. Er zijn voorshands geen redenen… (ECLI:NL:RBDHA:2026:18718)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2026:18718",
+   "date": "2026-06-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Huurrecht woonruimte. Renovatie van een complex studentenwoningen. Beëindigingsovereenkomst. Er zijn voorshands geen redenen om aan te nemen dat de beëindigingsovereenkomst buitengerechtelijk kon worden vernietigd op grond van dwaling dan wel bedrog. Veroordeling tot nakoming van de ontruimingsverplichting.",
+   "source": "civiel",
+   "first_seen": "2026-07-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Oost-Brabant: Aanleg waterleiding. Grondroeren. KLIC-melding. Hoofdzaak over schade aan rioolleiding. Profielschets wel in gemeentelijke archieven maar… (ECLI:NL:RBOBR:2026:5249)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOBR:2026:5249",
    "date": "2026-06-24T00:00:00+00:00",
@@ -1179,6 +1201,17 @@
    "first_seen": "2026-07-23T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Huurder mag niet het gebruik van zijn perceel voor werkzaamheden ten behoeve van naastgelegen erf weigeren (5:56 BW, 7:220 BW) (ECLI:NL:RBOVE:2026:2514)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2026:2514",
+   "date": "2026-05-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder mag niet het gebruik van zijn perceel voor werkzaamheden ten behoeve van naastgelegen erf weigeren (5:56 BW, 7:220 BW).",
+   "source": "civiel",
+   "first_seen": "2026-05-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Limburg: Verbintenissenrecht. Overeenkomst met energieleverancier aangegaan via volmacht. Algemene voorwaarden leverancier aanvaard. Opzegvergoeding… (ECLI:NL:RBLIM:2026:4276)",
@@ -1630,6 +1663,17 @@
    "first_seen": "2026-04-16T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "stimulering duurzame energie"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Klacht tegen een notaris. Proces-verbaalakte. Rol notaris bij opmaken proces-verbaalakte. Partijdig handelen notaris. Onzorgvuldig… (ECLI:NL:GHAMS:2026:924)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:924",
+   "date": "2026-03-31T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Klacht tegen een notaris. Proces-verbaalakte. Rol notaris bij opmaken proces-verbaalakte. Partijdig handelen notaris. Onzorgvuldig handelen. Klacht ongegrond.",
+   "source": "civiel",
+   "first_seen": "2026-04-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Amsterdam: Vordering tot betaling van energiekosten zonder contract. De rechtbank wijst de vordering af, omdat gedaagde geen eigenaar is van het pand… (ECLI:NL:RBAMS:2026:3313)",

@@ -217,7 +217,7 @@
     "feeds": [
       {
         "type": "html",
-        "url": "https://www.rijksoverheid.nl/actueel/nieuws?filters%5B0%5D%5Bfield%5D=ministry&filters%5B0%5D%5Bvalues%5D%5B0%5D=Ministerie%20van%20Economische%20Zaken%20en%20Klimaat&filters%5B0%5D%5Btype%5D=all&filters%5B0%5D%5Bpersistent%5D=false",
+        "url": "https://www.rijksoverheid.nl/onderwerpen/duurzame-energie",
         "include": "^https://www\\.rijksoverheid\\.nl/actueel/nieuws/\\d{4}/\\d{2}/\\d{2}/[a-z0-9-]+$"
       },
       {
