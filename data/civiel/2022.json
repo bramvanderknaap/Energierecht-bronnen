@@ -402,6 +402,17 @@
    "toelichting": "Vattenfall"
   },
   {
+   "title": "Rechtbank Rotterdam: KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep… (ECLI:NL:RBROT:2022:8502)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:8502",
+   "date": "2022-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep op onvoorziene omstandigheden slaagt vanwege de extreem hoge gasprijs door Europese energiecrisis. Volgt afwijzing.",
+   "source": "civiel",
+   "first_seen": "2022-10-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Consument onvolledig geïnformeerd over nieuwe leveringsovereenkomst energie, na faillissement leverancier. Consument heeft de nieuwe… (ECLI:NL:RBAMS:2022:6001)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:6001",
    "date": "2022-10-10T00:00:00+00:00",
@@ -455,6 +466,17 @@
    "first_seen": "2022-10-06T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Gelderland: Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming… (ECLI:NL:RBGEL:2022:5748)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2022:5748",
+   "date": "2022-10-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming opdrachtgever slaagt niet, reeds omdat schade onvoldoende is onderbouwd.",
+   "source": "civiel",
+   "first_seen": "2022-10-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Amsterdam: Mondeling vonnis. Niet vast is komen te staan dat een energieovereenkomst is gesloten met gedaagden (ECLI:NL:RBAMS:2022:6026)",
@@ -963,6 +985,17 @@
    "toelichting": "gasopslag"
   },
   {
+   "title": "Rechtbank Overijssel: Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening… (ECLI:NL:RBOVE:2022:2167)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:2167",
+   "date": "2022-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening servicekosten te laag heeft vastgesteld. Camelot heeft bij akte diverse produkties en specificaties in het geding gebracht, maar dit voldoet niet. Niet duidelijk wordt hoe de totale energiekosten voor de algemene gedeelten van het gebouw zijn omgeslagen per huurder. ",
+   "source": "civiel",
+   "first_seen": "2022-07-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsen. Gesteld zakelijke overeenkomst vanwege eenmanszaak. Niet kan worden uitgesloten dat gedaagde als consument… (ECLI:NL:RBAMS:2022:4007)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:4007",
    "date": "2022-07-18T00:00:00+00:00",
@@ -1071,6 +1104,17 @@
    "first_seen": "2022-07-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe… (ECLI:NL:RBOVE:2022:1965)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:1965",
+   "date": "2022-07-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe te laten tot de woning van gedaagde. Vordering toegewezen Het is uiteindelijk aan gedaagde zelf of het daadwerkelijk tot een gedeeltelijke gedwongen ontruiming gedurende de duur van de werkzaamheden zal komen. Vordering toegewezen",
+   "source": "civiel",
+   "first_seen": "2022-07-07T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Gelderland: Kort geding. Aansluittermijn E-wet (ECLI:NL:RBGEL:2022:3314)",
@@ -1988,5 +2032,6 @@
   "2022-10",
   "2022-11",
   "2022-12"
- ]
+ ],
+ "herzocht_selectie": "2026-12-18"
 }

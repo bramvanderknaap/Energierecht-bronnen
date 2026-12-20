@@ -391,6 +391,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Noord-Holland: kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te… (ECLI:NL:RBNHO:2024:11673)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:11673",
+   "date": "2024-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te verlenen aan werkzaamheden. De vordering wordt toegewezen omdat de huurder heeft ingestemd met de werkzaamheden en daarnaast omdat het om dringende werkzaamheden gaat in verband met het behalen van doelstellingen op het gebied van verduurzaming.",
+   "source": "civiel",
+   "first_seen": "2024-11-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Kort geding. Art. 24 lid 1 Elektriciteitswet; Netcode Elektriciteit. Art. 3:296 BW. Netcongestie en ter beschikking stellen… (ECLI:NL:GHARL:2024:6926)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:6926",
    "date": "2024-11-12T00:00:00+00:00",
@@ -809,6 +820,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Rechtbank Noord-Nederland: Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde… (ECLI:NL:RBNNE:2024:3535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:3535",
+   "date": "2024-09-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde geselecteerd. De inschrijving van eiseres is ongeldig verklaard, omdat zij er daarbij van uit is gegaan dat niet alle badkamers, keukens en toiletten (BKT) vervangen hoefden te worden. Naar het oordeel van de voorzieningenrechter heeft eiseres haar rechten verw",
+   "source": "civiel",
+   "first_seen": "2024-09-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Niet voldaan aan informatieverplichting van artikel 6:230m BW. Geen beroep op uitzonderingsbepaling van artikel 3c lid 2 sub b Warmtewet (ECLI:NL:RBNNE:2024:5355)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:5355",
    "date": "2024-09-10T00:00:00+00:00",
@@ -972,6 +994,17 @@
    "first_seen": "2024-08-20T00:00:00+00:00",
    "grond": "zoekwoord",
    "toelichting": "SDE"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf.… (ECLI:NL:RBROT:2024:8074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2024:8074",
+   "date": "2024-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf. Geoordeeld dat moet worden gekeken naar de strekking en doel van de vaststellingsovereenkomst en dat de omwonende hiermee niet in strijd heeft gehandeld.",
+   "source": "civiel",
+   "first_seen": "2024-08-27T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie (ECLI:NL:GHARL:2024:5162)",
@@ -1291,6 +1324,17 @@
    "first_seen": "2024-11-12T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "ENERGIEBEDRIJF BONAIRE N.V."
+  },
+  {
+   "title": "Rechtbank Noord-Holland: verzet te laat ingesteld, verzet niet ontvankelijk (ECLI:NL:RBNHO:2024:7018)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:7018",
+   "date": "2024-07-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verzet te laat ingesteld, verzet niet ontvankelijk",
+   "source": "civiel",
+   "first_seen": "2024-07-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Amsterdam: Vordering energieleverancier op restaurant tot betaling facturen voor geleverde elektriciteit en gas. Correctie voor aanzienlijke… (ECLI:NL:RBAMS:2024:3988)",
@@ -2595,7 +2639,15 @@
   "2024-01",
   "2024-02",
   "2024-03",
-  "2024-04"
+  "2024-04",
+  "2024-05",
+  "2024-06",
+  "2024-07",
+  "2024-08",
+  "2024-09",
+  "2024-10",
+  "2024-11",
+  "2024-12"
  ],
  "herzocht_selectie": "2026-12-18"
 }

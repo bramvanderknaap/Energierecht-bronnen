@@ -127,6 +127,17 @@
    "toelichting": "windturbine"
   },
   {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opdracht tot begeleiding van installatiewerkzaamheden. Beroep op dwaling omtrent de deskundigheid van de opdrachtnemer. Beroep op… (ECLI:NL:GHARL:2013:7945)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:7945",
+   "date": "2013-10-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opdracht tot begeleiding van installatiewerkzaamheden. Beroep op dwaling omtrent de deskundigheid van de opdrachtnemer. Beroep op tekortkomingen bij de uitvoering van de opdracht.",
+   "source": "civiel",
+   "first_seen": "2013-10-23T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Verzoek Van Westen met onmiddellijke ingang te ontheffen als bestuurder van Greenchoice, een ander te benoemen tot bestuurder van… (ECLI:NL:GHAMS:2013:3385)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2013:3385",
    "date": "2013-10-18T00:00:00+00:00",
@@ -723,5 +734,6 @@
   "2013-10",
   "2013-11",
   "2013-12"
- ]
+ ],
+ "herzocht_selectie": "2026-12-18"
 }

@@ -633,6 +633,17 @@
    "toelichting": "energiecontract, energielevering"
   },
   {
+   "title": "Rechtbank Amsterdam: Huurder wordt toegestaan haar woning aan te passen in die zin dat de woning niet langer op het gas aangesloten zal zijn. De door de huurder… (ECLI:NL:RBAMS:2023:5944)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:5944",
+   "date": "2023-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder wordt toegestaan haar woning aan te passen in die zin dat de woning niet langer op het gas aangesloten zal zijn. De door de huurder voorgenomen veranderingen schaden de verhuurbaarheid van de woning niet, of leiden tot een waardedaling van de woning, zoals bedoeld In artikel 7:215 lid 2 jo lid 4 BW.",
+   "source": "civiel",
+   "first_seen": "2023-09-25T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Energielevering via stadsverwarming. Geschil of gedaagde de levering stop kon laten zetten. De kantonrechter is, gelet op de algemene… (ECLI:NL:RBZWB:2023:6270)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2023:6270",
    "date": "2023-09-06T00:00:00+00:00",
@@ -939,6 +950,17 @@
    "first_seen": "2023-08-16T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "stroomstoring"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de… (ECLI:NL:RBNHO:2023:7991)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2023:7991",
+   "date": "2023-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de zin van artikel 7:220 BW.",
+   "source": "civiel",
+   "first_seen": "2023-08-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Aardbevingsschade. Stelplicht met betrekking tot schade. Weerlegging van wettelijk bewijsvermoeden. De algemene en specifieke bezwaren… (ECLI:NL:GHARL:2023:6101)",
@@ -1667,6 +1689,17 @@
    "toelichting": "SOLAR ENERGY COÖPERATIEF U.A."
   },
   {
+   "title": "Rechtbank Limburg: Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin… (ECLI:NL:RBLIM:2023:1667)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2023:1667",
+   "date": "2023-03-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin van artikel 7:220 lid 1 BW uit te voeren, waartoe door de algemene vergadering van de VVE (waaronder ook de verhuurder) is besloten.",
+   "source": "civiel",
+   "first_seen": "2023-03-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen, verstekzaak, gedeeltelijke vernietiging (25%) betalingsverplichting consument wegens schending informatieverplichtingen… (ECLI:NL:RBROT:2023:2063)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:2063",
    "date": "2023-03-02T00:00:00+00:00",
@@ -1698,6 +1731,17 @@
    "first_seen": "2023-10-25T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "vattenfall"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging (ECLI:NL:GHARL:2023:1700)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:1700",
+   "date": "2023-02-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging.",
+   "source": "civiel",
+   "first_seen": "2023-02-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Rotterdam: Energielevering, ambtshalve toetsing informatieverplichtingen (ECLI:NL:RBROT:2023:1600)",
@@ -2098,5 +2142,6 @@
   "2023-10",
   "2023-11",
   "2023-12"
- ]
+ ],
+ "herzocht_selectie": "2026-12-18"
 }

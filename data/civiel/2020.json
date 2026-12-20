@@ -985,6 +985,17 @@
    "toelichting": "stimulering duurzame energie"
   },
   {
+   "title": "Rechtbank Rotterdam: Huur bedrijfsruimte. Huurachterstand? Reconventie. Stook- en servicekosten onverschuldigd betaald? Aanspraak op 'bufferinkomsten'? (ECLI:NL:RBROT:2020:3609)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:3609",
+   "date": "2020-04-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur bedrijfsruimte. Huurachterstand? Reconventie. Stook- en servicekosten onverschuldigd betaald? Aanspraak op 'bufferinkomsten'?",
+   "source": "civiel",
+   "first_seen": "2020-04-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland, ECLI:NL:RBNNE:2020:1890",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2020:1890",
    "date": "2020-04-15T00:00:00+00:00",
@@ -1414,6 +1425,17 @@
    "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
   },
   {
+   "title": "Gerechtshof Amsterdam: Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft… (ECLI:NL:GHAMS:2020:225)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:225",
+   "date": "2020-01-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft gemeente gehandeld in strijd met de in de selectiebrochure omschreven selectieprocedure door een eerder genomen gunningsbeslissing alsnog in te trekken?",
+   "source": "civiel",
+   "first_seen": "2020-02-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Geschil over aansluiting van woningen op het elektriciteitsnet. Vordering tot verklaring voor recht en schadevergoeding wegens… (ECLI:NL:RBROT:2020:438)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:438",
    "date": "2020-01-22T00:00:00+00:00",
@@ -1449,5 +1471,6 @@
   "2020-10",
   "2020-11",
   "2020-12"
- ]
+ ],
+ "herzocht_selectie": "2026-12-18"
 }
