@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:23:25+00:00",
+ "updated": "2026-12-20T12:31:53+00:00",
  "items": [
   {
    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
@@ -487,16 +487,16 @@
    "toelichting": "windmolen"
   },
   {
-   "title": "Proposal for a regulation of the European Parliament and of the Council on strengthening energy security in the electricity and gas sectors, amending Regulations (EU) 2019/942 and (EU) 2024/1789, and repealing Regulations (EU) 2017/1938 and (EU) 2019/941 (COM(2026) 1150)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:52026PC1150",
+   "title": "Proposal for a regulation of the European Parliament and of the Council on the security of supply of liquid fuels, repealing Council Directive (EU) 2009/119/EC (COM(2026) 1160)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:52026PC1160",
    "date": "2026-12-02T00:00:00+00:00",
    "summary": "Nog geen Nederlandse vertaling beschikbaar.",
    "source": "eurlex",
    "first_seen": "2026-12-14T11:24:57+00:00"
   },
   {
-   "title": "Proposal for a regulation of the European Parliament and of the Council on the security of supply of liquid fuels, repealing Council Directive (EU) 2009/119/EC (COM(2026) 1160)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:52026PC1160",
+   "title": "Proposal for a regulation of the European Parliament and of the Council on strengthening energy security in the electricity and gas sectors, amending Regulations (EU) 2019/942 and (EU) 2024/1789, and repealing Regulations (EU) 2017/1938 and (EU) 2019/941 (COM(2026) 1150)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:52026PC1150",
    "date": "2026-12-02T00:00:00+00:00",
    "summary": "Nog geen Nederlandse vertaling beschikbaar.",
    "source": "eurlex",
@@ -8151,6 +8151,17 @@
    "toelichting": "energieleverancier"
   },
   {
+   "title": "Rechtbank Noord-Holland: kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te… (ECLI:NL:RBNHO:2024:11673)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:11673",
+   "date": "2024-11-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "kort geding: In deze zaak vordert een verhuurder, een woningbouwvereniging, dat een huurder wordt veroordeeld om zijn medewerking te verlenen aan werkzaamheden. De vordering wordt toegewezen omdat de huurder heeft ingestemd met de werkzaamheden en daarnaast omdat het om dringende werkzaamheden gaat in verband met het behalen van doelstellingen op het gebied van verduurzaming.",
+   "source": "civiel",
+   "first_seen": "2024-11-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Arnhem-Leeuwarden: Kort geding. Art. 24 lid 1 Elektriciteitswet; Netcode Elektriciteit. Art. 3:296 BW. Netcongestie en ter beschikking stellen… (ECLI:NL:GHARL:2024:6926)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2024:6926",
    "date": "2024-11-12T00:00:00+00:00",
@@ -8697,6 +8708,17 @@
    "toelichting": "warmtewet"
   },
   {
+   "title": "Rechtbank Noord-Nederland: Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde… (ECLI:NL:RBNNE:2024:3535)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:3535",
+   "date": "2024-09-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Aanbesteding. Woningstichting wil een groot deel van haar woningen verduurzamen. Door middel van een fictieve casus wordt er een gegadigde geselecteerd. De inschrijving van eiseres is ongeldig verklaard, omdat zij er daarbij van uit is gegaan dat niet alle badkamers, keukens en toiletten (BKT) vervangen hoefden te worden. Naar het oordeel van de voorzieningenrechter heeft eiseres haar rechten verw",
+   "source": "civiel",
+   "first_seen": "2024-09-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland: Niet voldaan aan informatieverplichting van artikel 6:230m BW. Geen beroep op uitzonderingsbepaling van artikel 3c lid 2 sub b Warmtewet (ECLI:NL:RBNNE:2024:5355)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2024:5355",
    "date": "2024-09-10T00:00:00+00:00",
@@ -8860,6 +8882,17 @@
    "first_seen": "2024-08-20T00:00:00+00:00",
    "grond": "zoekwoord",
    "toelichting": "SDE"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf.… (ECLI:NL:RBROT:2024:8074)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2024:8074",
+   "date": "2024-08-21T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projectontwikkelaar en aannemer vorderen een boete van een omwonende op grond van een vaststellingsovereenkomst. Haviltex-maatstaf. Geoordeeld dat moet worden gekeken naar de strekking en doel van de vaststellingsovereenkomst en dat de omwonende hiermee niet in strijd heeft gehandeld.",
+   "source": "civiel",
+   "first_seen": "2024-08-27T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Recht op nabetaling SDE-subsidie; uitleg koopovereenkomst mestvergistingsinstallatie (ECLI:NL:GHARL:2024:5162)",
@@ -9187,6 +9220,17 @@
    "first_seen": "2024-11-12T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "ENERGIEBEDRIJF BONAIRE N.V."
+  },
+  {
+   "title": "Rechtbank Noord-Holland: verzet te laat ingesteld, verzet niet ontvankelijk (ECLI:NL:RBNHO:2024:7018)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2024:7018",
+   "date": "2024-07-11T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "verzet te laat ingesteld, verzet niet ontvankelijk",
+   "source": "civiel",
+   "first_seen": "2024-07-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Amsterdam: Vordering energieleverancier op restaurant tot betaling facturen voor geleverde elektriciteit en gas. Correctie voor aanzienlijke… (ECLI:NL:RBAMS:2024:3988)",
@@ -11455,6 +11499,17 @@
    "first_seen": "2026-12-14T11:24:57+00:00"
   },
   {
+   "title": "Rechtbank Amsterdam: Huurder wordt toegestaan haar woning aan te passen in die zin dat de woning niet langer op het gas aangesloten zal zijn. De door de huurder… (ECLI:NL:RBAMS:2023:5944)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2023:5944",
+   "date": "2023-09-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder wordt toegestaan haar woning aan te passen in die zin dat de woning niet langer op het gas aangesloten zal zijn. De door de huurder voorgenomen veranderingen schaden de verhuurbaarheid van de woning niet, of leiden tot een waardedaling van de woning, zoals bedoeld In artikel 7:215 lid 2 jo lid 4 BW.",
+   "source": "civiel",
+   "first_seen": "2023-09-25T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Energielevering via stadsverwarming. Geschil of gedaagde de levering stop kon laten zetten. De kantonrechter is, gelet op de algemene… (ECLI:NL:RBZWB:2023:6270)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2023:6270",
    "date": "2023-09-06T00:00:00+00:00",
@@ -11769,6 +11824,17 @@
    "first_seen": "2023-08-16T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "stroomstoring"
+  },
+  {
+   "title": "Rechtbank Noord-Holland: Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de… (ECLI:NL:RBNHO:2023:7991)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2023:7991",
+   "date": "2023-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur woonruimte. Huurder moet medewerking verlenen aan renovatiewerkzaamheden, voor zover niet reeds uitgevoerd. Redelijk voorstel in de zin van artikel 7:220 BW.",
+   "source": "civiel",
+   "first_seen": "2023-08-15T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Aardbevingsschade. Stelplicht met betrekking tot schade. Weerlegging van wettelijk bewijsvermoeden. De algemene en specifieke bezwaren… (ECLI:NL:GHARL:2023:6101)",
@@ -12673,6 +12739,17 @@
    "toelichting": "SOLAR ENERGY COÖPERATIEF U.A."
   },
   {
+   "title": "Rechtbank Limburg: Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin… (ECLI:NL:RBLIM:2023:1667)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2023:1667",
+   "date": "2023-03-03T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurder van VVE-lid veroordeeld om aannemer tot het gehuurde toe te laten, om deze in staat te stellen dringende werkzaamheden in de zin van artikel 7:220 lid 1 BW uit te voeren, waartoe door de algemene vergadering van de VVE (waaronder ook de verhuurder) is besloten.",
+   "source": "civiel",
+   "first_seen": "2023-03-03T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Ambtshalve toetsen, verstekzaak, gedeeltelijke vernietiging (25%) betalingsverplichting consument wegens schending informatieverplichtingen… (ECLI:NL:RBROT:2023:2063)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2023:2063",
    "date": "2023-03-02T00:00:00+00:00",
@@ -12712,6 +12789,17 @@
    "first_seen": "2023-10-25T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "vattenfall"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging (ECLI:NL:GHARL:2023:1700)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2023:1700",
+   "date": "2023-02-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Artikel 5:121 BW; vervangende machtiging; gemeenschappelijke schoorsteen?; toestemming zonder redelijke grond geweigerd?; belangenafweging.",
+   "source": "civiel",
+   "first_seen": "2023-02-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Rotterdam: Energielevering, ambtshalve toetsing informatieverplichtingen (ECLI:NL:RBROT:2023:1600)",
@@ -13636,6 +13724,17 @@
    "toelichting": "Vattenfall"
   },
   {
+   "title": "Rechtbank Rotterdam: KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep… (ECLI:NL:RBROT:2022:8502)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2022:8502",
+   "date": "2022-10-13T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "KG. Tuinders van glastuinbouwgebied vorderen nakoming van ovk met gedaagden tot levering van restwarmte. Beroep op overmacht faalt, beroep op onvoorziene omstandigheden slaagt vanwege de extreem hoge gasprijs door Europese energiecrisis. Volgt afwijzing.",
+   "source": "civiel",
+   "first_seen": "2022-10-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Consument onvolledig geïnformeerd over nieuwe leveringsovereenkomst energie, na faillissement leverancier. Consument heeft de nieuwe… (ECLI:NL:RBAMS:2022:6001)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:6001",
    "date": "2022-10-10T00:00:00+00:00",
@@ -13689,6 +13788,17 @@
    "first_seen": "2022-10-06T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "INNOVA ENERGIE"
+  },
+  {
+   "title": "Rechtbank Gelderland: Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming… (ECLI:NL:RBGEL:2022:5748)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2022:5748",
+   "date": "2022-10-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Overeenkomst van opdracht. Projectleider vordert betaling openstaande facturen. Verweer gebaseerd op toerekenbare tekortkoming opdrachtgever slaagt niet, reeds omdat schade onvoldoende is onderbouwd.",
+   "source": "civiel",
+   "first_seen": "2022-10-11T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Voorstel voor een besluit van de Raad betreffende het tijdens de 33e vergadering van de Conferentie over het Energiehandvest namens Euratom in te nemen standpunt (COM(2022) 522)",
@@ -14269,6 +14379,17 @@
    "toelichting": "gasopslag"
   },
   {
+   "title": "Rechtbank Overijssel: Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening… (ECLI:NL:RBOVE:2022:2167)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:2167",
+   "date": "2022-07-19T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurcommissie. Wijze van procederen van Camelot verdient geen schoonheidsprijs. Camelot stelt dat de huurcommissie de eindafrekening servicekosten te laag heeft vastgesteld. Camelot heeft bij akte diverse produkties en specificaties in het geding gebracht, maar dit voldoet niet. Niet duidelijk wordt hoe de totale energiekosten voor de algemene gedeelten van het gebouw zijn omgeslagen per huurder. ",
+   "source": "civiel",
+   "first_seen": "2022-07-26T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Amsterdam: Verstek. Ambtshalve toetsen. Gesteld zakelijke overeenkomst vanwege eenmanszaak. Niet kan worden uitgesloten dat gedaagde als consument… (ECLI:NL:RBAMS:2022:4007)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2022:4007",
    "date": "2022-07-18T00:00:00+00:00",
@@ -14385,6 +14506,17 @@
    "first_seen": "2022-07-05T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet"
+  },
+  {
+   "title": "Rechtbank Overijssel: Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe… (ECLI:NL:RBOVE:2022:1965)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2022:1965",
+   "date": "2022-07-05T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Vordering om de woningstichting dan wel degenen die in opdracht van de woningstichting werkzaamheden uitvoeren (renovatie huurwoning) toe te laten tot de woning van gedaagde. Vordering toegewezen Het is uiteindelijk aan gedaagde zelf of het daadwerkelijk tot een gedeeltelijke gedwongen ontruiming gedurende de duur van de werkzaamheden zal komen. Vordering toegewezen",
+   "source": "civiel",
+   "first_seen": "2022-07-07T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Gelderland: Kort geding. Aansluittermijn E-wet (ECLI:NL:RBGEL:2022:3314)",
@@ -18563,6 +18695,17 @@
    "toelichting": "stimulering duurzame energie"
   },
   {
+   "title": "Rechtbank Rotterdam: Huur bedrijfsruimte. Huurachterstand? Reconventie. Stook- en servicekosten onverschuldigd betaald? Aanspraak op 'bufferinkomsten'? (ECLI:NL:RBROT:2020:3609)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2020:3609",
+   "date": "2020-04-17T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huur bedrijfsruimte. Huurachterstand? Reconventie. Stook- en servicekosten onverschuldigd betaald? Aanspraak op 'bufferinkomsten'?",
+   "source": "civiel",
+   "first_seen": "2020-04-20T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Noord-Nederland, ECLI:NL:RBNNE:2020:1890",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNNE:2020:1890",
    "date": "2020-04-15T00:00:00+00:00",
@@ -19014,6 +19157,17 @@
    "first_seen": "2020-10-05T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Gerechtshof Amsterdam: Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft… (ECLI:NL:GHAMS:2020:225)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2020:225",
+   "date": "2020-01-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding; verbintenissenrecht. Selectieprocedure rondom uitgifte door gemeente van grond in erfpacht ter ontwikkeling daarvan. Heeft gemeente gehandeld in strijd met de in de selectiebrochure omschreven selectieprocedure door een eerder genomen gunningsbeslissing alsnog in te trekken?",
+   "source": "civiel",
+   "first_seen": "2020-02-04T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Procedure ingeleid door Energiavirasto (C-578/18)",
@@ -20335,6 +20489,17 @@
    "toelichting": "netbeheerder (5x)"
   },
   {
+   "title": "Rechtbank Amsterdam: Een woningbouwvereniging heeft een renovatievoorstel gedaan aan huurders in een woonblok. Belangrijk onderdeel van dit voorstel is het… (ECLI:NL:RBAMS:2019:2543)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2019:2543",
+   "date": "2019-04-04T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Een woningbouwvereniging heeft een renovatievoorstel gedaan aan huurders in een woonblok. Belangrijk onderdeel van dit voorstel is het renoveren van de flats tot nul op de meter-woningen (NOM-woningen). Daarbij hoort een door de huurders te betalen maandelijkse Energieprestatievergoeding (EPV), naast de huurprijs en de servicekosten. Deze zou in de plaats moeten komen van hun huidige kosten voor g",
+   "source": "civiel",
+   "first_seen": "2019-04-09T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Gerechtshof Amsterdam: Uitleg overeenkomst betreffende verkoop energiecontracten. Inspanningsverplichting of verplichting die in beginsel verplicht tot een… (ECLI:NL:GHAMS:2019:1112)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2019:1112",
    "date": "2019-04-02T00:00:00+00:00",
@@ -21580,6 +21745,17 @@
    "toelichting": "elektriciteitswet"
   },
   {
+   "title": "Rechtbank Overijssel: Geldvordering. Zaak leent zich niet voor behandeling in kort geding (ECLI:NL:RBOVE:2018:345)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBOVE:2018:345",
+   "date": "2018-01-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geldvordering. Zaak leent zich niet voor behandeling in kort geding.",
+   "source": "civiel",
+   "first_seen": "2018-02-06T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Den Haag: Kort geding. Exploitanten van snellaadvoorzieningen voor elektrische auto’s op verzorgingsplaatsen langs de snelweg vorderen een verbod… (ECLI:NL:RBDHA:2018:616)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2018:616",
    "date": "2018-01-24T00:00:00+00:00",
@@ -21822,6 +21998,17 @@
    "toelichting": "stadsverwarming, nuon"
   },
   {
+   "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een… (ECLI:NL:RBDHA:2017:14298)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:14298",
+   "date": "2017-12-06T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een van 18 bouwzaken: geen generieke gebreken, iedere zaak en ieder gebrek afzonderlijk beoordeeld. Afwijzing vordering.",
+   "source": "civiel",
+   "first_seen": "2017-12-05T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Zeeland-West-Brabant: Kort geding. De koopovereenkomst m.b.t. een WKO-systeem tussen de gemeente en DNWG kan niet als een aanbestedingsplichtige concessie voor… (ECLI:NL:RBZWB:2017:7935)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBZWB:2017:7935",
    "date": "2017-12-04T00:00:00+00:00",
@@ -21842,6 +22029,17 @@
    "first_seen": "2017-11-28T00:00:00+00:00",
    "grond": "wet",
    "toelichting": "warmteregeling"
+  },
+  {
+   "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa. Koop-aannemingsovk GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een van 18… (ECLI:NL:RBDHA:2017:13879)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:13879",
+   "date": "2017-11-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projecten Cabo Verde en Via Salsa. Koop-aannemingsovk GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een van 18 bouwzaken: geen generieke gebreken, iedere zaak en ieder gebrek afzonderlijk beoordeeld. Nadere aktewisseling;",
+   "source": "civiel",
+   "first_seen": "2017-11-28T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Incident ex art. 843a Rv. In essentie komt het standpunt van appellante erop neer dat zij belang heeft bij inzage in dan wel afgifte van de… (ECLI:NL:GHARL:2017:10443)",
@@ -21888,6 +22086,17 @@
    "toelichting": "gaswinning"
   },
   {
+   "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een… (ECLI:NL:RBDHA:2017:13097)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:13097",
+   "date": "2017-11-15T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een van 18 bouwzaken: geen generieke gebreken, iedere zaak en ieder gebrek afzonderlijk beoordeeld. Afwijzing vordering.",
+   "source": "civiel",
+   "first_seen": "2017-11-13T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
    "title": "Rechtbank Den Haag: Kort geding. Terechte onmiddellijke beëindiging bemiddelingsovereenkomst ter zake van de totstandkoming van energiecontracten. Dringende… (ECLI:NL:RBDHA:2017:13035)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:13035",
    "date": "2017-11-10T00:00:00+00:00",
@@ -21930,6 +22139,28 @@
    "first_seen": "2017-11-07T00:00:00+00:00",
    "grond": "partij",
    "toelichting": "NEDERLANDSE AARDOLIE MAATSCHAPPIJ"
+  },
+  {
+   "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een… (ECLI:NL:RBDHA:2017:12873)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:12873",
+   "date": "2017-11-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projecten Cabo Verde en Via Salsa. Koop-aannemingsovereenkomst GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem en geluid. Een van 18 bouwzaken: geen generieke gebreken, iedere zaak en ieder gebrek afzonderlijk beoordeeld. Afwijzing vordering.",
+   "source": "civiel",
+   "first_seen": "2017-11-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
+  },
+  {
+   "title": "Rechtbank Den Haag: Projecten Cabo Verde en Via Salsa; eerste van 18 bouwzaken. Geen sprake generieke gebreken. Klachttermijn. Ontvankelijkheid.… (ECLI:NL:RBDHA:2017:12872)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2017:12872",
+   "date": "2017-11-08T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Projecten Cabo Verde en Via Salsa; eerste van 18 bouwzaken. Geen sprake generieke gebreken. Klachttermijn. Ontvankelijkheid. Koop-/aannemingsovereenkomst. GIW-garantie. Klachten oa WKO-installatie, ventilatiesysteem, gevelgeluidswering. Bouwbesluit 2003.",
+   "source": "civiel",
+   "first_seen": "2017-11-08T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Amsterdam: Overeenkomst tot energielevering. Geschil omtrent eindafrekening (ECLI:NL:GHAMS:2017:4416)",
@@ -23250,6 +23481,17 @@
    "first_seen": "2016-08-02T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Amsterdam: Geen aanbestedingsplichtige overheidsopdracht, toch de aanbestedingsbeginselen van toepassing. De winnaar is uitgegaan van de juiste door… (ECLI:NL:RBAMS:2016:5733)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2016:5733",
+   "date": "2016-07-28T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Geen aanbestedingsplichtige overheidsopdracht, toch de aanbestedingsbeginselen van toepassing. De winnaar is uitgegaan van de juiste door de gemeente voorgeschreven EPC-waarde. Inschrijving winnaar niet ongeldig en voor een herbeoordeling van de EPC is evenmin plaats. Aan de motivering van de inschrijving van eisende partij kleven niet zodanige gebreken dat de gemeente het gunningsvoornemen zou mo",
+   "source": "civiel",
+   "first_seen": "2016-09-12T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Rechtbank Noord-Nederland: Een energieleverancier heeft in 1997 warmtekrachtkoppelingen geplaatst ten behoeve van een garnalenverwerkingsbedrijf. Destijds is in dit… (ECLI:NL:RBNNE:2016:4967)",
@@ -25593,6 +25835,17 @@
    "first_seen": "2014-01-03T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "windturbine"
+  },
+  {
+   "title": "Gerechtshof Arnhem-Leeuwarden: Opdracht tot begeleiding van installatiewerkzaamheden. Beroep op dwaling omtrent de deskundigheid van de opdrachtnemer. Beroep op… (ECLI:NL:GHARL:2013:7945)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHARL:2013:7945",
+   "date": "2013-10-22T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Opdracht tot begeleiding van installatiewerkzaamheden. Beroep op dwaling omtrent de deskundigheid van de opdrachtnemer. Beroep op tekortkomingen bij de uitvoering van de opdracht.",
+   "source": "civiel",
+   "first_seen": "2013-10-23T00:00:00+00:00",
+   "grond": "zoekwoord",
+   "toelichting": "warmtenet"
   },
   {
    "title": "Gerechtshof Amsterdam: Verzoek Van Westen met onmiddellijke ingang te ontheffen als bestuurder van Greenchoice, een ander te benoemen tot bestuurder van… (ECLI:NL:GHAMS:2013:3385)",
