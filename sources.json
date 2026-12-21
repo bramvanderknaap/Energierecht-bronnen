@@ -55,6 +55,7 @@
       "leveringsvergunning",
       "kleinverbruik"
     ],
+    "title_only": true,
     "feeds": [
       {
         "type": "sitemap",

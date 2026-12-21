@@ -158,6 +158,8 @@ def is_relevant(item, source):
     whole = source.get("whole_words", ())
     if source.get("exclude_keywords") and matches_keywords(item, source["exclude_keywords"], whole):
         return False
+    if source.get("title_only"):  # ACM: de omschrijving noemt vaak terloops energie (bijv. bij supermarktprijzen)
+        item = {**item, "summary": ""}
     return matches_keywords(item, source.get("keywords"), whole)
 
 
