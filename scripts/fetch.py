@@ -20,7 +20,7 @@ import civiel
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
 OUTPUT = ROOT / "data" / "items.json"
-MAX_PER_SOURCE = 150
+MAX_PER_SOURCE = None  # geen grens: de databank bewaart alles wat relevant is (tot 21 december 2026: de 150 nieuwste per bron)
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; energierecht-bronnen/1.0; +https://github.com/)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
