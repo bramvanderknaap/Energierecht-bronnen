@@ -244,6 +244,14 @@ def collect(source, first_run=False):
         if feed.get("title_from_summary"):
             items = [title_from_summary(i, feed.get("title_prefix", "")) for i in items]
         pages = f" ({len(raw_pages)} pagina's)" if len(raw_pages) > 1 else ""
+        if not items and feed["type"] == "html" and raw_pages:  # helpt bij zoeken waarom een pagina niets oplevert
+            page = raw_pages[0].decode("utf-8", errors="replace")
+            m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+            pages += f" (pagina \"{' '.join(m[1].split())[:80] if m else 'zonder titel'}\", {len(raw_pages[0])} bytes)"
+            # TIJDELIJK: welke links staan er wel op?
+            lp = LinkParser(); lp.feed(page)
+            hits = [h for h, _ in lp.links if h and "publicat" in h][:8]
+            pages += f" links={len(lp.links)} voorbeeld={hits}"
         report.append(f"  OK   {len(items):4d}  {feed['url']}{pages}")
         found.extend(items)
     kept = [i for i in found if is_relevant(i, source)]
