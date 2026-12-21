@@ -44,17 +44,21 @@
       "netten",
       "aansluiting",
       "zonoffensief",
-      "energietarie"
+      "energietarie",
+      "biedprijsladder",
+      "balancering",
+      "onbalans",
+      "systeemdienst",
+      "regelvermogen",
+      "redispatch",
+      "blindvermogen",
+      "leveringsvergunning",
+      "kleinverbruik"
     ],
     "feeds": [
       {
         "type": "html",
         "url": "https://www.acm.nl/nl/zoeken?mixed_content_type%5Bpublication%5D=publication&keyword=All&sort_by=created",
-        "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
-      },
-      {
-        "type": "html",
-        "url": "https://www.acm.nl/nl/zoeken?mixed_content_type%5Bpublication%5D=publication&keyword=All&sort_by=created&page=1",
         "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
       },
       {
@@ -491,11 +495,11 @@
         "url": "https://zoek.officielebekendmakingen.nl/kst-36378-3.pdf"
       },
       {
-        "title": "Wet collectieve warmte (grotendeels nog niet in werking)",
+        "title": "Wet collectieve warmte (grotendeels in werking per 1 januari 2027)",
         "url": "https://wetten.overheid.nl/BWBR0052212"
       },
       {
-        "title": "Warmtewet (geldt tot de Wet collectieve warmte in werking treedt)",
+        "title": "Warmtewet (wordt per 1 januari 2027 vervangen door de Wet collectieve warmte)",
         "url": "https://wetten.overheid.nl/BWBR0033729"
       },
       {

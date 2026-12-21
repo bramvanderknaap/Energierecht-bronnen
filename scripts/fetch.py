@@ -28,10 +28,17 @@ HEADERS = {
 }
 
 
-def download(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read()
+def download(url, attempts=1):
+    """Een overzichtspagina krijgt drie pogingen: ACER en CEER gaven in december 2026 soms een time-out of 502."""
+    for n in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if n == attempts - 1 or (isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429):
+                raise
+            time.sleep(30 * (n + 1))
 
 
 def local(tag):
@@ -222,7 +229,7 @@ def collect(source, first_run=False):
             raw_pages = []
             for url in feed_urls(feed, first_run):
                 time.sleep(3)
-                raw_pages.append(download(url))
+                raw_pages.append(download(url, attempts=3))
         except Exception as e:  # een kapotte bron mag de rest niet stoppen
             report.append(f"  FOUT       {feed['url']}  ({type(e).__name__}: {e})")
             continue
