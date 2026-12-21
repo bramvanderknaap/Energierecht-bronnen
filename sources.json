@@ -358,7 +358,6 @@
     "soort": "Rechtspraak",
     "description": "Civiele uitspraken over energie sinds 2010: geschillen met energieleveranciers en netbeheerders, over aansluiting en transportcapaciteit, warmtelevering, zonne- en windparken en schade door gaswinning. Geselecteerd op de volledige tekst. Zaken over hennepteelt staan er niet in.",
     "website": "https://uitspraken.rechtspraak.nl/",
-    "max_items": 20000,
     "feeds": [
       {
         "type": "civiel",
@@ -437,7 +436,6 @@
         "limit": 400
       }
     ],
-    "max_items": 400,
     "links": [
       {
         "title": "InfoCuria, de zoekmachine voor rechtspraak van het Hof",
@@ -458,7 +456,6 @@
     "geldt_voor_nl": true,
     "description": "Voorstellen van de Europese Commissie voor nieuwe of gewijzigde verordeningen, richtlijnen en besluiten over energie, sinds 2019: ingedeeld onder het onderwerp Energie of opgesteld door het directoraat-generaal Energie. Machtigingen aan lidstaten voor een verlaagd belastingtarief op energie staan er niet in.",
     "website": "https://eur-lex.europa.eu/",
-    "max_items": 300,
     "feeds": [
       {
         "type": "eurlex",
