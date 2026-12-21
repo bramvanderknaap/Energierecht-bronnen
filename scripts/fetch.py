@@ -230,15 +230,15 @@ def collect(source, first_run=False):
             for url in feed_urls(feed, first_run):
                 time.sleep(3)
                 raw_pages.append(download(url, attempts=3))
+            items = []
+            for raw in raw_pages:  # ook een pagina die niet te lezen is (bijv. HTML in plaats van XML) is een fout van die bron
+                if feed["type"] == "html":
+                    items += parse_html(raw, feed["url"], feed["include"])
+                else:
+                    items += parse_feed(raw, feed["url"])
         except Exception as e:  # een kapotte bron mag de rest niet stoppen
             report.append(f"  FOUT       {feed['url']}  ({type(e).__name__}: {e})")
             continue
-        items = []
-        for raw in raw_pages:
-            if feed["type"] == "html":
-                items += parse_html(raw, feed["url"], feed["include"])
-            else:
-                items += parse_feed(raw, feed["url"])
         if feed.get("date_from_title"):
             items = [date_from_title(i) for i in items]
         if feed.get("title_from_summary"):

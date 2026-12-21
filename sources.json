@@ -57,10 +57,6 @@
     ],
     "feeds": [
       {
-        "type": "rss",
-        "url": "https://www.acm.nl/nl/nieuws/rss"
-      },
-      {
         "type": "html",
         "url": "https://www.acm.nl/nl/zoeken?mixed_content_type%5Bpublication%5D=publication&keyword=All&sort_by=created",
         "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
