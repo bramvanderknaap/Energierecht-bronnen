@@ -57,23 +57,14 @@
     ],
     "feeds": [
       {
+        "type": "sitemap",
+        "url": "https://www.acm.nl/sitemap.xml",
+        "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$",
+        "days": 5
+      },
+      {
         "type": "html",
         "url": "https://www.acm.nl/nl/publicaties",
-        "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
-      },
-      {
-        "type": "html",
-        "url": "https://www.acm.nl/nl/energie",
-        "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
-      },
-      {
-        "type": "html",
-        "url": "https://www.acm.nl/nl/onderwerpen/energie",
-        "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
-      },
-      {
-        "type": "html",
-        "url": "https://www.acm.nl/nl/onderwerpen/energie/elektriciteit",
         "include": "^https://www\\.acm\\.nl/nl/publicaties/[a-z0-9-]+$"
       }
     ],

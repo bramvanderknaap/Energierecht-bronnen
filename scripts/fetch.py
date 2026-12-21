@@ -220,9 +220,9 @@ def collect(source, first_run=False):
             found.extend(items)
             continue
         try:
-            if feed["type"] in ("hvj", "eurlex"):
+            if feed["type"] in ("hvj", "eurlex", "sitemap"):
                 time.sleep(3)  # vriendelijk blijven voor de websites
-                items = hvj_judgments(feed) if feed["type"] == "hvj" else eurlex_proposals(feed)
+                items = {"hvj": hvj_judgments, "eurlex": eurlex_proposals, "sitemap": sitemap_items}[feed["type"]](feed)
                 report.append(f"  OK   {len(items):4d}  {feed['url']}")
                 found.extend(items)
                 continue
@@ -248,10 +248,6 @@ def collect(source, first_run=False):
             page = raw_pages[0].decode("utf-8", errors="replace")
             m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
             pages += f" (pagina \"{' '.join(m[1].split())[:80] if m else 'zonder titel'}\", {len(raw_pages[0])} bytes)"
-            # TIJDELIJK: welke links staan er wel op?
-            lp = LinkParser(); lp.feed(page)
-            hits = [h for h, _ in lp.links if h and "publicat" in h][:8]
-            pages += f" links={len(lp.links)} voorbeeld={hits}"
         report.append(f"  OK   {len(items):4d}  {feed['url']}{pages}")
         found.extend(items)
     kept = [i for i in found if is_relevant(i, source)]
@@ -601,6 +597,38 @@ def apply_sitemap_dates(items, sources):
                 item["date"] = item["first_seen"]
                 item["date_estimated"] = True
         print(f"{source['name']}: datum uit sitemap voor {found} artikelen ({len(dates)} pagina's in sitemap)")
+
+
+def sitemap_items(feed):
+    """Nieuwe pagina's via de sitemap van een website (ACM: de zoekpagina geeft sinds 21 december 2026 "Geen toegang").
+    Neemt de pagina's die de laatste dagen zijn gewijzigd en haalt van elke pagina de titel, omschrijving en datum."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=feed.get("days", 5))).isoformat()
+    pattern = re.compile(feed["include"])
+    dates = sitemap_dates(feed["url"], limit=feed.get("sitemap_pages", 60))
+    recent = sorted(((d, u) for u, d in dates.items() if d and d >= cutoff and pattern.search(u)), reverse=True)
+    recent = recent[:feed.get("max_pages", 60)]
+    items = []
+    for _, url in recent:
+        time.sleep(1)
+        try:
+            raw = download(url, attempts=2)
+        except Exception:
+            continue
+        html = raw.decode("utf-8", errors="replace")
+        m = (re.search(r'<meta[^>]+property="og:title"[^>]*content="([^"]+)"', html)
+             or re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I))
+        title = re.sub(r"\s+\|\s+[^|]+$", "", unescape(" ".join(m[1].split()))) if m else ""
+        desc = re.search(r'<meta[^>]+name="description"[^>]*content="([^"]*)"', html)
+        if len(title) >= 15:
+            items.append({"title": title, "url": url, "date": find_date(raw),
+                          "summary": strip_html(unescape(desc[1]))[:400] if desc else ""})
+    # Een standaardomschrijving van de website zelf zegt niets over de pagina; die telt niet mee bij de selectie.
+    common = Counter(i["summary"] for i in items)
+    for i in items:
+        if common[i["summary"]] > 2:
+            i["summary"] = ""
+    print(f"    Sitemap {feed['url']}: {len(dates)} pagina's, {len(recent)} de laatste {feed.get('days', 5)} dagen gewijzigd, {len(items)} gelezen")
+    return items
 
 
 SITE_URL = "https://bramvanderknaap.github.io/Energierecht-bronnen/"
