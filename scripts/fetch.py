@@ -28,10 +28,17 @@ HEADERS = {
 }
 
 
-def download(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read()
+def download(url, attempts=1):
+    """Een overzichtspagina krijgt drie pogingen: ACER en CEER gaven in december 2026 soms een time-out of 502."""
+    for n in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if n == attempts - 1 or (isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code != 429):
+                raise
+            time.sleep(30 * (n + 1))
 
 
 def local(tag):
@@ -151,6 +158,8 @@ def is_relevant(item, source):
     whole = source.get("whole_words", ())
     if source.get("exclude_keywords") and matches_keywords(item, source["exclude_keywords"], whole):
         return False
+    if source.get("title_only"):  # ACM: de omschrijving noemt vaak terloops energie (bijv. bij supermarktprijzen)
+        item = {**item, "summary": ""}
     return matches_keywords(item, source.get("keywords"), whole)
 
 
@@ -213,30 +222,34 @@ def collect(source, first_run=False):
             found.extend(items)
             continue
         try:
-            if feed["type"] in ("hvj", "eurlex"):
+            if feed["type"] in ("hvj", "eurlex", "sitemap"):
                 time.sleep(3)  # vriendelijk blijven voor de websites
-                items = hvj_judgments(feed) if feed["type"] == "hvj" else eurlex_proposals(feed)
+                items = {"hvj": hvj_judgments, "eurlex": eurlex_proposals, "sitemap": sitemap_items}[feed["type"]](feed)
                 report.append(f"  OK   {len(items):4d}  {feed['url']}")
                 found.extend(items)
                 continue
             raw_pages = []
             for url in feed_urls(feed, first_run):
                 time.sleep(3)
-                raw_pages.append(download(url))
+                raw_pages.append(download(url, attempts=3))
+            items = []
+            for raw in raw_pages:  # ook een pagina die niet te lezen is (bijv. HTML in plaats van XML) is een fout van die bron
+                if feed["type"] == "html":
+                    items += parse_html(raw, feed["url"], feed["include"])
+                else:
+                    items += parse_feed(raw, feed["url"])
         except Exception as e:  # een kapotte bron mag de rest niet stoppen
             report.append(f"  FOUT       {feed['url']}  ({type(e).__name__}: {e})")
             continue
-        items = []
-        for raw in raw_pages:
-            if feed["type"] == "html":
-                items += parse_html(raw, feed["url"], feed["include"])
-            else:
-                items += parse_feed(raw, feed["url"])
         if feed.get("date_from_title"):
             items = [date_from_title(i) for i in items]
         if feed.get("title_from_summary"):
             items = [title_from_summary(i, feed.get("title_prefix", "")) for i in items]
         pages = f" ({len(raw_pages)} pagina's)" if len(raw_pages) > 1 else ""
+        if not items and feed["type"] == "html" and raw_pages:  # helpt bij zoeken waarom een pagina niets oplevert
+            page = raw_pages[0].decode("utf-8", errors="replace")
+            m = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+            pages += f" (pagina \"{' '.join(m[1].split())[:80] if m else 'zonder titel'}\", {len(raw_pages[0])} bytes)"
         report.append(f"  OK   {len(items):4d}  {feed['url']}{pages}")
         found.extend(items)
     kept = [i for i in found if is_relevant(i, source)]
@@ -586,6 +599,38 @@ def apply_sitemap_dates(items, sources):
                 item["date"] = item["first_seen"]
                 item["date_estimated"] = True
         print(f"{source['name']}: datum uit sitemap voor {found} artikelen ({len(dates)} pagina's in sitemap)")
+
+
+def sitemap_items(feed):
+    """Nieuwe pagina's via de sitemap van een website (ACM: de zoekpagina geeft sinds 21 december 2026 "Geen toegang").
+    Neemt de pagina's die de laatste dagen zijn gewijzigd en haalt van elke pagina de titel, omschrijving en datum."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=feed.get("days", 5))).isoformat()
+    pattern = re.compile(feed["include"])
+    dates = sitemap_dates(feed["url"], limit=feed.get("sitemap_pages", 60))
+    recent = sorted(((d, u) for u, d in dates.items() if d and d >= cutoff and pattern.search(u)), reverse=True)
+    recent = recent[:feed.get("max_pages", 60)]
+    items = []
+    for _, url in recent:
+        time.sleep(1)
+        try:
+            raw = download(url, attempts=2)
+        except Exception:
+            continue
+        html = raw.decode("utf-8", errors="replace")
+        m = (re.search(r'<meta[^>]+property="og:title"[^>]*content="([^"]+)"', html)
+             or re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I))
+        title = re.sub(r"\s+\|\s+[^|]+$", "", unescape(" ".join(m[1].split()))) if m else ""
+        desc = re.search(r'<meta[^>]+name="description"[^>]*content="([^"]*)"', html)
+        if len(title) >= 15:
+            items.append({"title": title, "url": url, "date": find_date(raw),
+                          "summary": strip_html(unescape(desc[1]))[:400] if desc else ""})
+    # Een standaardomschrijving van de website zelf zegt niets over de pagina; die telt niet mee bij de selectie.
+    common = Counter(i["summary"] for i in items)
+    for i in items:
+        if common[i["summary"]] > 2:
+            i["summary"] = ""
+    print(f"    Sitemap {feed['url']}: {len(dates)} pagina's, {len(recent)} de laatste {feed.get('days', 5)} dagen gewijzigd, {len(items)} gelezen")
+    return items
 
 
 SITE_URL = "https://bramvanderknaap.github.io/Energierecht-bronnen/"
