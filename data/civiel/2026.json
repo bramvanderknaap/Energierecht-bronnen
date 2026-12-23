@@ -1280,17 +1280,6 @@
    "toelichting": "energiewet, systeemcode"
   },
   {
-   "title": "Rechtbank Rotterdam: Stedin levert elektriciteit aan Chane. Chane heeft bij Stedin een verhoging aangevraagd voor het gecontracteerd transportvermogen. Stedin… (ECLI:NL:RBROT:2026:5388)",
-   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:5388",
-   "date": "2026-04-29T00:00:00+00:00",
-   "date_checked": true,
-   "summary": "Stedin levert elektriciteit aan Chane. Chane heeft bij Stedin een verhoging aangevraagd voor het gecontracteerd transportvermogen. Stedin heeft die aanvraag gedeeltelijk gehonoreerd. Stedin heeft daarna verklaard dat sprake was van een vergissing, omdat netcongestie aan de verhoging in de weg staat. Chane mocht vertrouwen dat Stedin de wil had om een aanbod te doen. Overeenkomst tot stand gekomen.",
-   "source": "civiel",
-   "first_seen": "2026-05-11T00:00:00+00:00",
-   "grond": "wet",
-   "toelichting": "elektriciteitswet, energiewet"
-  },
-  {
    "title": "Rechtbank Noord-Holland: Energieaanbieder heeft gas en elektriciteit aan het woonadres van consument geleverd. Energieleverancier vordert betaling van drie… (ECLI:NL:RBNHO:2026:8268)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBNHO:2026:8268",
    "date": "2026-04-29T00:00:00+00:00",
@@ -1322,6 +1311,17 @@
    "first_seen": "2026-11-19T14:04:09+00:00",
    "grond": "samenvatting",
    "toelichting": "netbeheerder"
+  },
+  {
+   "title": "Rechtbank Rotterdam: Stedin levert elektriciteit aan Chane. Chane heeft bij Stedin een verhoging aangevraagd voor het gecontracteerd transportvermogen. Stedin… (ECLI:NL:RBROT:2026:5388)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:5388",
+   "date": "2026-04-29T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Stedin levert elektriciteit aan Chane. Chane heeft bij Stedin een verhoging aangevraagd voor het gecontracteerd transportvermogen. Stedin heeft die aanvraag gedeeltelijk gehonoreerd. Stedin heeft daarna verklaard dat sprake was van een vergissing, omdat netcongestie aan de verhoging in de weg staat. Chane mocht vertrouwen dat Stedin de wil had om een aanbod te doen. Overeenkomst tot stand gekomen.",
+   "source": "civiel",
+   "first_seen": "2026-05-11T00:00:00+00:00",
+   "grond": "wet",
+   "toelichting": "elektriciteitswet, energiewet"
   },
   {
    "title": "Gerechtshof Arnhem-Leeuwarden: Benoeming deskundige (ECLI:NL:GHARL:2026:2611)",
