@@ -633,7 +633,7 @@ def sitemap_items(feed):
     return items
 
 
-SITE_URL = "https://bramvanderknaap.github.io/Energierecht-bronnen/"
+SITE_URL = "https://databank.wintervlam.eu/"
 RSS_OUTPUT = ROOT / "data" / "feed.xml"
 RSS_ITEMS = 60
 
