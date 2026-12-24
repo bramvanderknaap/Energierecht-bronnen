@@ -15,6 +15,17 @@
  "mislukt": [],
  "items": [
   {
+   "title": "Rechtbank Amsterdam: Huurzaak. Vaststelling betaalverplichting afrekening servicekosten. Uispraak na procedure huurcommissie (ECLI:NL:RBAMS:2026:12399)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12399",
+   "date": "2026-12-18T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Huurzaak. Vaststelling betaalverplichting afrekening servicekosten. Uispraak na procedure huurcommissie.",
+   "source": "civiel",
+   "first_seen": "2026-12-24T10:25:36+00:00",
+   "grond": "wet",
+   "toelichting": "warmtewet"
+  },
+  {
    "title": "Rechtbank Rotterdam: Elektriciteitswet. Vordering tot schadevergoeding wegens te late aansluiting. De achttien-wekentermijn geldt niet als bovengrens bij… (ECLI:NL:RBROT:2026:17894)",
    "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBROT:2026:17894",
    "date": "2026-12-16T00:00:00+00:00",
@@ -123,6 +134,17 @@
    "first_seen": "2026-12-04T05:41:34+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, gaswet"
+  },
+  {
+   "title": "Rechtbank Gelderland: Kort geding. Uitleg akte van vestiging zakelijk recht (opstalrecht). Vordering staking werkzaamheden in kader vernieuwing… (ECLI:NL:RBGEL:2026:9384)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBGEL:2026:9384",
+   "date": "2026-11-30T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Kort geding. Uitleg akte van vestiging zakelijk recht (opstalrecht). Vordering staking werkzaamheden in kader vernieuwing hoogspanningsverbinding afgewezen. TenneT mag de hoogspanningsmasten vervangen door grotere exemplaren.",
+   "source": "civiel",
+   "first_seen": "2026-12-24T10:25:36+00:00",
+   "grond": "samenvatting",
+   "toelichting": "tennet"
   },
   {
    "title": "Rechtbank Amsterdam: Kort geding tussen twee bedrijven die beide actief zijn op de markt van energielevering. Eiseres vordert gedaagde te verbieden contact te… (ECLI:NL:RBAMS:2026:11614)",
