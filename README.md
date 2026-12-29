@@ -69,7 +69,7 @@ Elke bron heeft in `sources.json` een `soort`: Rechtspraak, Toezichthouders of B
 Een nieuwsbriefdienst kan daar automatisch periodieke mails van maken. Zo zet je dat aan:
 
 1. Maak een account bij een nieuwsbriefdienst die mails maakt uit een RSS-feed (bijvoorbeeld Mailchimp, Brevo, Laposta of Buttondown).
-2. Maak daar een automatische RSS-mail aan met als feed `https://bramvanderknaap.github.io/Energierecht-bronnen/data/feed.xml` en kies hoe vaak hij gaat (bijvoorbeeld wekelijks).
+2. Maak daar een automatische RSS-mail aan met als feed `https://databank.wintervlam.eu/data/feed.xml` en kies hoe vaak hij gaat (bijvoorbeeld wekelijks).
 3. Kopieer het adres van de aanmeldpagina die de dienst je geeft.
 4. Zet dat adres in `index.html` bij `data-aanmeld-url=""`. Daarna staat er onderaan de website een knop Aanmelden.
 
