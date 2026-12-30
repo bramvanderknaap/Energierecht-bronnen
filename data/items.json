@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:58:43+00:00",
+ "updated": "2026-12-30T10:45:29+00:00",
  "items": [
   {
    "title": "Hernieuwde leidraad voor warmtebedrijven",
@@ -263,6 +263,17 @@
    "first_seen": "2026-12-17T11:24:27+00:00",
    "grond": "wet",
    "toelichting": "elektriciteitswet, energiewet, netcode elektriciteit"
+  },
+  {
+   "title": "Rechtbank Midden-Nederland: Energiezaak. Tussenvonnis. Eiser moet zich uitlaten over de hoogte van de opzegvergoeding van ruim 2.200 euro (ECLI:NL:RBMNE:2026:10382)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:10382",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Energiezaak. Tussenvonnis. Eiser moet zich uitlaten over de hoogte van de opzegvergoeding van ruim 2.200 euro.",
+   "source": "civiel",
+   "first_seen": "2026-12-30T10:46:46+00:00",
+   "grond": "partij",
+   "toelichting": "INNOVA ENERGIE"
   },
   {
    "title": "Launch of consultation on the list of candidate PCIs and PMIs",
@@ -537,6 +548,17 @@
    "first_seen": "2026-12-21T09:34:29+00:00",
    "grond": "wet",
    "toelichting": "warmtewet, warmteregeling"
+  },
+  {
+   "title": "Rechtbank Limburg: Hoofdzaak en vrijwaring: vordering in hoofdzaak afgewezen wegens ernstige schending van artikel 21 Rv en van artikel 111 lid 3 BW met als… (ECLI:NL:RBLIM:2026:12253)",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBLIM:2026:12253",
+   "date": "2026-12-09T00:00:00+00:00",
+   "date_checked": true,
+   "summary": "Hoofdzaak en vrijwaring: vordering in hoofdzaak afgewezen wegens ernstige schending van artikel 21 Rv en van artikel 111 lid 3 BW met als gevolg dat de vordering in de vrijwaring ook is afgewezen.",
+   "source": "civiel",
+   "first_seen": "2026-12-30T10:46:46+00:00",
+   "grond": "partij",
+   "toelichting": "ENEXIS"
   },
   {
    "title": "Vanaf 1 januari 2027: deel leveringen gas verduurzaamd",
@@ -5424,10 +5446,10 @@
    "toelichting": "Mega Energie"
   },
   {
-   "title": "AS „Gaso” en AS „Conexus Baltic Grid” tegen Sabiedrisko pakalpojumu regulēšanas komisija (C-87/24)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62024CJ0087",
+   "title": "„EVN Bulgaria Toplofikatsia“ EAD tegen OZ (C-760/23)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62023CJ0760",
    "date": "2025-10-23T00:00:00+00:00",
-   "summary": "Arrest van het Hof (Vierde kamer) van 23 oktober 2025. Verzoek van de Administratīvā apgabaltiesa om een prejudiciële beslissing. Prejudiciële verwijzing – Harmonisatie van wetgevingen – Aardgas – Richtlijn 2009/73/EG – Artikel 41, lid 8 – Begrip ‚passende stimulansen’ – Verordening (EG) nr. 715/2009 – Artikel 13, lid 1 – Begrip ‚nodige winst op de investeringen’ – Transmissie‑ en distributiesystemen – Opslaginstallatie – Criteria waarmee de nationale regulerende instantie rekening moet houden bij de vaststelling van de transmissie‑ en distributietarieven – Rendement op kapitaal – Verplichting",
+   "summary": "Arrest van het Hof (Zevende kamer) van 23 oktober 2025. Verzoek van de Rayonen sad Plovdiv om een prejudiciële beslissing. Prejudiciële verwijzing – Energie – Bevordering van energie-efficiëntie – Richtlijn 2012/27/EU – Artikel 9, lid 3 – Transparante en accurate berekening van het thermische-energieverbruik van de gemeenschappelijke ruimten – Niet-inaanmerkingneming van de werkelijke hoeveelheid warmte die aan elk appartement wordt geleverd – Algoritme voor de verdeling van de kosten van het verbruik van thermische energie in gebouwen in mede-eigendom.",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
@@ -5440,10 +5462,10 @@
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
   {
-   "title": "„EVN Bulgaria Toplofikatsia“ EAD tegen OZ (C-760/23)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62023CJ0760",
+   "title": "AS „Gaso” en AS „Conexus Baltic Grid” tegen Sabiedrisko pakalpojumu regulēšanas komisija (C-87/24)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62024CJ0087",
    "date": "2025-10-23T00:00:00+00:00",
-   "summary": "Arrest van het Hof (Zevende kamer) van 23 oktober 2025. Verzoek van de Rayonen sad Plovdiv om een prejudiciële beslissing. Prejudiciële verwijzing – Energie – Bevordering van energie-efficiëntie – Richtlijn 2012/27/EU – Artikel 9, lid 3 – Transparante en accurate berekening van het thermische-energieverbruik van de gemeenschappelijke ruimten – Niet-inaanmerkingneming van de werkelijke hoeveelheid warmte die aan elk appartement wordt geleverd – Algoritme voor de verdeling van de kosten van het verbruik van thermische energie in gebouwen in mede-eigendom.",
+   "summary": "Arrest van het Hof (Vierde kamer) van 23 oktober 2025. Verzoek van de Administratīvā apgabaltiesa om een prejudiciële beslissing. Prejudiciële verwijzing – Harmonisatie van wetgevingen – Aardgas – Richtlijn 2009/73/EG – Artikel 41, lid 8 – Begrip ‚passende stimulansen’ – Verordening (EG) nr. 715/2009 – Artikel 13, lid 1 – Begrip ‚nodige winst op de investeringen’ – Transmissie‑ en distributiesystemen – Opslaginstallatie – Criteria waarmee de nationale regulerende instantie rekening moet houden bij de vaststelling van de transmissie‑ en distributietarieven – Rendement op kapitaal – Verplichting",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
@@ -7318,6 +7340,14 @@
    "first_seen": "2025-03-18T00:00:00+00:00",
    "grond": "samenvatting",
    "toelichting": "windenergie"
+  },
+  {
+   "title": "ACM publiceert vernieuwde Leidraad Warmte om regels te verduidelijken",
+   "url": "https://www.acm.nl/nl/publicaties/acm-publiceert-vernieuwde-leidraad-warmte-om-regels-te-verduidelijken",
+   "date": "2025-03-12T00:00:00+00:00",
+   "summary": "De ACM heeft de Leidraad Warmte vernieuwd. In de afgelopen jaren zijn er veel ontwikkelingen geweest in de wetgeving voor warmteleveranciers. Hierdoor is de in 2020 gepubliceerde Leidraad verouderd.",
+   "source": "acm",
+   "first_seen": "2026-12-30T10:45:29+00:00"
   },
   {
    "title": "Rechtbank Midden-Nederland: Tussenvonnis: Vorderingen onbetaalde facturen energieverbruik. Eiser heeft het energieverbruik grotendeels berekend aan de hand van… (ECLI:NL:RBMNE:2025:1561)",
@@ -10943,6 +10973,14 @@
    "toelichting": "elektriciteitswet, energiewet, netcode elektriciteit"
   },
   {
+   "title": "eins energie in sachsen GmbH & Co. KG tegen Europese Commissie (T-59/21)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0059",
+   "date": "2023-12-20T00:00:00+00:00",
+   "summary": "Arrest van het Gerecht (Vijfde kamer – uitgebreid) van 20 december 2023. Mededinging – Concentraties – Duitse elektriciteits- en gasmarkten – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Motiveringsplicht – Begrip ‚één concentratie’ – Recht op effectieve rechterlijke bescherming – Recht om te worden gehoord – Afbakening van markt – Onderzoeksperiode – Beoordeling van de gevolgen van de concentratie voor de mededinging – Kennelijke beoordelingsfouten – Verbintenissen – Zorgvuldigheidsplicht.",
+   "source": "hvjeu",
+   "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
    "title": "Stadtwerke Frankfurt am Main Holding GmbH tegen Europese Commissie (T-63/21)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0063",
    "date": "2023-12-20T00:00:00+00:00",
@@ -10999,14 +11037,6 @@
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
   {
-   "title": "EnergieVerbund Dresden GmbH tegen Europese Commissie (T-61/21)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0061",
-   "date": "2023-12-20T00:00:00+00:00",
-   "summary": "Arrest van het Gerecht (Vijfde kamer – uitgebreid) van 20 december 2023. Mededinging – Concentraties – Duitse elektriciteits- en gasmarkten – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Motiveringsplicht – Begrip ‚één concentratie’ – Recht op effectieve rechterlijke bescherming – Recht om te worden gehoord – Afbakening van markt – Onderzoeksperiode – Beoordeling van de gevolgen van de concentratie voor de mededinging – Kennelijke beoordelingsfouten – Verbintenissen – Zorgvuldigheidsplicht.",
-   "source": "hvjeu",
-   "first_seen": "2026-10-15T10:04:05+00:00"
-  },
-  {
    "title": "TEAG Thüringer Energie AG tegen Europese Commissie (T-56/21)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0056",
    "date": "2023-12-20T00:00:00+00:00",
@@ -11015,8 +11045,8 @@
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
   {
-   "title": "eins energie in sachsen GmbH & Co. KG tegen Europese Commissie (T-59/21)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0059",
+   "title": "EnergieVerbund Dresden GmbH tegen Europese Commissie (T-61/21)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021TJ0061",
    "date": "2023-12-20T00:00:00+00:00",
    "summary": "Arrest van het Gerecht (Vijfde kamer – uitgebreid) van 20 december 2023. Mededinging – Concentraties – Duitse elektriciteits- en gasmarkten – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Motiveringsplicht – Begrip ‚één concentratie’ – Recht op effectieve rechterlijke bescherming – Recht om te worden gehoord – Afbakening van markt – Onderzoeksperiode – Beoordeling van de gevolgen van de concentratie voor de mededinging – Kennelijke beoordelingsfouten – Verbintenissen – Zorgvuldigheidsplicht.",
    "source": "hvjeu",
@@ -12347,14 +12377,6 @@
    "toelichting": "elektriciteitswet"
   },
   {
-   "title": "EnergieVerbund Dresden GmbH tegen Europese Commissie (T-317/20)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0317",
-   "date": "2023-05-17T00:00:00+00:00",
-   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Procesbevoegdheid – Ontvankelijkheid – Motiveringsplicht – Begrip ‚één concentratie’ – Recht op effectieve rechterlijke bescherming – Recht om te worden gehoord – Afbakening van markt – Analyseperiode – Analyse van de marktmacht – Beslissende invloed – Kennelijke beoordelingsfouten – Zorgvuldigheidsplicht.",
-   "source": "hvjeu",
-   "first_seen": "2026-10-15T10:04:05+00:00"
-  },
-  {
    "title": "GGEW, Gruppen-Gas- und Elektrizitätswerk Bergstraße AG tegen Europese Commissie (T-319/20)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0319",
    "date": "2023-05-17T00:00:00+00:00",
@@ -12379,26 +12401,18 @@
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
   {
-   "title": "Stadtwerke Hameln Weserbergland GmbH, anciennement GWS Stadtwerke Hameln GmbH tegen Europese Commissie (T-314/20)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0314",
-   "date": "2023-05-17T00:00:00+00:00",
-   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet-ontvankelijkheid.",
-   "source": "hvjeu",
-   "first_seen": "2026-10-15T10:04:05+00:00"
-  },
-  {
-   "title": "eins energie in sachsen GmbH & Co. KG tegen Europese Commissie (T-318/20)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0318",
-   "date": "2023-05-17T00:00:00+00:00",
-   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet-ontvankelijkheid.",
-   "source": "hvjeu",
-   "first_seen": "2026-10-15T10:04:05+00:00"
-  },
-  {
    "title": "enercity AG tegen Europese Commissie (T-321/20)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0321",
    "date": "2023-05-17T00:00:00+00:00",
    "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij de concentratie verenigbaar met de interne markt wordt verklaard – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelname – Niet-ontvankelijkheid.",
+   "source": "hvjeu",
+   "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
+   "title": "Stadtwerke Hameln Weserbergland GmbH, anciennement GWS Stadtwerke Hameln GmbH tegen Europese Commissie (T-314/20)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0314",
+   "date": "2023-05-17T00:00:00+00:00",
+   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet-ontvankelijkheid.",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
@@ -12411,10 +12425,10 @@
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
   {
-   "title": "Naturstrom AG tegen Europese Commissie (T-316/20)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0316",
+   "title": "eins energie in sachsen GmbH & Co. KG tegen Europese Commissie (T-318/20)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0318",
    "date": "2023-05-17T00:00:00+00:00",
-   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet ontvankelijkheid.",
+   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet-ontvankelijkheid.",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
@@ -12423,6 +12437,22 @@
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0322",
    "date": "2023-05-17T00:00:00+00:00",
    "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar met de interne markt wordt verklaard – Beroep tot nietigverklaring – Geen procesbelang – Niet-ontvankelijkheid.",
+   "source": "hvjeu",
+   "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
+   "title": "EnergieVerbund Dresden GmbH tegen Europese Commissie (T-317/20)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0317",
+   "date": "2023-05-17T00:00:00+00:00",
+   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Procesbevoegdheid – Ontvankelijkheid – Motiveringsplicht – Begrip ‚één concentratie’ – Recht op effectieve rechterlijke bescherming – Recht om te worden gehoord – Afbakening van markt – Analyseperiode – Analyse van de marktmacht – Beslissende invloed – Kennelijke beoordelingsfouten – Zorgvuldigheidsplicht.",
+   "source": "hvjeu",
+   "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
+   "title": "Naturstrom AG tegen Europese Commissie (T-316/20)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62020TJ0316",
+   "date": "2023-05-17T00:00:00+00:00",
+   "summary": "Arrest van het Gerecht (Vierde kamer – uitgebreid) van 17 mei 2023. Mededinging – Concentraties – Duitse elektriciteitsmarkt – Besluit waarbij een concentratie verenigbaar wordt verklaard met de interne markt – Beroep tot nietigverklaring – Geen procesbevoegdheid – Geen actieve deelneming – Niet ontvankelijkheid.",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
@@ -19698,18 +19728,18 @@
    "toelichting": "drinkwaterwet"
   },
   {
-   "title": "Asociación Española de la Industria Eléctrica (UNESA) e.a. tegen Administración General del Estado (C-105/18)",
-   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62018CJ0105",
-   "date": "2019-11-07T00:00:00+00:00",
-   "summary": "Arrest van het Hof (Vijfde kamer) van 7 november 2019. Verzoeken van de Tribunal Supremo om een prejudiciële beslissing. Prejudiciële verwijzing – Beginsel dat de vervuiler betaalt – Richtlijn 2000/60/EG – Artikel 9, lid 1 – Kostenterugwinning voor waterdiensten – Gemeenschappelijke regels voor de interne markt voor elektriciteit – Richtlijn 2009/72/EG – Artikel 3, lid 1 – Beginsel van non-discriminatie – Artikel 107, lid 1, VWEU – Staatssteun – Heffing op het gebruik van binnenwateren voor de productie van elektriciteit – Heffing die enkel wordt opgelegd aan producenten van hydro-elektrische ",
-   "source": "hvjeu",
-   "first_seen": "2026-10-15T10:04:05+00:00"
-  },
-  {
    "title": "Asociación Española de la Industria Eléctrica (UNESA) e.a. tegen Administración General del Estado e.a (C-80/18)",
    "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62018CJ0080",
    "date": "2019-11-07T00:00:00+00:00",
    "summary": "Arrest van het Hof (Vijfde kamer) van 7 november 2019. Verzoeken van de Tribunal Supremo om een prejudiciële beslissing. Prejudiciële verwijzing – Beginsel dat de vervuiler betaalt – Gemeenschappelijke regels voor de interne markt voor elektriciteit – Richtlijn 2009/72/EG – Artikel 3, leden 1 en 2 – Beginsel van non-discriminatie – Financiering van het tarieftekort – Belastingen waaraan enkel ondernemingen die elektriciteit produceren uit kernenergie zijn onderworpen.",
+   "source": "hvjeu",
+   "first_seen": "2026-10-15T10:04:05+00:00"
+  },
+  {
+   "title": "Asociación Española de la Industria Eléctrica (UNESA) e.a. tegen Administración General del Estado (C-105/18)",
+   "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62018CJ0105",
+   "date": "2019-11-07T00:00:00+00:00",
+   "summary": "Arrest van het Hof (Vijfde kamer) van 7 november 2019. Verzoeken van de Tribunal Supremo om een prejudiciële beslissing. Prejudiciële verwijzing – Beginsel dat de vervuiler betaalt – Richtlijn 2000/60/EG – Artikel 9, lid 1 – Kostenterugwinning voor waterdiensten – Gemeenschappelijke regels voor de interne markt voor elektriciteit – Richtlijn 2009/72/EG – Artikel 3, lid 1 – Beginsel van non-discriminatie – Artikel 107, lid 1, VWEU – Staatssteun – Heffing op het gebruik van binnenwateren voor de productie van elektriciteit – Heffing die enkel wordt opgelegd aan producenten van hydro-elektrische ",
    "source": "hvjeu",
    "first_seen": "2026-10-15T10:04:05+00:00"
   },
